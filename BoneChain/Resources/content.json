@@ -1,0 +1,3127 @@
+[
+ {
+  "id": "c1",
+  "kind": "chain",
+  "group": "c",
+  "title": "좌심부전",
+  "slots": [
+   "왼쪽 5번째 갈비사이, 빗장중간선",
+   "갈비사이근(늑간근)",
+   "심장끝(심첨), 좌심실",
+   "누우면 숨참, 폐 수포음, 분홍색 거품 가래",
+   "상체 올리기, 산소포화도 확인, 매일 같은 조건으로 체중 측정"
+  ],
+  "whys": [
+   "",
+   "갈비뼈 사이를 채운 근육이다",
+   "이 근육 바로 안쪽에서 심장끝이 뛴다. 심첨맥박을 듣는 자리다",
+   "좌심실이 못 밀어낸 피가 폐로 되밀린다",
+   "앉으면 심장으로 돌아오는 피가 줄고, 체중은 고인 수분을 가장 먼저 보여준다"
+  ],
+  "isMine": false,
+  "titleEn": "Left-sided heart failure",
+  "slotsEn": [
+   "Left 5th intercostal space, midclavicular line",
+   "Intercostal muscles",
+   "Apex of the heart, left ventricle",
+   "Orthopnea, crackles, pink frothy sputum",
+   "High Fowler position, SpO₂ monitoring, daily weight"
+  ],
+  "pin": [
+   198,
+   241
+  ]
+ },
+ {
+  "id": "c2",
+  "kind": "chain",
+  "group": "c",
+  "title": "심근경색",
+  "slots": [
+   "복장뼈(흉골) 뒤쪽",
+   "큰가슴근(대흉근)",
+   "심장동맥(관상동맥)과 심장근육",
+   "쉬어도 안 가라앉는 조이는 통증, 왼팔·턱으로 퍼짐, 식은땀",
+   "절대안정, 도착 10분 안에 12유도 심전도, 산소는 저산소증일 때"
+  ],
+  "whys": [
+   "",
+   "복장뼈에서 시작해 가슴 앞을 덮는다",
+   "가슴벽 안쪽, 복장뼈 뒤에 심장이 있다",
+   "혈관이 막혀 심장근육이 죽어간다. 심장과 팔의 감각이 같은 척수 분절로 들어가 팔도 아프다",
+   "움직이면 산소 요구량이 늘고, 막힌 시간이 길수록 근육을 잃는다"
+  ],
+  "isMine": false,
+  "titleEn": "Myocardial infarction (MI)",
+  "slotsEn": [
+   "Behind the sternum (retrosternal)",
+   "Pectoralis major",
+   "Coronary arteries and myocardium",
+   "Crushing chest pain unrelieved by rest, radiating to left arm and jaw, diaphoresis",
+   "Absolute bed rest, 12-lead ECG within 10 minutes, oxygen if hypoxemic"
+  ],
+  "pin": [
+   160,
+   207
+  ]
+ },
+ {
+  "id": "c3",
+  "kind": "chain",
+  "group": "c",
+  "title": "긴장기흉",
+  "slots": [
+   "부러진 갈비뼈",
+   "갈비사이근(늑간근)",
+   "가슴막안(흉막강)과 폐",
+   "한쪽 호흡음 소실, 기관이 반대쪽으로 밀림, 저혈압, 목정맥 팽대",
+   "즉시 보고, 바늘감압·흉관삽입 준비, 배액병은 가슴보다 아래에"
+  ],
+  "whys": [
+   "",
+   "뼈끝이 갈비뼈 사이 근육을 뚫는다",
+   "근육 바로 안쪽이 가슴막안이다",
+   "들어온 공기가 못 나가 폐와 큰 정맥을 누른다",
+   "공기를 빼야 심장으로 피가 돌아온다. 배액병이 높으면 액체가 거꾸로 들어간다"
+  ],
+  "isMine": false,
+  "titleEn": "Tension pneumothorax",
+  "slotsEn": [
+   "Fractured rib",
+   "Intercostal muscles",
+   "Pleural cavity and lung",
+   "Absent unilateral breath sounds, tracheal deviation, hypotension, jugular venous distension (JVD)",
+   "Notify immediately, prepare needle decompression and chest tube, keep drainage system below chest"
+  ],
+  "pin": [
+   113,
+   229
+  ]
+ },
+ {
+  "id": "c4",
+  "kind": "chain",
+  "group": "c",
+  "title": "만성폐쇄폐질환(COPD)",
+  "slots": [
+   "앞뒤로 넓어진 갈비뼈우리(술통가슴)",
+   "목빗근·목갈비근(호흡보조근)",
+   "기관지와 허파꽈리(폐포)",
+   "숨참, 만성 기침과 가래, 길어진 날숨",
+   "처방된 저유량 산소(흔히 목표 산소포화도 88~92%), 입술 오므리기 호흡 교육"
+  ],
+  "whys": [
+   "",
+   "가슴이 부푼 채 굳어 목 근육까지 써서 숨을 쉰다",
+   "기도가 좁고 폐포가 망가져 공기가 갇힌다",
+   "내쉴 때 기도가 먼저 닫혀 공기가 남는다",
+   "산소가 지나치면 이산화탄소가 쌓일 수 있다. 입술을 오므리면 기도가 늦게 닫힌다"
+  ],
+  "isMine": false,
+  "titleEn": "Chronic obstructive pulmonary disease (COPD)",
+  "slotsEn": [
+   "Barrel chest (increased AP diameter of the thoracic cage)",
+   "Sternocleidomastoid and scalene muscles (accessory muscles)",
+   "Bronchi and alveoli",
+   "Dyspnea, chronic cough and sputum, prolonged expiration",
+   "Low-flow oxygen as prescribed (target SpO₂ 88–92%), pursed-lip breathing"
+  ],
+  "pin": [
+   97,
+   226
+  ]
+ },
+ {
+  "id": "c5",
+  "kind": "chain",
+  "group": "c",
+  "title": "수술 뒤 무기폐",
+  "slots": [
+   "수술 뒤 통증이 있는 아래쪽 갈비뼈",
+   "횡격막(가로막)",
+   "폐 아래엽의 폐포",
+   "얕은 호흡, 아래쪽 호흡음 감소, 산소포화도 저하",
+   "강화폐활량계, 심호흡·기침, 조기 이상, 베개로 수술부위 받치기"
+  ],
+  "whys": [
+   "",
+   "횡격막은 아래쪽 갈비뼈에 붙어 있어 아프면 덜 움직인다",
+   "횡격막이 덜 내려가면 폐 아래쪽이 덜 펴진다",
+   "펴지지 않은 폐포가 쪼그라들어 산소를 못 받는다",
+   "통증을 줄여 크게 숨 쉬게 하면 폐포가 다시 열린다"
+  ],
+  "isMine": false,
+  "titleEn": "Postoperative atelectasis",
+  "slotsEn": [
+   "Lower ribs",
+   "Diaphragm",
+   "Alveoli of the lower lobes",
+   "Shallow breathing, diminished breath sounds at the bases, decreased SpO₂",
+   "Incentive spirometer, deep breathing and coughing, early ambulation, splinting the incision"
+  ],
+  "pin": [
+   219,
+   277
+  ]
+ },
+ {
+  "id": "c6",
+  "kind": "chain",
+  "group": "c",
+  "title": "중심정맥관 공기색전",
+  "slots": [
+   "빗장뼈(쇄골) 아래",
+   "빗장밑근(쇄골하근)",
+   "빗장밑정맥과 심장 오른쪽",
+   "연결이 풀린 뒤 갑작스러운 숨참, 흉통, 저혈압",
+   "카테터 즉시 잠그기, 왼쪽 옆으로 눕히고 머리 낮추기, 산소, 보고"
+  ],
+  "whys": [
+   "",
+   "빗장뼈 아랫면에 붙은 근육이다",
+   "이 근육 뒤로 빗장밑정맥이 지나 심장으로 간다",
+   "숨을 들이쉴 때 정맥으로 공기가 빨려 들어간다",
+   "공기를 우심방 쪽에 가둬 폐동맥으로 가는 것을 줄인다"
+  ],
+  "isMine": false,
+  "titleEn": "Air embolism (central venous catheter)",
+  "slotsEn": [
+   "Below the clavicle (infraclavicular)",
+   "Subclavius",
+   "Subclavian vein and right heart",
+   "Sudden dyspnea, chest pain, hypotension",
+   "Clamp the catheter, left lateral Trendelenburg position, oxygen, notify"
+  ],
+  "pin": [
+   125,
+   162
+  ]
+ },
+ {
+  "id": "h1",
+  "kind": "chain",
+  "group": "h",
+  "title": "경막외출혈",
+  "slots": [
+   "관자뼈 부근의 얇은 머리뼈(측두부)",
+   "관자근(측두근)",
+   "중간뇌막동맥(중경막동맥)",
+   "의식이 잠깐 돌아왔다가 급격히 저하, 같은 쪽 동공 커짐",
+   "의식수준·동공을 반복 사정하고 변화는 즉시 보고"
+  ],
+  "whys": [
+   "",
+   "관자근이 이 얇은 뼈를 덮고 있다",
+   "뼈 바로 안쪽으로 지나가 골절 때 찢어지기 쉽다",
+   "동맥피라 빨리 고여 뇌를 누른다",
+   "잠깐 멀쩡해 보이는 명료기 뒤에 급변한다"
+  ],
+  "isMine": false,
+  "titleEn": "Epidural hematoma (EDH)",
+  "slotsEn": [
+   "Temporal bone (pterion region)",
+   "Temporalis",
+   "Middle meningeal artery",
+   "Lucid interval followed by rapid deterioration, ipsilateral pupil dilation",
+   "Serial level of consciousness (LOC) and pupil checks, report changes immediately"
+  ],
+  "pin": [
+   191,
+   55
+  ]
+ },
+ {
+  "id": "h2",
+  "kind": "chain",
+  "group": "h",
+  "title": "고위 경수 손상",
+  "slots": [
+   "목뼈 3~5번(경추)",
+   "횡격막(가로막)",
+   "횡격막신경과 폐",
+   "얕은 호흡, 호흡부전, 팔다리 마비",
+   "경추 고정, 턱 밀어올리기로 기도 확보, 호흡부터 사정"
+  ],
+  "whys": [
+   "",
+   "C3~5에서 나온 신경이 횡격막을 움직인다",
+   "횡격막이 내려가야 폐가 펴진다",
+   "신경이 끊기면 숨 쉬는 주된 힘이 사라진다",
+   "목을 젖히면 손상이 커지므로 턱만 앞으로 민다"
+  ],
+  "isMine": false,
+  "titleEn": "High cervical spinal cord injury",
+  "slotsEn": [
+   "Cervical vertebrae C3–C5",
+   "Diaphragm",
+   "Phrenic nerve and lungs",
+   "Shallow breathing, respiratory failure, tetraplegia",
+   "Cervical immobilization, jaw-thrust maneuver, assess breathing first"
+  ],
+  "pin": [
+   160,
+   127
+  ]
+ },
+ {
+  "id": "h3",
+  "kind": "chain",
+  "group": "h",
+  "title": "갑상샘절제술 합병증",
+  "slots": [
+   "목뿔뼈(설골) 아래, 목 앞쪽",
+   "목뿔아래근(띠근육)",
+   "갑상샘, 부갑상샘, 되돌이후두신경",
+   "입 주위·손발 저림, 크보스테크 징후, 쉰 목소리",
+   "침상 옆에 기관절개세트·칼슘글루콘산 준비, 목 뒤쪽 출혈 확인"
+  ],
+  "whys": [
+   "",
+   "목뿔뼈에서 아래로 내려오는 근육이다",
+   "띠근육 바로 뒤에 갑상샘이 있다",
+   "부갑상샘이 다치면 칼슘이 떨어지고, 신경이 다치면 목이 쉰다",
+   "피는 중력 때문에 목 뒤로 고이고, 부으면 기도가 막힌다"
+  ],
+  "isMine": false,
+  "titleEn": "Complications of thyroidectomy",
+  "slotsEn": [
+   "Below the hyoid bone, anterior neck",
+   "Infrahyoid (strap) muscles",
+   "Thyroid gland, parathyroid glands, recurrent laryngeal nerve",
+   "Perioral and extremity paresthesia, Chvostek sign, hoarseness",
+   "Tracheostomy set and calcium gluconate at bedside, check behind the neck for bleeding"
+  ],
+  "pin": [
+   160,
+   135
+  ]
+ },
+ {
+  "id": "h4",
+  "kind": "chain",
+  "group": "h",
+  "title": "세균수막염",
+  "slots": [
+   "뒤통수뼈와 목뼈",
+   "목덜미근육",
+   "뇌막과 뇌척수액",
+   "고열, 심한 두통, 목 경직, 케르니히·브루진스키 징후",
+   "비말주의 격리, 빠른 항생제 투여, 어둡고 조용한 환경"
+  ],
+  "whys": [
+   "",
+   "머리와 목을 잇는 근육이다",
+   "목을 굽히면 안쪽의 뇌막이 당겨진다",
+   "염증 난 뇌막이 당겨지지 않게 근육이 굳는다",
+   "빛과 소리 자극은 두통과 경련을 부추긴다"
+  ],
+  "isMine": false,
+  "titleEn": "Bacterial meningitis",
+  "slotsEn": [
+   "Occipital bone and cervical vertebrae",
+   "Nuchal muscles",
+   "Meninges and cerebrospinal fluid (CSF)",
+   "High fever, severe headache, nuchal rigidity, Kernig and Brudzinski signs",
+   "Droplet precautions, prompt antibiotics, dark and quiet room"
+  ],
+  "pin": [
+   150,
+   113
+  ]
+ },
+ {
+  "id": "h5",
+  "kind": "chain",
+  "group": "h",
+  "title": "두개내압 상승",
+  "slots": [
+   "늘어나지 않는 머리뼈",
+   "동공조임근",
+   "뇌와 눈돌림신경(3번 뇌신경)",
+   "맥압 증가, 서맥, 불규칙 호흡(쿠싱 3징후), 동공 커짐",
+   "침상머리 30도, 목은 중립, 기침·힘주기 피하기"
+  ],
+  "whys": [
+   "",
+   "눈 속 근육이지만 머리뼈 안 신경의 지배를 받는다",
+   "뇌가 부으면 눈돌림신경이 눌려 이 근육이 풀린다",
+   "뇌로 피를 보내려고 혈압이 오르고 맥박은 느려진다",
+   "목정맥으로 피가 잘 빠져야 압력이 내려간다"
+  ],
+  "isMine": false,
+  "titleEn": "Increased intracranial pressure (IICP)",
+  "slotsEn": [
+   "Skull (cranium)",
+   "Sphincter pupillae",
+   "Brain and oculomotor nerve (CN III)",
+   "Widened pulse pressure, bradycardia, irregular respirations (Cushing triad), pupil dilation",
+   "Head of bed 30°, neck midline, avoid coughing and Valsalva maneuver"
+  ],
+  "pin": [
+   160,
+   30
+  ]
+ },
+ {
+  "id": "a1",
+  "kind": "chain",
+  "group": "a",
+  "title": "충수염",
+  "slots": [
+   "오른쪽 위앞엉덩뼈가시(ASIS)",
+   "배벽근육(배빗근·배가로근)",
+   "막창자꼬리(충수)",
+   "맥버니점 압통, 반동압통. 통증이 갑자기 사라지면 천공 의심",
+   "금식, 온찜질·관장·하제 금지, 통증 변화 보고"
+  ],
+  "whys": [
+   "",
+   "엉덩뼈가시와 배꼽 사이를 덮는 근육이다",
+   "두 점을 이은 선의 바깥쪽 1/3 안쪽에 충수가 있다",
+   "염증이 배막에 닿으면 손을 뗄 때 더 아프다",
+   "열과 장운동은 천공 위험을 높인다"
+  ],
+  "isMine": false,
+  "titleEn": "Appendicitis",
+  "slotsEn": [
+   "Right anterior superior iliac spine (ASIS)",
+   "Abdominal wall muscles (obliques, transversus abdominis)",
+   "Vermiform appendix",
+   "McBurney point tenderness, rebound tenderness; sudden relief suggests perforation",
+   "NPO; no heat, enemas or laxatives; report changes in pain"
+  ],
+  "pin": [
+   97,
+   362
+  ]
+ },
+ {
+  "id": "a2",
+  "kind": "chain",
+  "group": "a",
+  "title": "급성 담낭염",
+  "slots": [
+   "오른쪽 9번째 갈비연골 끝",
+   "배곧은근 바깥 모서리",
+   "쓸개(담낭)",
+   "머피징후, 기름진 식사 뒤 오른쪽 윗배 통증, 오른쪽 어깨로 퍼짐",
+   "금식, 통증 조절, 회복하면 저지방식"
+  ],
+  "whys": [
+   "",
+   "갈비연골과 배곧은근이 만나는 자리다",
+   "바로 그 만나는 점 안쪽에 쓸개가 있다",
+   "숨을 들이쉬면 쓸개가 내려와 손끝에 닿아 숨을 멈춘다",
+   "지방이 들어오면 쓸개가 쥐어짜며 더 아프다"
+  ],
+  "isMine": false,
+  "titleEn": "Acute cholecystitis",
+  "slotsEn": [
+   "Tip of the right 9th costal cartilage",
+   "Lateral border of rectus abdominis",
+   "Gallbladder",
+   "Murphy sign, RUQ pain after fatty meals, referred pain to right shoulder",
+   "NPO, pain control, low-fat diet after recovery"
+  ],
+  "pin": [
+   114,
+   275
+  ]
+ },
+ {
+  "id": "a3",
+  "kind": "chain",
+  "group": "a",
+  "title": "간경화",
+  "slots": [
+   "오른쪽 7~11번 갈비뼈",
+   "횡격막(가로막)",
+   "간과 문맥",
+   "복수, 황달, 식도정맥류 출혈, 퍼덕떨림",
+   "체중·배둘레 매일 측정, 저염식, 처방된 락툴로오스로 암모니아 배출"
+  ],
+  "whys": [
+   "",
+   "아래 갈비뼈 안쪽에 붙은 천장이다",
+   "횡격막 바로 아래에 간이 매달려 있다",
+   "굳은 간 앞에서 문맥이 막혀 피와 물이 넘친다",
+   "장에서 암모니아를 내보내야 뇌가 맑아진다"
+  ],
+  "isMine": false,
+  "titleEn": "Liver cirrhosis",
+  "slotsEn": [
+   "Right ribs 7–11",
+   "Diaphragm",
+   "Liver and portal vein",
+   "Ascites, jaundice, esophageal variceal bleeding, asterixis",
+   "Daily weight and abdominal girth, low-sodium diet, lactulose as prescribed"
+  ],
+  "pin": [
+   97,
+   254
+  ]
+ },
+ {
+  "id": "a4",
+  "kind": "chain",
+  "group": "a",
+  "title": "신우신염",
+  "slots": [
+   "12번째 갈비뼈와 척추가 만나는 각(CVA)",
+   "허리네모근(요방형근)",
+   "콩팥",
+   "옆구리 두드림 통증, 고열과 오한, 배뇨통",
+   "항생제 투여 전 소변배양, 제한이 없으면 수분 섭취 늘리기"
+  ],
+  "whys": [
+   "",
+   "12번째 갈비뼈와 엉덩뼈를 잇는 근육이다",
+   "이 근육 앞에 콩팥이 놓여 있다",
+   "부은 콩팥의 피막이 두드릴 때 울린다",
+   "항생제를 먼저 쓰면 원인균이 자라지 않는다"
+  ],
+  "isMine": false,
+  "titleEn": "Pyelonephritis",
+  "slotsEn": [
+   "Costovertebral angle (CVA)",
+   "Quadratus lumborum",
+   "Kidney",
+   "CVA tenderness, high fever and chills, dysuria",
+   "Urine culture before antibiotics, encourage fluids unless restricted"
+  ],
+  "pin": [
+   172,
+   279
+  ]
+ },
+ {
+  "id": "a5",
+  "kind": "chain",
+  "group": "a",
+  "title": "급성 췌장염",
+  "slots": [
+   "허리뼈 1~2번 앞",
+   "큰허리근(대요근)",
+   "이자(췌장)",
+   "명치에서 등으로 뚫는 통증, 앞으로 숙이면 덜함, 리파아제 상승",
+   "금식, 수액, 통증 조절, 무릎을 당긴 자세"
+  ],
+  "whys": [
+   "",
+   "허리뼈 양옆에서 내려가는 근육이다",
+   "이자는 배 뒷벽에 붙어 척추 앞을 가로지른다",
+   "뒤쪽 장기라 통증이 등으로 간다. 숙이면 눌림이 준다",
+   "먹으면 소화효소가 나와 이자를 더 녹인다"
+  ],
+  "isMine": false,
+  "titleEn": "Acute pancreatitis",
+  "slotsEn": [
+   "Anterior to lumbar vertebrae L1–L2",
+   "Psoas major",
+   "Pancreas",
+   "Epigastric pain radiating to the back, relieved by leaning forward, elevated lipase",
+   "NPO, IV fluids, pain control, knee-chest (fetal) position"
+  ],
+  "pin": [
+   160,
+   292
+  ]
+ },
+ {
+  "id": "a6",
+  "kind": "chain",
+  "group": "a",
+  "title": "비장 파열",
+  "slots": [
+   "왼쪽 9~11번 갈비뼈",
+   "횡격막(가로막)",
+   "지라(비장)",
+   "왼쪽 윗배 통증, 왼쪽 어깨 통증(케르 징후), 빈맥·저혈압",
+   "쇼크 징후 감시, 굵은 정맥로 확보, 깊은 촉진 금지"
+  ],
+  "whys": [
+   "",
+   "왼쪽 갈비뼈 안쪽의 천장이다",
+   "왼쪽 횡격막 아래에 지라가 있다",
+   "고인 피가 횡격막을 자극하면 어깨가 아프게 느껴진다",
+   "피가 많은 장기라 눌러도 출혈이 커진다"
+  ],
+  "isMine": false,
+  "titleEn": "Splenic rupture",
+  "slotsEn": [
+   "Left ribs 9–11",
+   "Diaphragm",
+   "Spleen",
+   "LUQ pain, left shoulder pain (Kehr sign), tachycardia and hypotension",
+   "Monitor for shock, large-bore IV access, no deep palpation"
+  ],
+  "pin": [
+   222,
+   262
+  ]
+ },
+ {
+  "id": "p1",
+  "kind": "chain",
+  "group": "p",
+  "title": "둔부주사 신경손상",
+  "slots": [
+   "큰돌기(대전자)와 위앞엉덩뼈가시",
+   "중간볼기근(중둔근)",
+   "궁둥신경(좌골신경)",
+   "주사 직후 다리로 뻗치는 통증, 저림, 발처짐",
+   "복측둔부에 주사, 뻗치는 통증이 있으면 바로 빼기"
+  ],
+  "whys": [
+   "",
+   "두 뼈 사이 부채꼴이 이 근육의 주사 자리다",
+   "궁둥신경은 이보다 뒤쪽 아래로 지난다",
+   "뒤쪽 볼기에 놓으면 신경을 찌를 수 있다",
+   "복측둔부에는 큰 신경과 혈관이 적다"
+  ],
+  "isMine": false,
+  "titleEn": "Nerve injury from gluteal injection",
+  "slotsEn": [
+   "Greater trochanter and ASIS",
+   "Gluteus medius",
+   "Sciatic nerve",
+   "Radiating pain down the leg, paresthesia, foot drop",
+   "Use the ventrogluteal site; withdraw the needle if pain radiates"
+  ],
+  "pin": [
+   94,
+   397
+  ]
+ },
+ {
+  "id": "p2",
+  "kind": "chain",
+  "group": "p",
+  "title": "요정체",
+  "slots": [
+   "두덩뼈결합(치골결합)",
+   "방광배뇨근",
+   "방광",
+   "두덩뼈 위가 불룩함, 소변이 조금씩 넘침, 잔뇨감",
+   "방광스캔으로 잔뇨 확인, 배뇨 유도 먼저, 안 되면 처방에 따라 도뇨"
+  ],
+  "whys": [
+   "",
+   "두덩뼈 바로 뒤에 놓인 방광벽 근육이다",
+   "이 근육이 줄어야 방광이 비워진다",
+   "못 짜내면 차올라 두덩뼈 위로 만져진다",
+   "도뇨는 감염 위험이 있어 자연배뇨를 먼저 돕는다"
+  ],
+  "isMine": false,
+  "titleEn": "Urinary retention",
+  "slotsEn": [
+   "Pubic symphysis",
+   "Detrusor muscle",
+   "Urinary bladder",
+   "Suprapubic distension, overflow incontinence, sense of incomplete emptying",
+   "Bladder scan for post-void residual (PVR), promote voiding first, catheterize as prescribed"
+  ],
+  "pin": [
+   160,
+   409
+  ]
+ },
+ {
+  "id": "p3",
+  "kind": "chain",
+  "group": "p",
+  "title": "자궁이완 산후출혈",
+  "slots": [
+   "두덩뼈결합과 배꼽 사이",
+   "자궁근육층",
+   "자궁과 태반이 떨어진 자리",
+   "물렁한 자궁바닥, 많은 질출혈, 빈맥",
+   "자궁바닥 마사지, 방광 비우기, 처방된 자궁수축제"
+  ],
+  "whys": [
+   "",
+   "출산 직후 자궁바닥을 이 사이에서 만진다",
+   "근육이 수축해야 태반 자리의 혈관이 조여진다",
+   "근육이 풀리면 열린 혈관에서 계속 피가 난다",
+   "꽉 찬 방광은 자궁을 밀어 수축을 막는다"
+  ],
+  "isMine": false,
+  "titleEn": "Postpartum hemorrhage (uterine atony)",
+  "slotsEn": [
+   "Between pubic symphysis and umbilicus",
+   "Myometrium",
+   "Uterus and placental site",
+   "Boggy fundus, heavy vaginal bleeding, tachycardia",
+   "Fundal massage, empty the bladder, uterotonics as prescribed"
+  ],
+  "pin": [
+   160,
+   390
+  ]
+ },
+ {
+  "id": "p4",
+  "kind": "chain",
+  "group": "p",
+  "title": "엉치 욕창",
+  "slots": [
+   "엉치뼈(천골)",
+   "큰볼기근(대둔근)",
+   "피부와 피하조직의 모세혈관",
+   "눌러도 하얗게 변하지 않는 붉은 피부(1단계)",
+   "적어도 2시간마다 체위변경, 30도 옆누움, 붉은 곳 마사지 금지"
+  ],
+  "whys": [
+   "",
+   "엉치뼈 가운데는 근육이 얇아 뼈가 튀어나온다",
+   "뼈와 매트리스 사이에서 혈관이 눌린다",
+   "피가 안 통해 조직이 상하기 시작한 신호다",
+   "문지르면 약해진 혈관과 조직이 더 다친다"
+  ],
+  "isMine": false,
+  "titleEn": "Sacral pressure injury",
+  "slotsEn": [
+   "Sacrum",
+   "Gluteus maximus",
+   "Capillaries of skin and subcutaneous tissue",
+   "Non-blanchable erythema (stage 1)",
+   "Reposition at least every 2 hours, 30° lateral position, do not massage reddened areas"
+  ],
+  "pin": [
+   160,
+   370
+  ]
+ },
+ {
+  "id": "p5",
+  "kind": "chain",
+  "group": "p",
+  "title": "골반골절 출혈",
+  "slots": [
+   "부러진 골반뼈",
+   "엉덩허리근(장요근)",
+   "골반안의 정맥과 동맥",
+   "골반 통증, 빈맥, 저혈압, 차고 축축한 피부",
+   "골반 고정, 움직임 최소화, 요도 출혈이 있으면 도뇨 전에 보고"
+  ],
+  "whys": [
+   "",
+   "골반 안쪽 벽을 따라 내려간다",
+   "근육 안쪽으로 큰 혈관들이 뼈에 붙어 지난다",
+   "골반 안은 넓어 겉으로 안 보이게 많은 피가 고인다",
+   "흔들면 엉긴 피가 떨어진다. 요도가 찢어졌을 수도 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Hemorrhage from pelvic fracture",
+  "slotsEn": [
+   "Fractured pelvis",
+   "Iliopsoas",
+   "Pelvic veins and arteries",
+   "Pelvic pain, tachycardia, hypotension, cold clammy skin",
+   "Pelvic binder, minimize movement, report urethral bleeding before catheterization"
+  ],
+  "pin": [
+   205,
+   360
+  ]
+ },
+ {
+  "id": "r1",
+  "kind": "chain",
+  "group": "r",
+  "title": "노신경 손상",
+  "slots": [
+   "위팔뼈 몸통(상완골 간부)",
+   "위팔세갈래근(상완삼두근)",
+   "노신경(요골신경)",
+   "손목처짐, 손등 엄지쪽 감각 저하",
+   "손목·손가락 펴기와 손등 감각 확인, 부목으로 손목 받치기"
+  ],
+  "whys": [
+   "",
+   "위팔뼈 뒷면에 붙어 있다",
+   "이 근육 밑에서 노신경이 뼈를 감고 돈다",
+   "손목을 펴는 근육에 신호가 안 간다",
+   "골절과 석고 전후를 비교해야 새 손상을 안다"
+  ],
+  "isMine": false,
+  "titleEn": "Radial nerve injury",
+  "slotsEn": [
+   "Shaft of the humerus",
+   "Triceps brachii",
+   "Radial nerve",
+   "Wrist drop, decreased sensation over the dorsal thumb side",
+   "Check wrist and finger extension and dorsal sensation, wrist splint"
+  ],
+  "pin": [
+   234,
+   213
+  ]
+ },
+ {
+  "id": "r2",
+  "kind": "chain",
+  "group": "r",
+  "title": "삼각근 주사 부위",
+  "slots": [
+   "어깨뼈봉우리(견봉)",
+   "어깨세모근(삼각근)",
+   "겨드랑신경(액와신경)",
+   "잘못 놓으면 어깨 벌리기 약화, 바깥쪽 감각 저하",
+   "견봉에서 손가락 2~3개 폭 아래, 소량만 주사"
+  ],
+  "whys": [
+   "",
+   "견봉에서 시작해 어깨를 덮는다",
+   "근육 깊은 쪽으로 겨드랑신경이 지난다",
+   "신경이 다치면 이 근육이 힘을 잃는다",
+   "근육이 작아 많은 약을 못 받는다"
+  ],
+  "isMine": false,
+  "titleEn": "Deltoid injection site",
+  "slotsEn": [
+   "Acromion",
+   "Deltoid",
+   "Axillary nerve",
+   "Weak shoulder abduction, decreased lateral sensation if misplaced",
+   "2–3 fingerbreadths below the acromion, small volumes only"
+  ],
+  "pin": [
+   225,
+   147.5
+  ]
+ },
+ {
+  "id": "r3",
+  "kind": "chain",
+  "group": "r",
+  "title": "아래팔 구획증후군",
+  "slots": [
+   "부러진 아래팔뼈(노뼈·자뼈)",
+   "아래팔 굽힘근 구획",
+   "정중신경과 아래팔 동맥",
+   "진통제가 안 듣는 통증, 손가락을 펴줄 때 심한 통증, 감각이상",
+   "즉시 보고, 조이는 것 풀기, 팔은 심장 높이, 얼음 금지"
+  ],
+  "whys": [
+   "",
+   "두 뼈 앞쪽에서 근막에 싸여 있다",
+   "늘어나지 않는 근막 안에 신경과 혈관이 함께 있다",
+   "부기로 압력이 올라 신경부터 굶는다. 맥박은 늦게까지 잡힐 수 있다",
+   "높이 들거나 차게 하면 들어오는 피가 더 준다"
+  ],
+  "isMine": false,
+  "titleEn": "Forearm compartment syndrome",
+  "slotsEn": [
+   "Fractured forearm bones (radius, ulna)",
+   "Flexor compartment of the forearm",
+   "Median nerve and forearm arteries",
+   "Pain unrelieved by analgesics, pain on passive stretch, paresthesia",
+   "Notify immediately, loosen constrictions, arm at heart level, no ice"
+  ],
+  "pin": [
+   252.5,
+   308
+  ]
+ },
+ {
+  "id": "r4",
+  "kind": "chain",
+  "group": "r",
+  "title": "동맥혈가스 채혈",
+  "slots": [
+   "노뼈 붓돌기(요골 경상돌기) 안쪽",
+   "노쪽손목굽힘근 힘줄",
+   "노동맥(요골동맥)",
+   "채혈 뒤 혈종, 손이 차고 창백함",
+   "채혈 전 알렌검사, 채혈 뒤 5분 이상 압박"
+  ],
+  "whys": [
+   "",
+   "손목 앞 엄지쪽에서 만져지는 힘줄이다",
+   "힘줄 바로 바깥쪽에서 노동맥이 뛴다",
+   "동맥은 압력이 높아 쉽게 새고, 막히면 손이 굶는다",
+   "자동맥이 손을 먹여 살릴 수 있는지 먼저 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Arterial blood gas (ABG) sampling",
+  "slotsEn": [
+   "Medial to the radial styloid process",
+   "Flexor carpi radialis tendon",
+   "Radial artery",
+   "Hematoma, cold pale hand after puncture",
+   "Allen test before puncture, pressure for at least 5 minutes after"
+  ],
+  "pin": [
+   266,
+   349
+  ]
+ },
+ {
+  "id": "r5",
+  "kind": "chain",
+  "group": "r",
+  "title": "손목굴증후군",
+  "slots": [
+   "손목뼈(수근골)",
+   "엄지두덩근",
+   "정중신경",
+   "엄지~약지 절반 저림, 밤에 심함, 팔렌·티넬 검사 양성",
+   "밤에 손목 중립 부목, 반복 동작 줄이기"
+  ],
+  "whys": [
+   "",
+   "손목뼈와 인대가 만든 굴 앞에서 시작한다",
+   "굴을 지난 정중신경이 이 근육을 움직인다",
+   "굴이 좁아지면 신경이 눌린다",
+   "손목을 굽히면 굴 속 압력이 올라간다"
+  ],
+  "isMine": false,
+  "titleEn": "Carpal tunnel syndrome (CTS)",
+  "slotsEn": [
+   "Carpal bones",
+   "Thenar muscles",
+   "Median nerve",
+   "Numbness of thumb to half of ring finger, worse at night, positive Phalen and Tinel signs",
+   "Neutral wrist splint at night, reduce repetitive motion"
+  ],
+  "pin": [
+   264,
+   359
+  ]
+ },
+ {
+  "id": "l1",
+  "kind": "chain",
+  "group": "l",
+  "title": "지방색전증",
+  "slots": [
+   "부러진 넙다리뼈 몸통(대퇴골)",
+   "넙다리네갈래근(대퇴사두근)",
+   "골수의 지방과 폐혈관",
+   "골절 1~3일 뒤 숨참, 혼돈, 가슴·겨드랑이 점상출혈",
+   "골절 부위 조기 고정, 산소 공급, 즉시 보고"
+  ],
+  "whys": [
+   "",
+   "넙다리뼈를 둘러싼 큰 근육이다",
+   "뼈 속 지방이 정맥을 타고 폐로 간다",
+   "지방 알갱이가 폐, 뇌, 피부의 작은 혈관을 막는다",
+   "뼈가 움직일수록 지방이 더 새어 나온다"
+  ],
+  "isMine": false,
+  "titleEn": "Fat embolism syndrome (FES)",
+  "slotsEn": [
+   "Fractured shaft of the femur",
+   "Quadriceps femoris",
+   "Bone marrow fat and pulmonary vessels",
+   "Dyspnea, confusion, petechiae on chest and axillae 1–3 days after fracture",
+   "Early fracture immobilization, oxygen, notify immediately"
+  ],
+  "pin": [
+   108,
+   455
+  ]
+ },
+ {
+  "id": "l2",
+  "kind": "chain",
+  "group": "l",
+  "title": "엉덩관절 치환술 뒤 탈구",
+  "slots": [
+   "넙다리뼈 머리와 목(대퇴골 경부)",
+   "중간볼기근(엉덩관절 벌림근)",
+   "인공 엉덩관절",
+   "갑작스러운 통증, 다리 짧아짐, 안쪽으로 돌아감",
+   "다리 사이 벌림베개, 90도 넘게 굽히기·다리 꼬기 금지"
+  ],
+  "whys": [
+   "",
+   "큰돌기에 붙어 다리를 벌린다",
+   "수술로 약해진 이 근육이 관절을 붙잡는다",
+   "뒤로 빠지면 다리가 당겨 올라가고 안으로 돈다",
+   "굽힘, 모음, 안쪽돌림이 겹치면 뒤로 빠진다(후방 접근 기준)"
+  ],
+  "isMine": false,
+  "titleEn": "Dislocation after total hip arthroplasty (THA)",
+  "slotsEn": [
+   "Head and neck of the femur",
+   "Gluteus medius (hip abductors)",
+   "Hip prosthesis",
+   "Sudden pain, leg shortening, internal rotation",
+   "Abduction pillow, no hip flexion beyond 90°, no leg crossing"
+  ],
+  "pin": [
+   108,
+   399
+  ]
+ },
+ {
+  "id": "l3",
+  "kind": "chain",
+  "group": "l",
+  "title": "깊은정맥혈전증",
+  "slots": [
+   "정강뼈와 종아리뼈",
+   "장딴지근·가자미근",
+   "종아리 깊은정맥과 폐동맥",
+   "한쪽 종아리 부기·열감·통증. 갑자기 숨차면 폐색전증 의심",
+   "종아리 마사지 금지, 처방된 예방·항응고 요법, 출혈 관찰"
+  ],
+  "whys": [
+   "",
+   "두 뼈 뒤쪽을 채운 근육이다",
+   "이 근육이 짜줘야 정맥피가 올라간다",
+   "안 움직이면 피가 고여 굳고, 떨어지면 폐로 간다",
+   "문지르면 혈전이 떨어질 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Deep vein thrombosis (DVT)",
+  "slotsEn": [
+   "Tibia and fibula",
+   "Gastrocnemius and soleus",
+   "Deep veins of the calf and pulmonary artery",
+   "Unilateral calf swelling, warmth and pain; sudden dyspnea suggests pulmonary embolism (PE)",
+   "Do not massage the calf, prophylaxis and anticoagulants as prescribed, watch for bleeding"
+  ],
+  "pin": [
+   116.5,
+   568
+  ]
+ },
+ {
+  "id": "l4",
+  "kind": "chain",
+  "group": "l",
+  "title": "온종아리신경 압박",
+  "slots": [
+   "종아리뼈 머리(비골두)",
+   "앞정강근(전경골근)",
+   "온종아리신경(총비골신경)",
+   "발처짐, 발등 감각 저하",
+   "석고·옆누움에서 종아리뼈 머리 눌림 피하기, 발등 굽힘 확인"
+  ],
+  "whys": [
+   "",
+   "종아리뼈 머리 앞쪽 아래로 내려간다",
+   "신경이 뼈 머리를 바로 피부 밑에서 감고 돈다",
+   "발등을 드는 앞정강근이 신호를 못 받는다",
+   "얕게 지나 짧은 압박에도 다친다"
+  ],
+  "isMine": false,
+  "titleEn": "Common fibular (peroneal) nerve compression",
+  "slotsEn": [
+   "Head of the fibula",
+   "Tibialis anterior",
+   "Common fibular (peroneal) nerve",
+   "Foot drop, decreased sensation over the dorsum of the foot",
+   "Avoid pressure on the fibular head in casts and side-lying, check dorsiflexion"
+  ],
+  "pin": [
+   109,
+   523
+  ]
+ },
+ {
+  "id": "l5",
+  "kind": "chain",
+  "group": "l",
+  "title": "황산마그네슘 독성",
+  "slots": [
+   "정강뼈 거친면(무릎 아래)",
+   "넙다리네갈래근(대퇴사두근)",
+   "넙다리신경과 허리척수 2~4번",
+   "무릎반사 소실, 이어서 호흡 억제",
+   "반사·호흡수·소변량 확인, 칼슘글루콘산 준비, 이상 시 중단하고 보고"
+  ],
+  "whys": [
+   "",
+   "무릎힘줄을 통해 이 뼈에 붙는다",
+   "두드린 신호가 이 척수 분절을 돌아 나온다",
+   "마그네슘이 신경근 전달을 막아 반사부터 사라진다",
+   "콩팥으로 나가므로 소변이 줄면 쌓인다"
+  ],
+  "isMine": false,
+  "titleEn": "Magnesium sulfate toxicity",
+  "slotsEn": [
+   "Tibial tuberosity",
+   "Quadriceps femoris",
+   "Femoral nerve and spinal cord L2–L4",
+   "Loss of patellar reflex (deep tendon reflex), then respiratory depression",
+   "Check reflexes, respiratory rate and urine output; calcium gluconate ready; stop infusion and notify"
+  ],
+  "pin": [
+   121.5,
+   528
+  ]
+ },
+ {
+  "id": "l6",
+  "kind": "chain",
+  "group": "l",
+  "title": "당뇨발",
+  "slots": [
+   "발허리뼈 머리(중족골두)",
+   "발 속근육",
+   "말초신경과 발의 작은 혈관",
+   "감각 저하, 굳은살, 아프지 않은 궤양",
+   "매일 발 살피기, 맨발 금지, 발가락 사이에는 로션 금지"
+  ],
+  "whys": [
+   "",
+   "발가락 균형을 잡는 작은 근육이다",
+   "고혈당이 이 신경과 혈관을 망가뜨린다",
+   "근육이 약해져 한 곳만 눌리는데 아픈 줄 모른다",
+   "못 느끼므로 눈으로 찾아야 한다. 습하면 짓무른다"
+  ],
+  "isMine": false,
+  "titleEn": "Diabetic foot",
+  "slotsEn": [
+   "Metatarsal heads",
+   "Intrinsic muscles of the foot",
+   "Peripheral nerves and small vessels of the foot",
+   "Decreased sensation, callus, painless ulcer",
+   "Inspect feet daily, never go barefoot, no lotion between the toes"
+  ],
+  "pin": [
+   122,
+   628
+  ]
+ },
+ {
+  "id": "n1",
+  "kind": "card",
+  "group": "n",
+  "title": "혈청 칼륨 정상범위와, 높을 때 심전도",
+  "slots": [
+   "3.5~5.0 mEq/L. 높으면 뾰족한 T파"
+  ],
+  "whys": [
+   "칼륨은 심장근육의 전기를 다시 채운다. 낮으면 U파가 보인다"
+  ],
+  "isMine": false,
+  "titleEn": "Serum potassium (K⁺); ECG in hyperkalemia",
+  "slotsEn": [
+   "3.5–5.0 mEq/L. Hyperkalemia: peaked T waves"
+  ]
+ },
+ {
+  "id": "n2",
+  "kind": "card",
+  "group": "n",
+  "title": "혈청 나트륨 정상범위와, 낮을 때 증상",
+  "slots": [
+   "135~145 mEq/L. 낮으면 두통, 혼돈, 경련"
+  ],
+  "whys": [
+   "피가 묽어지면 물이 뇌세포로 들어가 붓는다"
+  ],
+  "isMine": false,
+  "titleEn": "Serum sodium (Na⁺); hyponatremia",
+  "slotsEn": [
+   "135–145 mEq/L. Hyponatremia: headache, confusion, seizures"
+  ]
+ },
+ {
+  "id": "n3",
+  "kind": "card",
+  "group": "n",
+  "title": "혈청 총칼슘 정상범위와, 낮을 때 징후",
+  "slots": [
+   "약 8.6~10.2 mg/dL. 낮으면 테타니, 크보스테크·트루소 징후"
+  ],
+  "whys": [
+   "칼슘이 낮으면 신경이 쉽게 흥분한다"
+  ],
+  "isMine": false,
+  "titleEn": "Serum total calcium (Ca²⁺); hypocalcemia",
+  "slotsEn": [
+   "About 8.6–10.2 mg/dL. Hypocalcemia: tetany, Chvostek and Trousseau signs"
+  ]
+ },
+ {
+  "id": "n4",
+  "kind": "card",
+  "group": "n",
+  "title": "동맥혈 pH, PaCO₂, HCO₃⁻ 정상범위",
+  "slots": [
+   "pH 7.35~7.45, PaCO₂ 35~45 mmHg, HCO₃⁻ 22~26 mEq/L"
+  ],
+  "whys": [
+   "PaCO₂는 폐, HCO₃⁻는 콩팥이 맡는다"
+  ],
+  "isMine": false,
+  "titleEn": "Arterial blood gas (ABG) normal values",
+  "slotsEn": [
+   "pH 7.35–7.45, PaCO₂ 35–45 mmHg, HCO₃⁻ 22–26 mEq/L"
+  ]
+ },
+ {
+  "id": "n5",
+  "kind": "card",
+  "group": "n",
+  "title": "pH 7.30, PaCO₂ 55, HCO₃⁻ 24는?",
+  "slots": [
+   "호흡산증(보상 전)"
+  ],
+  "whys": [
+   "pH는 산성, 이산화탄소가 높다. 숨을 못 내쉬는 상태다"
+  ],
+  "isMine": false,
+  "titleEn": "ABG interpretation",
+  "slotsEn": [
+   "Respiratory acidosis (uncompensated)"
+  ]
+ },
+ {
+  "id": "n6",
+  "kind": "card",
+  "group": "n",
+  "title": "의식 있는 저혈당 환자(70 mg/dL 미만)에게 먼저 할 일",
+  "slots": [
+   "흡수 빠른 당 15 g, 15분 뒤 다시 측정"
+  ],
+  "whys": [
+   "초콜릿은 지방 때문에 흡수가 늦다"
+  ],
+  "isMine": false,
+  "titleEn": "Hypoglycemia (< 70 mg/dL), conscious patient",
+  "slotsEn": [
+   "15 g of fast-acting carbohydrate, recheck in 15 minutes (15-15 rule)"
+  ]
+ },
+ {
+  "id": "n7",
+  "kind": "card",
+  "group": "n",
+  "title": "성인의 최소 시간당 소변량",
+  "slots": [
+   "약 30 mL/시간 (0.5 mL/kg/시간)"
+  ],
+  "whys": [
+   "이보다 적으면 콩팥으로 가는 피가 부족하다는 신호다"
+  ],
+  "isMine": false,
+  "titleEn": "Minimum hourly urine output (adult)",
+  "slotsEn": [
+   "About 30 mL/hr (0.5 mL/kg/hr)"
+  ]
+ },
+ {
+  "id": "n8",
+  "kind": "card",
+  "group": "n",
+  "title": "디곡신을 주기 전 확인과, 보류 기준(성인)",
+  "slots": [
+   "심첨맥박 1분 측정, 60회 미만이면 보류하고 보고"
+  ],
+  "whys": [
+   "디곡신은 맥박을 늦춘다. 저칼륨이면 독성이 커진다"
+  ],
+  "isMine": false,
+  "titleEn": "Digoxin: check before giving, hold criteria",
+  "slotsEn": [
+   "Apical pulse for 1 full minute; hold and notify if below 60 bpm"
+  ]
+ },
+ {
+  "id": "n9",
+  "kind": "card",
+  "group": "n",
+  "title": "와파린의 검사와 흔한 목표 INR",
+  "slots": [
+   "PT/INR, 보통 2.0~3.0"
+  ],
+  "whys": [
+   "헤파린은 aPTT로 본다. 와파린 길항제는 비타민 K"
+  ],
+  "isMine": false,
+  "titleEn": "Warfarin: lab test and target INR",
+  "slotsEn": [
+   "PT/INR, usually 2.0–3.0"
+  ]
+ },
+ {
+  "id": "n10",
+  "kind": "card",
+  "group": "n",
+  "title": "혈소판 정상범위와 출혈주의",
+  "slots": [
+   "15만~45만/μL. 5만 미만이면 출혈주의 강화"
+  ],
+  "whys": [
+   "2만 미만이면 저절로 출혈할 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Platelet count; bleeding precautions",
+  "slotsEn": [
+   "150,000–450,000/μL. Bleeding precautions below 50,000"
+  ]
+ },
+ {
+  "id": "n11",
+  "kind": "card",
+  "group": "n",
+  "title": "글래스고혼수척도(GCS) 범위와 기도확보를 고려하는 점수",
+  "slots": [
+   "3~15점, 8점 이하"
+  ],
+  "whys": [
+   "눈 4 + 말 5 + 움직임 6 = 15"
+  ],
+  "isMine": false,
+  "titleEn": "Glasgow Coma Scale (GCS)",
+  "slotsEn": [
+   "3–15 points; consider airway protection at 8 or below"
+  ]
+ },
+ {
+  "id": "n12",
+  "kind": "card",
+  "group": "n",
+  "title": "성인 두개내압 정상범위",
+  "slots": [
+   "약 5~15 mmHg"
+  ],
+  "whys": [
+   "20~22를 넘어 지속되면 치료가 필요한 상승으로 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Intracranial pressure (ICP), adult",
+  "slotsEn": [
+   "About 5–15 mmHg"
+  ]
+ },
+ {
+  "id": "d1",
+  "kind": "card",
+  "group": "d",
+  "title": "좌심부전과 우심부전: 어디에 고이나?",
+  "slots": [
+   "좌심부전은 폐(숨참), 우심부전은 온몸(다리 부종, 목정맥 팽대, 간비대)"
+  ],
+  "whys": [
+   "막힌 방의 바로 뒤쪽에 피가 고인다"
+  ],
+  "isMine": false,
+  "titleEn": "Left-sided vs right-sided heart failure",
+  "slotsEn": [
+   "Left: pulmonary congestion (dyspnea). Right: systemic congestion (peripheral edema, JVD, hepatomegaly)"
+  ]
+ },
+ {
+  "id": "d2",
+  "kind": "card",
+  "group": "d",
+  "title": "저혈당과 고혈당: 피부는?",
+  "slots": [
+   "저혈당은 차고 축축, 고혈당은 따뜻하고 건조"
+  ],
+  "whys": [
+   "저혈당은 교감신경의 식은땀, 고혈당은 소변으로 빠진 탈수"
+  ],
+  "isMine": false,
+  "titleEn": "Hypoglycemia vs hyperglycemia: skin",
+  "slotsEn": [
+   "Hypoglycemia: cold and clammy. Hyperglycemia: warm and dry"
+  ]
+ },
+ {
+  "id": "d3",
+  "kind": "card",
+  "group": "d",
+  "title": "갑상샘 항진과 저하: 체온과 체중은?",
+  "slots": [
+   "항진은 더위를 못 참고 체중 감소, 저하는 추위를 못 참고 체중 증가"
+  ],
+  "whys": [
+   "갑상샘호르몬은 몸의 가속페달이다"
+  ],
+  "isMine": false,
+  "titleEn": "Hyperthyroidism vs hypothyroidism",
+  "slotsEn": [
+   "Hyper: heat intolerance, weight loss. Hypo: cold intolerance, weight gain"
+  ]
+ },
+ {
+  "id": "d4",
+  "kind": "card",
+  "group": "d",
+  "title": "위궤양과 십이지장궤양: 식사 뒤 통증은?",
+  "slots": [
+   "위궤양은 먹으면 아프고, 십이지장궤양은 먹으면 덜하고 빈속·밤에 아프다"
+  ],
+  "whys": [
+   "음식이 위산을 부르느냐, 잠깐 막아주느냐의 차이"
+  ],
+  "isMine": false,
+  "titleEn": "Gastric ulcer vs duodenal ulcer",
+  "slotsEn": [
+   "Gastric: pain with eating. Duodenal: relieved by eating, pain when fasting and at night"
+  ]
+ },
+ {
+  "id": "d5",
+  "kind": "card",
+  "group": "d",
+  "title": "당뇨케톤산증(DKA)과 고혈당고삼투상태(HHS): 케톤은?",
+  "slots": [
+   "DKA는 케톤과 산증, 쿠스마울 호흡. HHS는 케톤이 거의 없고 혈당이 훨씬 높다"
+  ],
+  "whys": [
+   "인슐린이 조금이라도 있으면 지방을 덜 태운다"
+  ],
+  "isMine": false,
+  "titleEn": "Diabetic ketoacidosis (DKA) vs hyperosmolar hyperglycemic state (HHS)",
+  "slotsEn": [
+   "DKA: ketones, acidosis, Kussmaul respirations. HHS: minimal ketones, much higher glucose"
+  ]
+ },
+ {
+  "id": "d6",
+  "kind": "card",
+  "group": "d",
+  "title": "동맥과 정맥 문제가 있는 다리: 올릴까 내릴까?",
+  "slots": [
+   "동맥은 내리고, 정맥은 올린다"
+  ],
+  "whys": [
+   "동맥은 피가 못 내려가고, 정맥은 피가 못 올라온다"
+  ],
+  "isMine": false,
+  "titleEn": "Arterial vs venous insufficiency: leg position",
+  "slotsEn": [
+   "Arterial: dangle (dependent). Venous: elevate"
+  ]
+ },
+ {
+  "id": "d7",
+  "kind": "card",
+  "group": "d",
+  "title": "태반조기박리와 전치태반: 통증은?",
+  "slots": [
+   "조기박리는 아프고 배가 단단함, 전치태반은 통증 없는 선홍색 출혈"
+  ],
+  "whys": [
+   "전치태반이 의심되면 내진하지 않는다"
+  ],
+  "isMine": false,
+  "titleEn": "Placental abruption vs placenta previa",
+  "slotsEn": [
+   "Abruption: painful, rigid abdomen. Previa: painless bright red bleeding"
+  ]
+ },
+ {
+  "id": "d8",
+  "kind": "card",
+  "group": "d",
+  "title": "섬망과 치매: 시작과 경과는?",
+  "slots": [
+   "섬망은 갑자기 와서 오르내리고, 치매는 서서히 진행"
+  ],
+  "whys": [
+   "섬망은 원인을 찾으면 되돌릴 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Delirium vs dementia",
+  "slotsEn": [
+   "Delirium: acute onset, fluctuating. Dementia: gradual, progressive"
+  ]
+ },
+ {
+  "id": "d9",
+  "kind": "card",
+  "group": "d",
+  "title": "공기주의와 비말주의: 대표 질환과 마스크는?",
+  "slots": [
+   "공기는 결핵·홍역·수두에 N95와 음압실, 비말은 인플루엔자·백일해에 수술용 마스크"
+  ],
+  "whys": [
+   "작은 알갱이는 공기에 오래 떠 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Airborne vs droplet precautions",
+  "slotsEn": [
+   "Airborne: tuberculosis, measles, varicella; N95 and negative-pressure room. Droplet: influenza, pertussis; surgical mask"
+  ]
+ },
+ {
+  "id": "d10",
+  "kind": "card",
+  "group": "d",
+  "title": "크론병과 궤양성대장염: 위치는?",
+  "slots": [
+   "크론병은 입~항문을 건너뛰며 전층, 궤양성대장염은 곧창자부터 이어지며 점막층"
+  ],
+  "whys": [
+   "궤양성대장염에 피 섞인 설사가 더 흔하다"
+  ],
+  "isMine": false,
+  "titleEn": "Crohn disease vs ulcerative colitis",
+  "slotsEn": [
+   "Crohn: mouth to anus, skip lesions, transmural. UC: continuous from the rectum, mucosal"
+  ]
+ },
+ {
+  "id": "s1",
+  "kind": "card",
+  "group": "s",
+  "title": "복부 신체사정 순서",
+  "slots": [
+   "시진 → 청진 → 타진 → 촉진"
+  ],
+  "whys": [
+   "먼저 만지면 장음이 바뀐다"
+  ],
+  "isMine": false,
+  "titleEn": "Abdominal assessment sequence",
+  "slotsEn": [
+   "Inspection → Auscultation → Percussion → Palpation"
+  ]
+ },
+ {
+  "id": "s2",
+  "kind": "card",
+  "group": "s",
+  "title": "개인보호구 벗는 순서(기본 방식)",
+  "slots": [
+   "장갑 → 고글·안면보호구 → 가운 → 마스크"
+  ],
+  "whys": [
+   "가장 더러운 것부터, 마스크는 방을 나와 마지막에. 기관 지침을 따른다"
+  ],
+  "isMine": false,
+  "titleEn": "Doffing PPE",
+  "slotsEn": [
+   "Gloves → Goggles/face shield → Gown → Mask"
+  ]
+ },
+ {
+  "id": "s3",
+  "kind": "card",
+  "group": "s",
+  "title": "개인보호구 입는 순서",
+  "slots": [
+   "가운 → 마스크 → 고글·안면보호구 → 장갑"
+  ],
+  "whys": [
+   "장갑이 가운 소매를 덮어야 한다"
+  ],
+  "isMine": false,
+  "titleEn": "Donning PPE",
+  "slotsEn": [
+   "Gown → Mask → Goggles/face shield → Gloves"
+  ]
+ },
+ {
+  "id": "s4",
+  "kind": "card",
+  "group": "s",
+  "title": "속효성과 중간형(NPH) 인슐린을 섞을 때 먼저 뽑는 것",
+  "slots": [
+   "속효성(맑은 것) 먼저, 중간형(뿌연 것) 나중"
+  ],
+  "whys": [
+   "맑은 병에 뿌연 약이 들어가면 작용이 달라진다"
+  ],
+  "isMine": false,
+  "titleEn": "Mixing regular and NPH insulin",
+  "slotsEn": [
+   "Regular (clear) first, then NPH (cloudy)"
+  ]
+ },
+ {
+  "id": "s5",
+  "kind": "card",
+  "group": "s",
+  "title": "수혈 중 오한·발열·허리통증이 생기면 가장 먼저",
+  "slots": [
+   "수혈을 즉시 멈춘다 → 새 수액줄로 생리식염수 → 활력징후와 보고"
+  ],
+  "whys": [
+   "들어간 양이 적을수록 반응이 가볍다. 첫 15분을 지켜본다"
+  ],
+  "isMine": false,
+  "titleEn": "Transfusion reaction: first action",
+  "slotsEn": [
+   "Stop the transfusion → Normal saline with new tubing → Vital signs and notify"
+  ]
+ },
+ {
+  "id": "s6",
+  "kind": "card",
+  "group": "s",
+  "title": "기관 흡인 순서의 핵심",
+  "slots": [
+   "미리 산소 → 흡인 없이 넣기 → 빼면서 10~15초 안에 흡인"
+  ],
+  "whys": [
+   "흡인은 산소도 함께 빨아낸다"
+  ],
+  "isMine": false,
+  "titleEn": "Endotracheal suctioning",
+  "slotsEn": [
+   "Pre-oxygenate → Insert without suction → Suction while withdrawing, within 10–15 seconds"
+  ]
+ },
+ {
+  "id": "s7",
+  "kind": "card",
+  "group": "s",
+  "title": "병동 화재 때 RACE",
+  "slots": [
+   "구조(Rescue) → 경보(Alarm) → 차단(Contain) → 진화(Extinguish)"
+  ],
+  "whys": [
+   "사람이 먼저고, 문을 닫아 불길을 가둔다"
+  ],
+  "isMine": false,
+  "titleEn": "Fire response: RACE",
+  "slotsEn": [
+   "Rescue → Alarm → Contain → Extinguish"
+  ]
+ },
+ {
+  "id": "s8",
+  "kind": "card",
+  "group": "s",
+  "title": "성인 심정지 발견 순서(의료인, 혼자)",
+  "slots": [
+   "반응 확인 → 도움 요청·제세동기 → 호흡과 맥박 10초 이내 확인 → 가슴압박 30 : 호흡 2"
+  ],
+  "whys": [
+   "제세동이 빠를수록 산다"
+  ],
+  "isMine": false,
+  "titleEn": "Adult cardiac arrest (BLS, single rescuer)",
+  "slotsEn": [
+   "Check responsiveness → Call for help and AED → Check breathing and pulse within 10 seconds → 30 compressions : 2 breaths"
+  ]
+ },
+ {
+  "id": "t1",
+  "kind": "card",
+  "group": "t",
+  "title": "-ectomy",
+  "slots": [
+   "잘라냄(절제). appendectomy 충수절제술"
+  ],
+  "whys": [
+   "ec(밖으로) + tomy(자르기)"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t2",
+  "kind": "card",
+  "group": "t",
+  "title": "-ostomy",
+  "slots": [
+   "구멍을 냄. colostomy 결장창냄술"
+  ],
+  "whys": [
+   "stoma는 입, 구멍"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t3",
+  "kind": "card",
+  "group": "t",
+  "title": "-otomy",
+  "slots": [
+   "째서 엶(절개). tracheotomy 기관절개"
+  ],
+  "whys": [
+   "구멍을 남기면 -ostomy, 째기만 하면 -otomy"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t4",
+  "kind": "card",
+  "group": "t",
+  "title": "-itis",
+  "slots": [
+   "염증. hepatitis 간염"
+  ],
+  "whys": [
+   "-osis는 상태나 변성"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t5",
+  "kind": "card",
+  "group": "t",
+  "title": "-emia / -uria",
+  "slots": [
+   "피 속 / 소변 속. hyperglycemia 고혈당, hematuria 혈뇨"
+  ],
+  "whys": [
+   "같은 물질도 어디 있느냐로 말이 바뀐다"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t6",
+  "kind": "card",
+  "group": "t",
+  "title": "-plegia / -paresis",
+  "slots": [
+   "완전마비 / 부분마비(약화). hemiplegia 편마비"
+  ],
+  "whys": [
+   "paresis는 힘이 남아 있다"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t7",
+  "kind": "card",
+  "group": "t",
+  "title": "brady- / tachy-",
+  "slots": [
+   "느림 / 빠름. bradycardia 서맥, tachypnea 빈호흡"
+  ],
+  "whys": [
+   "뒤에 -cardia면 맥박, -pnea면 호흡"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t8",
+  "kind": "card",
+  "group": "t",
+  "title": "oligo- / an- / poly- + uria",
+  "slots": [
+   "핍뇨 / 무뇨 / 다뇨"
+  ],
+  "whys": [
+   "적은, 없는, 많은"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t9",
+  "kind": "card",
+  "group": "t",
+  "title": "nephr(o)- / ren(o)-",
+  "slots": [
+   "콩팥. nephritis 신장염, renal 신장의"
+  ],
+  "whys": [
+   "앞은 그리스어, 뒤는 라틴어"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t10",
+  "kind": "card",
+  "group": "t",
+  "title": "cholecyst(o)-",
+  "slots": [
+   "쓸개. cholecystectomy 담낭절제술"
+  ],
+  "whys": [
+   "chole(쓸개즙) + cyst(주머니)"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t11",
+  "kind": "card",
+  "group": "t",
+  "title": "dys- + phagia / phasia / pnea / uria",
+  "slots": [
+   "삼킴곤란 / 언어장애 / 호흡곤란 / 배뇨통"
+  ],
+  "whys": [
+   "phagia는 먹기, phasia는 말하기"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t12",
+  "kind": "card",
+  "group": "t",
+  "title": "NPO / PRN",
+  "slots": [
+   "입으로 아무것도 안 됨(금식) / 필요할 때"
+  ],
+  "whys": [
+   "nil per os / pro re nata"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t13",
+  "kind": "card",
+  "group": "t",
+  "title": "bid / tid / qid",
+  "slots": [
+   "하루 2번 / 3번 / 4번"
+  ],
+  "whys": [
+   "bi 2, ter 3, quater 4"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "t14",
+  "kind": "card",
+  "group": "t",
+  "title": "ac / pc",
+  "slots": [
+   "식전 / 식후"
+  ],
+  "whys": [
+   "ante는 앞, post는 뒤. cibum은 음식"
+  ],
+  "isMine": false
+ },
+ {
+  "id": "fn1",
+  "kind": "card",
+  "group": "fn",
+  "title": "성인 활력징후 정상범위: 체온, 맥박, 호흡, 혈압",
+  "slots": [
+   "36.1~37.2℃, 60~100회/분, 12~20회/분, 120/80 mmHg 미만"
+  ],
+  "whys": [
+   "한 번의 값보다 그 사람의 평소 값과 추세를 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Vital signs"
+ },
+ {
+  "id": "fn2",
+  "kind": "card",
+  "group": "fn",
+  "title": "근육주사 각도와 Z-track 기법의 이유",
+  "slots": [
+   "90도. 피부를 옆으로 당긴 채 찌르고 뺀 뒤 놓는다"
+  ],
+  "whys": [
+   "바늘길이 어긋나 약이 피하조직으로 새지 않는다"
+  ],
+  "isMine": false,
+  "titleEn": "Intramuscular injection, Z-track"
+ },
+ {
+  "id": "fn3",
+  "kind": "card",
+  "group": "fn",
+  "title": "피하주사 각도와, 인슐린·헤파린 주사 뒤 할 일",
+  "slots": [
+   "45~90도. 문지르지 않는다"
+  ],
+  "whys": [
+   "문지르면 흡수가 빨라지거나 멍이 든다"
+  ],
+  "isMine": false,
+  "titleEn": "Subcutaneous injection"
+ },
+ {
+  "id": "fn4",
+  "kind": "card",
+  "group": "fn",
+  "title": "피내주사 각도와 제대로 들어간 표시",
+  "slots": [
+   "5~15도. 작은 팽진이 생긴다"
+  ],
+  "whys": [
+   "진피에 얕게 고여야 반응을 읽을 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Intradermal injection, wheal"
+ },
+ {
+  "id": "fn5",
+  "kind": "card",
+  "group": "fn",
+  "title": "투약의 5가지 원칙(5 rights)",
+  "slots": [
+   "정확한 대상자, 약, 용량, 경로, 시간"
+  ],
+  "whys": [
+   "여기에 투약 이유와 기록을 더해 7가지로 가르치기도 한다"
+  ],
+  "isMine": false,
+  "titleEn": "Five rights of medication administration"
+ },
+ {
+  "id": "fn6",
+  "kind": "card",
+  "group": "fn",
+  "title": "손위생을 해야 하는 5가지 시점",
+  "slots": [
+   "환자 접촉 전, 청결·무균 처치 전, 체액 노출 뒤, 환자 접촉 뒤, 환자 주변 접촉 뒤"
+  ],
+  "whys": [
+   "손이 병원 감염의 가장 흔한 길이다"
+  ],
+  "isMine": false,
+  "titleEn": "Five moments for hand hygiene"
+ },
+ {
+  "id": "fn7",
+  "kind": "card",
+  "group": "fn",
+  "title": "유치도뇨관 소변주머니의 위치",
+  "slots": [
+   "방광보다 아래, 바닥에는 닿지 않게"
+  ],
+  "whys": [
+   "소변이 거꾸로 흐르면 요로감염이 생긴다"
+  ],
+  "isMine": false,
+  "titleEn": "Indwelling urinary catheter"
+ },
+ {
+  "id": "fn8",
+  "kind": "card",
+  "group": "fn",
+  "title": "비위관 위치를 확인하는 가장 정확한 방법",
+  "slots": [
+   "X선 촬영. 침상에서는 흡인액 pH(5 이하)"
+  ],
+  "whys": [
+   "공기를 넣어 듣는 방법은 폐에 들어가도 소리가 날 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Nasogastric tube placement"
+ },
+ {
+  "id": "fn9",
+  "kind": "card",
+  "group": "fn",
+  "title": "경관영양을 할 때의 체위",
+  "slots": [
+   "상체를 30~45도 올리고, 끝난 뒤 30~60분 유지"
+  ],
+  "whys": [
+   "역류와 흡인을 막는다"
+  ],
+  "isMine": false,
+  "titleEn": "Enteral tube feeding"
+ },
+ {
+  "id": "fn10",
+  "kind": "card",
+  "group": "fn",
+  "title": "욕창 위험을 보는 도구와 위험 점수",
+  "slots": [
+   "브레이든 척도. 18점 이하면 위험, 낮을수록 위험"
+  ],
+  "whys": [
+   "감각, 습기, 활동, 움직임, 영양, 마찰·전단력 여섯 항목"
+  ],
+  "isMine": false,
+  "titleEn": "Braden scale"
+ },
+ {
+  "id": "fn11",
+  "kind": "card",
+  "group": "fn",
+  "title": "비강캐뉼라의 산소 유량과 흡입산소농도",
+  "slots": [
+   "1~6 L/분, 약 24~44%"
+  ],
+  "whys": [
+   "1 L가 늘 때마다 약 4%씩 오른다"
+  ],
+  "isMine": false,
+  "titleEn": "Nasal cannula, FiO₂"
+ },
+ {
+  "id": "fn12",
+  "kind": "card",
+  "group": "fn",
+  "title": "수혈을 시작하고 처음 15분",
+  "slots": [
+   "천천히 주입하며 곁에서 관찰. 한 단위는 4시간 이내에 끝낸다"
+  ],
+  "whys": [
+   "심한 수혈반응은 대개 초기에 나타나고, 오래 두면 세균이 자란다"
+  ],
+  "isMine": false,
+  "titleEn": "Blood transfusion"
+ },
+ {
+  "id": "ad1",
+  "kind": "card",
+  "group": "ad",
+  "title": "뇌졸중을 알아보는 FAST",
+  "slots": [
+   "Face 얼굴 처짐, Arm 팔 힘 빠짐, Speech 말 어눌함, Time 즉시 신고"
+  ],
+  "whys": [
+   "치료할 수 있는 시간이 짧아 발견이 곧 치료다"
+  ],
+  "isMine": false,
+  "titleEn": "Stroke, FAST"
+ },
+ {
+  "id": "ad2",
+  "kind": "card",
+  "group": "ad",
+  "title": "허혈성 뇌졸중에서 정맥 혈전용해제를 쓸 수 있는 시간",
+  "slots": [
+   "증상이 시작된 뒤 4.5시간 이내"
+  ],
+  "whys": [
+   "늦으면 살릴 뇌조직보다 출혈 위험이 커진다"
+  ],
+  "isMine": false,
+  "titleEn": "Thrombolysis, alteplase"
+ },
+ {
+  "id": "ad3",
+  "kind": "card",
+  "group": "ad",
+  "title": "협심증에서 니트로글리세린 설하정 쓰는 법",
+  "slots": [
+   "5분 간격으로 최대 3회. 가라앉지 않으면 심근경색 의심"
+  ],
+  "whys": [
+   "혈관을 넓혀 심장의 일을 줄인다. 저혈압과 두통에 주의"
+  ],
+  "isMine": false,
+  "titleEn": "Nitroglycerin"
+ },
+ {
+  "id": "ad4",
+  "kind": "card",
+  "group": "ad",
+  "title": "당뇨병 진단 기준",
+  "slots": [
+   "공복혈당 126 mg/dL 이상, 당화혈색소 6.5% 이상, 당부하 2시간 혈당 200 mg/dL 이상, 또는 증상이 있으면서 무작위 혈당 200 mg/dL 이상"
+  ],
+  "whys": [
+   "당화혈색소는 지난 2~3개월의 평균 혈당을 보여준다"
+  ],
+  "isMine": false,
+  "titleEn": "Diabetes mellitus, HbA1c"
+ },
+ {
+  "id": "ad5",
+  "kind": "card",
+  "group": "ad",
+  "title": "고혈압의 기준",
+  "slots": [
+   "140/90 mmHg 이상"
+  ],
+  "whys": [
+   "두 번 이상 방문해 잰 값으로 판단한다"
+  ],
+  "isMine": false,
+  "titleEn": "Hypertension"
+ },
+ {
+  "id": "ad6",
+  "kind": "card",
+  "group": "ad",
+  "title": "만성콩팥병 환자의 식이",
+  "slots": [
+   "단백질, 나트륨, 칼륨, 인을 제한하고 수분을 조절"
+  ],
+  "whys": [
+   "콩팥이 내보내지 못하는 것들이다"
+  ],
+  "isMine": false,
+  "titleEn": "Chronic kidney disease"
+ },
+ {
+  "id": "ad7",
+  "kind": "card",
+  "group": "ad",
+  "title": "혈액투석용 동정맥루가 있는 팔에서 금지하는 것과 확인할 것",
+  "slots": [
+   "혈압 측정, 채혈, 주사 금지. 진동(thrill)과 잡음(bruit) 확인"
+  ],
+  "whys": [
+   "혈관이 막히면 투석 통로를 잃는다"
+  ],
+  "isMine": false,
+  "titleEn": "Arteriovenous fistula"
+ },
+ {
+  "id": "ad8",
+  "kind": "card",
+  "group": "ad",
+  "title": "화상 면적을 어림하는 9의 법칙(성인)",
+  "slots": [
+   "머리 9, 팔 각 9, 몸통 앞 18, 뒤 18, 다리 각 18, 회음부 1"
+  ],
+  "whys": [
+   "면적으로 수액량을 정한다"
+  ],
+  "isMine": false,
+  "titleEn": "Rule of nines"
+ },
+ {
+  "id": "ad9",
+  "kind": "card",
+  "group": "ad",
+  "title": "화상 첫 24시간 수액량(파크랜드 공식)",
+  "slots": [
+   "4 mL × 체중(kg) × 화상면적(%). 첫 8시간에 절반"
+  ],
+  "whys": [
+   "화상 직후 혈관 밖으로 물이 가장 많이 샌다. 최근 미국화상학회는 성인에게 2 mL로 시작하기를 권한다"
+  ],
+  "isMine": false,
+  "titleEn": "Parkland formula"
+ },
+ {
+  "id": "ad10",
+  "kind": "card",
+  "group": "ad",
+  "title": "쿠싱증후군과 애디슨병",
+  "slots": [
+   "쿠싱은 코르티솔 과다: 달덩이 얼굴, 고혈당, 고혈압. 애디슨은 부족: 저혈압, 저혈당, 색소침착"
+  ],
+  "whys": [
+   "코르티솔은 혈당과 혈압을 올리는 호르몬이다"
+  ],
+  "isMine": false,
+  "titleEn": "Cushing syndrome vs Addison disease"
+ },
+ {
+  "id": "ad11",
+  "kind": "card",
+  "group": "ad",
+  "title": "항암치료 뒤 호중구감소증 주의",
+  "slots": [
+   "절대호중구수 500/μL 미만이면 보호격리, 날음식과 생화 피하기, 열이 나면 즉시 보고"
+  ],
+  "whys": [
+   "열이 유일한 감염 신호일 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Neutropenia, absolute neutrophil count"
+ },
+ {
+  "id": "ad12",
+  "kind": "card",
+  "group": "ad",
+  "title": "수술 뒤 열의 원인 5W",
+  "slots": [
+   "Wind 폐(1~2일), Water 요로(3~5일), Walking 정맥혈전(4~6일), Wound 상처(5~7일), Wonder drugs 약"
+  ],
+  "whys": [
+   "수술 뒤 며칠째인지로 원인을 좁힌다"
+  ],
+  "isMine": false,
+  "titleEn": "Postoperative fever, 5 W's"
+ },
+ {
+  "id": "mt1",
+  "kind": "card",
+  "group": "mt",
+  "title": "분만예정일 계산(네겔레 법칙)",
+  "slots": [
+   "마지막 월경 첫날에 7일을 더하고 달에서 3을 뺀다"
+  ],
+  "whys": [
+   "임신 기간을 280일(40주)로 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Naegele's rule"
+ },
+ {
+  "id": "mt2",
+  "kind": "card",
+  "group": "mt",
+  "title": "산과력 GTPAL",
+  "slots": [
+   "Gravida 임신 횟수, Term 만삭분만, Preterm 조산, Abortion 유산, Living 생존아"
+  ],
+  "whys": [
+   "다섯 숫자로 산과력을 한 줄에 적는다"
+  ],
+  "isMine": false,
+  "titleEn": "GTPAL"
+ },
+ {
+  "id": "mt3",
+  "kind": "card",
+  "group": "mt",
+  "title": "태아심박동수 정상범위",
+  "slots": [
+   "110~160회/분"
+  ],
+  "whys": [
+   "벗어나면 태아의 산소 상태를 의심한다"
+  ],
+  "isMine": false,
+  "titleEn": "Fetal heart rate"
+ },
+ {
+  "id": "mt4",
+  "kind": "card",
+  "group": "mt",
+  "title": "태아심박 감속 세 가지의 원인",
+  "slots": [
+   "조기 감속은 아두 압박, 후기 감속은 태반기능부전, 가변 감속은 제대 압박"
+  ],
+  "whys": [
+   "VEAL CHOP: Variable-Cord, Early-Head, Acceleration-OK, Late-Placenta"
+  ],
+  "isMine": false,
+  "titleEn": "Early, late, variable decelerations"
+ },
+ {
+  "id": "mt5",
+  "kind": "card",
+  "group": "mt",
+  "title": "후기 감속이 보일 때 간호",
+  "slots": [
+   "왼쪽으로 눕히기, 옥시토신 중단, 수액, 보고. 산소는 산모가 저산소증일 때"
+  ],
+  "whys": [
+   "자궁과 태반으로 가는 피를 늘린다. 산소를 늘 주던 방식은 이제 권하지 않는다"
+  ],
+  "isMine": false,
+  "titleEn": "Intrauterine resuscitation"
+ },
+ {
+  "id": "mt6",
+  "kind": "card",
+  "group": "mt",
+  "title": "전자간증의 기준",
+  "slots": [
+   "임신 20주 이후 혈압 140/90 mmHg 이상과 단백뇨. 단백뇨가 없어도 혈소판 감소, 폐부종 같은 중증 소견이 있으면 해당. 경련이 생기면 자간증"
+  ],
+  "whys": [
+   "황산마그네슘으로 경련을 예방한다"
+  ],
+  "isMine": false,
+  "titleEn": "Preeclampsia, eclampsia"
+ },
+ {
+  "id": "mt7",
+  "kind": "card",
+  "group": "mt",
+  "title": "분만 1~4기",
+  "slots": [
+   "1기 개대기(자궁목 10 cm까지), 2기 만출기(아기), 3기 태반기, 4기 회복기(분만 뒤 1~4시간)"
+  ],
+  "whys": [
+   "4기에 산후출혈이 가장 잘 생긴다"
+  ],
+  "isMine": false,
+  "titleEn": "Stages of labor"
+ },
+ {
+  "id": "mt8",
+  "kind": "card",
+  "group": "mt",
+  "title": "아프가 점수의 항목과 재는 시점",
+  "slots": [
+   "심박수, 호흡, 근긴장, 반사, 피부색 각 0~2점. 출생 1분과 5분. 7~10점이 정상"
+  ],
+  "whys": [
+   "1분 점수는 출생 직후 상태, 5분 점수는 적응을 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Apgar score"
+ },
+ {
+  "id": "mt9",
+  "kind": "card",
+  "group": "mt",
+  "title": "산후 오로의 변화 순서",
+  "slots": [
+   "적색(1~3일) → 갈색(4~10일) → 백색(10일 이후)"
+  ],
+  "whys": [
+   "다시 붉어지거나 냄새가 나면 출혈·감염 의심"
+  ],
+  "isMine": false,
+  "titleEn": "Lochia rubra, serosa, alba"
+ },
+ {
+  "id": "mt10",
+  "kind": "card",
+  "group": "mt",
+  "title": "분만 뒤 자궁바닥의 높이",
+  "slots": [
+   "분만 직후 배꼽과 두덩뼈결합의 중간, 12~24시간에 배꼽 높이, 그 뒤 하루 약 1 cm씩 내려가 10~14일이면 만져지지 않는다"
+  ],
+  "whys": [
+   "높거나 물렁하면 자궁이완이나 방광 팽만"
+  ],
+  "isMine": false,
+  "titleEn": "Uterine involution"
+ },
+ {
+  "id": "mt11",
+  "kind": "card",
+  "group": "mt",
+  "title": "Rh 음성 산모에게 Rh 면역글로불린을 주는 때",
+  "slots": [
+   "임신 28주, 그리고 Rh 양성 아기를 낳은 뒤 72시간 이내"
+  ],
+  "whys": [
+   "산모가 항체를 만들기 전에 막아 다음 임신을 지킨다"
+  ],
+  "isMine": false,
+  "titleEn": "Rh immune globulin"
+ },
+ {
+  "id": "mt12",
+  "kind": "card",
+  "group": "mt",
+  "title": "옥시토신을 멈춰야 하는 때",
+  "slots": [
+   "수축 간격 2분 미만, 수축 지속 90초 초과, 태아심박 이상"
+  ],
+  "whys": [
+   "자궁이 쉬지 못하면 태아로 가는 피가 끊긴다"
+  ],
+  "isMine": false,
+  "titleEn": "Oxytocin, uterine tachysystole"
+ },
+ {
+  "id": "pd1",
+  "kind": "card",
+  "group": "pd",
+  "title": "신생아의 심박수와 호흡수",
+  "slots": [
+   "심박 110~160회/분, 호흡 30~60회/분"
+  ],
+  "whys": [
+   "어릴수록 빠르다. 나이에 맞는 정상범위로 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Newborn vital signs"
+ },
+ {
+  "id": "pd2",
+  "kind": "card",
+  "group": "pd",
+  "title": "대천문과 소천문이 닫히는 시기",
+  "slots": [
+   "대천문 12~18개월, 소천문 생후 2개월 무렵"
+  ],
+  "whys": [
+   "불룩하면 두개내압 상승, 꺼지면 탈수"
+  ],
+  "isMine": false,
+  "titleEn": "Anterior and posterior fontanelle"
+ },
+ {
+  "id": "pd3",
+  "kind": "card",
+  "group": "pd",
+  "title": "목 가누기, 뒤집기, 혼자 앉기, 걷기 시기",
+  "slots": [
+   "3~4개월, 5~6개월, 6~8개월, 12~15개월"
+  ],
+  "whys": [
+   "발달은 머리에서 발쪽으로 진행한다"
+  ],
+  "isMine": false,
+  "titleEn": "Gross motor milestones"
+ },
+ {
+  "id": "pd4",
+  "kind": "card",
+  "group": "pd",
+  "title": "에릭슨 발달단계: 영아기부터 청소년기",
+  "slots": [
+   "신뢰 대 불신, 자율성 대 수치심, 주도성 대 죄책감, 근면성 대 열등감, 정체성 대 역할혼돈"
+  ],
+  "whys": [
+   "영아, 유아, 학령전기, 학령기, 청소년기 순서"
+  ],
+  "isMine": false,
+  "titleEn": "Erikson's psychosocial stages"
+ },
+ {
+  "id": "pd5",
+  "kind": "card",
+  "group": "pd",
+  "title": "피아제 인지발달 4단계",
+  "slots": [
+   "감각운동기(0~2세), 전조작기(2~7세), 구체적 조작기(7~11세), 형식적 조작기(11세~)"
+  ],
+  "whys": [
+   "나이에 맞춰 설명 방법을 고른다"
+  ],
+  "isMine": false,
+  "titleEn": "Piaget's cognitive stages"
+ },
+ {
+  "id": "pd6",
+  "kind": "card",
+  "group": "pd",
+  "title": "영아 탈수를 알아보는 징후",
+  "slots": [
+   "체중 감소, 대천문 함몰, 눈물과 소변 감소, 피부 긴장도 저하, 모세혈관 재충혈 지연"
+  ],
+  "whys": [
+   "체중이 수분 손실을 가장 정확히 보여준다"
+  ],
+  "isMine": false,
+  "titleEn": "Dehydration"
+ },
+ {
+  "id": "pd7",
+  "kind": "card",
+  "group": "pd",
+  "title": "크룹과 후두개염",
+  "slots": [
+   "크룹은 바이러스, 개 짖는 기침. 후두개염은 세균, 고열, 침 흘림, 앞으로 숙인 자세. 목 안을 들여다보지 않는다"
+  ],
+  "whys": [
+   "후두개염은 자극하면 기도가 완전히 막힐 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Croup vs epiglottitis"
+ },
+ {
+  "id": "pd8",
+  "kind": "card",
+  "group": "pd",
+  "title": "팔로4징의 네 가지와 청색증 발작 때 자세",
+  "slots": [
+   "심실중격결손, 폐동맥 협착, 대동맥 기승, 우심실 비대. 무릎을 가슴에 붙이는 자세"
+  ],
+  "whys": [
+   "온몸 혈관의 저항이 올라가, 산소 적은 피가 대동맥으로 덜 새고 폐로 더 간다"
+  ],
+  "isMine": false,
+  "titleEn": "Tetralogy of Fallot"
+ },
+ {
+  "id": "pd9",
+  "kind": "card",
+  "group": "pd",
+  "title": "열성경련 때 간호",
+  "slots": [
+   "옆으로 눕히고 주변을 치우고, 입에 아무것도 넣지 않고, 시간을 잰다"
+  ],
+  "whys": [
+   "억지로 잡거나 입에 넣으면 다친다"
+  ],
+  "isMine": false,
+  "titleEn": "Febrile seizure"
+ },
+ {
+  "id": "pd10",
+  "kind": "card",
+  "group": "pd",
+  "title": "가와사키병의 증상과 치료",
+  "slots": [
+   "5일 이상 고열, 결막충혈, 딸기혀, 손발 부종, 발진, 목 림프절. 면역글로불린과 아스피린"
+  ],
+  "whys": [
+   "심장동맥류가 가장 무서운 합병증이다"
+  ],
+  "isMine": false,
+  "titleEn": "Kawasaki disease"
+ },
+ {
+  "id": "pd11",
+  "kind": "card",
+  "group": "pd",
+  "title": "장중첩증의 대표 증상",
+  "slots": [
+   "주기적인 심한 복통, 젤리 같은 혈변, 소시지 모양 덩이"
+  ],
+  "whys": [
+   "장이 장 속으로 말려 들어가 막히고 피가 안 통한다"
+  ],
+  "isMine": false,
+  "titleEn": "Intussusception"
+ },
+ {
+  "id": "pd12",
+  "kind": "card",
+  "group": "pd",
+  "title": "비대날문협착증의 증상",
+  "slots": [
+   "생후 2~8주(흔히 3~6주)에 담즙 없는 분출성 구토, 올리브 모양 덩이, 토하고도 배고파함"
+  ],
+  "whys": [
+   "위의 출구 근육이 두꺼워져 막힌다"
+  ],
+  "isMine": false,
+  "titleEn": "Hypertrophic pyloric stenosis"
+ },
+ {
+  "id": "ps1",
+  "kind": "card",
+  "group": "ps",
+  "title": "치료적 의사소통 기법",
+  "slots": [
+   "경청, 개방적 질문, 반영, 명료화, 침묵"
+  ],
+  "whys": [
+   "대상자가 스스로 말하게 돕는다"
+  ],
+  "isMine": false,
+  "titleEn": "Therapeutic communication"
+ },
+ {
+  "id": "ps2",
+  "kind": "card",
+  "group": "ps",
+  "title": "비치료적 의사소통",
+  "slots": [
+   "거짓 안심, 충고, \"왜\"로 묻기, 주제 바꾸기, 판단하기"
+  ],
+  "whys": [
+   "대상자의 말을 막거나 방어하게 만든다"
+  ],
+  "isMine": false,
+  "titleEn": "Nontherapeutic communication"
+ },
+ {
+  "id": "ps3",
+  "kind": "card",
+  "group": "ps",
+  "title": "조현병의 양성증상과 음성증상",
+  "slots": [
+   "양성은 환각, 망상, 와해된 말과 행동. 음성은 무감동, 말수 감소, 무의욕, 위축"
+  ],
+  "whys": [
+   "양성은 없던 것이 생기고 음성은 있던 것이 줄어든다"
+  ],
+  "isMine": false,
+  "titleEn": "Schizophrenia, positive and negative symptoms"
+ },
+ {
+  "id": "ps4",
+  "kind": "card",
+  "group": "ps",
+  "title": "환청이 있는 대상자에게 반응하는 법",
+  "slots": [
+   "내용을 따지지 않고 느낌을 받아주며 현실을 알려준다. \"저에게는 들리지 않습니다\""
+  ],
+  "whys": [
+   "맞장구도 반박도 환청을 굳힌다"
+  ],
+  "isMine": false,
+  "titleEn": "Auditory hallucination"
+ },
+ {
+  "id": "ps5",
+  "kind": "card",
+  "group": "ps",
+  "title": "리튬의 치료 혈중농도와 독성",
+  "slots": [
+   "0.6~1.2 mEq/L. 1.5 이상이면 구토, 설사, 떨림, 운동실조"
+  ],
+  "whys": [
+   "나트륨이 줄면 리튬이 대신 몸에 남는다. 수분과 염분을 일정하게"
+  ],
+  "isMine": false,
+  "titleEn": "Lithium"
+ },
+ {
+  "id": "ps6",
+  "kind": "card",
+  "group": "ps",
+  "title": "항정신병약의 추체외로증상 네 가지",
+  "slots": [
+   "급성 근긴장이상, 정좌불능, 파킨슨 증상, 지연운동이상"
+  ],
+  "whys": [
+   "도파민을 막아 생긴다. 지연운동이상은 되돌리기 어렵다"
+  ],
+  "isMine": false,
+  "titleEn": "Extrapyramidal symptoms (EPS)"
+ },
+ {
+  "id": "ps7",
+  "kind": "card",
+  "group": "ps",
+  "title": "신경이완제 악성증후군",
+  "slots": [
+   "고열, 심한 근강직, 의식 변화, 혈압·맥박 불안정. 약을 끊고 응급 처치"
+  ],
+  "whys": [
+   "드물지만 생명을 위협한다"
+  ],
+  "isMine": false,
+  "titleEn": "Neuroleptic malignant syndrome (NMS)"
+ },
+ {
+  "id": "ps8",
+  "kind": "card",
+  "group": "ps",
+  "title": "자살 위험을 사정할 때 직접 묻는 것",
+  "slots": [
+   "생각, 계획, 수단, 과거 시도"
+  ],
+  "whys": [
+   "직접 묻는다고 위험이 커지지 않는다"
+  ],
+  "isMine": false,
+  "titleEn": "Suicide risk assessment"
+ },
+ {
+  "id": "ps9",
+  "kind": "card",
+  "group": "ps",
+  "title": "방어기제: 투사, 부정, 합리화, 전치",
+  "slots": [
+   "투사는 내 감정을 남의 것으로, 부정은 현실을 인정하지 않음, 합리화는 그럴듯한 이유, 전치는 덜 위험한 대상에게 옮김"
+  ],
+  "whys": [
+   "불안을 줄이려는 무의식적 방법이다"
+  ],
+  "isMine": false,
+  "titleEn": "Defense mechanisms"
+ },
+ {
+  "id": "ps10",
+  "kind": "card",
+  "group": "ps",
+  "title": "알코올 금단 진전섬망의 시기와 증상",
+  "slots": [
+   "마지막 음주 2~3일 뒤. 떨림, 환시, 혼돈, 빈맥, 고혈압, 경련"
+  ],
+  "whys": [
+   "억제되던 신경이 한꺼번에 흥분한다"
+  ],
+  "isMine": false,
+  "titleEn": "Delirium tremens"
+ },
+ {
+  "id": "ps11",
+  "kind": "card",
+  "group": "ps",
+  "title": "SSRI 항우울제에서 알릴 것",
+  "slots": [
+   "효과는 2~4주 뒤. 초기에 자살 위험 관찰. 초조, 고열, 근육 떨림이면 세로토닌증후군"
+  ],
+  "whys": [
+   "기운이 먼저 돌아와 자살을 실행할 힘이 생길 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Selective serotonin reuptake inhibitors"
+ },
+ {
+  "id": "ps12",
+  "kind": "card",
+  "group": "ps",
+  "title": "조증 대상자 간호",
+  "slots": [
+   "자극 줄이기, 들고 다니며 먹는 고열량 음식, 일관된 한계 설정, 짧고 단순한 활동"
+  ],
+  "whys": [
+   "가만히 앉아 먹거나 오래 집중하지 못한다"
+  ],
+  "isMine": false,
+  "titleEn": "Mania"
+ },
+ {
+  "id": "cm1",
+  "kind": "card",
+  "group": "cm",
+  "title": "1차, 2차, 3차 예방",
+  "slots": [
+   "1차는 병이 생기기 전(예방접종, 교육), 2차는 조기 발견과 치료(검진), 3차는 재활과 합병증 예방"
+  ],
+  "whys": [
+   "질병의 어느 시점에 개입하느냐로 나눈다"
+  ],
+  "isMine": false,
+  "titleEn": "Levels of prevention"
+ },
+ {
+  "id": "cm2",
+  "kind": "card",
+  "group": "cm",
+  "title": "감염 사슬의 여섯 고리",
+  "slots": [
+   "병원체, 병원소, 탈출구, 전파 경로, 침입구, 감수성 있는 숙주"
+  ],
+  "whys": [
+   "고리 하나만 끊어도 전파가 멈춘다"
+  ],
+  "isMine": false,
+  "titleEn": "Chain of infection"
+ },
+ {
+  "id": "cm3",
+  "kind": "card",
+  "group": "cm",
+  "title": "발생률과 유병률",
+  "slots": [
+   "발생률은 일정 기간 새로 생긴 환자, 유병률은 한 시점의 전체 환자"
+  ],
+  "whys": [
+   "유병률은 대략 발생률 × 앓는 기간이다"
+  ],
+  "isMine": false,
+  "titleEn": "Incidence vs prevalence"
+ },
+ {
+  "id": "cm4",
+  "kind": "card",
+  "group": "cm",
+  "title": "민감도와 특이도",
+  "slots": [
+   "민감도는 환자를 양성으로 찾아내는 비율, 특이도는 건강한 사람을 음성으로 가려내는 비율"
+  ],
+  "whys": [
+   "선별검사는 놓치지 않도록 민감도가 높아야 한다"
+  ],
+  "isMine": false,
+  "titleEn": "Sensitivity vs specificity"
+ },
+ {
+  "id": "cm5",
+  "kind": "card",
+  "group": "cm",
+  "title": "영아사망률",
+  "slots": [
+   "출생아 1,000명당 1세 미만 사망 수"
+  ],
+  "whys": [
+   "지역의 보건 수준을 보여주는 대표 지표다"
+  ],
+  "isMine": false,
+  "titleEn": "Infant mortality rate"
+ },
+ {
+  "id": "cm6",
+  "kind": "card",
+  "group": "cm",
+  "title": "능동면역과 수동면역",
+  "slots": [
+   "능동은 내 몸이 항체를 만듦(앓고 난 뒤, 백신). 수동은 만들어진 항체를 받음(태반, 모유, 면역글로불린)"
+  ],
+  "whys": [
+   "능동은 느리지만 오래가고 수동은 빠르지만 짧다"
+  ],
+  "isMine": false,
+  "titleEn": "Active vs passive immunity"
+ },
+ {
+  "id": "cm7",
+  "kind": "card",
+  "group": "cm",
+  "title": "생백신의 예와 금기",
+  "slots": [
+   "MMR, 수두, BCG, 로타바이러스. 임신부와 면역저하자에게 금기"
+  ],
+  "whys": [
+   "약해진 살아 있는 병원체라 병을 일으킬 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Live attenuated vaccines"
+ },
+ {
+  "id": "cm8",
+  "kind": "card",
+  "group": "cm",
+  "title": "가족을 사정하는 도구",
+  "slots": [
+   "가계도(3세대 구조), 가족밀착도, 외부체계도, 사회지지도"
+  ],
+  "whys": [
+   "가족 안의 관계와 밖의 자원을 그림으로 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Genogram, ecomap"
+ },
+ {
+  "id": "cm9",
+  "kind": "card",
+  "group": "cm",
+  "title": "재난 중증도 분류의 색",
+  "slots": [
+   "빨강 긴급, 노랑 응급, 초록 비응급, 검정 사망"
+  ],
+  "whys": [
+   "한정된 자원으로 가장 많은 사람을 살린다"
+  ],
+  "isMine": false,
+  "titleEn": "Disaster triage"
+ },
+ {
+  "id": "cm10",
+  "kind": "card",
+  "group": "cm",
+  "title": "건강신념모형의 구성 요소",
+  "slots": [
+   "지각된 민감성, 심각성, 유익성, 장애성, 행동의 계기, 자기효능감"
+  ],
+  "whys": [
+   "위험을 느끼고 이득이 장애보다 클 때 행동한다"
+  ],
+  "isMine": false,
+  "titleEn": "Health belief model"
+ },
+ {
+  "id": "cm11",
+  "kind": "card",
+  "group": "cm",
+  "title": "범이론모형의 변화 단계",
+  "slots": [
+   "계획 전, 계획, 준비, 행동, 유지"
+  ],
+  "whys": [
+   "단계마다 맞는 중재가 다르다"
+  ],
+  "isMine": false,
+  "titleEn": "Transtheoretical model"
+ },
+ {
+  "id": "cm12",
+  "kind": "card",
+  "group": "cm",
+  "title": "역학의 세 요인",
+  "slots": [
+   "병원체, 숙주, 환경"
+  ],
+  "whys": [
+   "셋의 균형이 깨질 때 병이 생긴다"
+  ],
+  "isMine": false,
+  "titleEn": "Epidemiologic triangle"
+ },
+ {
+  "id": "mg1",
+  "kind": "card",
+  "group": "mg",
+  "title": "관리 과정 5단계",
+  "slots": [
+   "기획, 조직, 인사, 지휘, 통제"
+  ],
+  "whys": [
+   "목표를 세우고, 짜고, 채우고, 이끌고, 확인한다"
+  ],
+  "isMine": false,
+  "titleEn": "Management process"
+ },
+ {
+  "id": "mg2",
+  "kind": "card",
+  "group": "mg",
+  "title": "간호전달체계 네 가지",
+  "slots": [
+   "사례방법은 한 간호사가 전담, 기능적 방법은 업무별 분담, 팀간호는 팀 리더 중심, 일차간호는 입원부터 퇴원까지 책임"
+  ],
+  "whys": [
+   "누가 환자를 책임지는지가 다르다"
+  ],
+  "isMine": false,
+  "titleEn": "Nursing care delivery models"
+ },
+ {
+  "id": "mg3",
+  "kind": "card",
+  "group": "mg",
+  "title": "다른 인력에게 위임할 수 없는 일",
+  "slots": [
+   "사정, 계획, 평가, 교육"
+  ],
+  "whys": [
+   "간호사의 판단이 필요한 일이다"
+  ],
+  "isMine": false,
+  "titleEn": "Delegation"
+ },
+ {
+  "id": "mg4",
+  "kind": "card",
+  "group": "mg",
+  "title": "위임의 5가지 원칙",
+  "slots": [
+   "적절한 업무, 상황, 사람, 지시와 의사소통, 감독과 평가"
+  ],
+  "whys": [
+   "위임해도 책임은 간호사에게 남는다"
+  ],
+  "isMine": false,
+  "titleEn": "Five rights of delegation"
+ },
+ {
+  "id": "mg5",
+  "kind": "card",
+  "group": "mg",
+  "title": "근접오류, 위해사건, 적신호사건",
+  "slots": [
+   "근접오류는 환자에게 닿기 전 발견, 위해사건은 해를 입힘, 적신호사건은 사망이나 영구 손상"
+  ],
+  "whys": [
+   "근접오류를 보고해야 큰 사고를 막는다"
+  ],
+  "isMine": false,
+  "titleEn": "Near miss, adverse event, sentinel event"
+ },
+ {
+  "id": "mg6",
+  "kind": "card",
+  "group": "mg",
+  "title": "SBAR 보고",
+  "slots": [
+   "상황(Situation), 배경(Background), 평가(Assessment), 제안(Recommendation)"
+  ],
+  "whys": [
+   "짧은 시간에 빠짐없이 전한다"
+  ],
+  "isMine": false,
+  "titleEn": "SBAR"
+ },
+ {
+  "id": "mg7",
+  "kind": "card",
+  "group": "mg",
+  "title": "근본원인분석과 고장유형영향분석",
+  "slots": [
+   "근본원인분석은 사고가 난 뒤 원인을 찾고, 고장유형영향분석은 사고 전에 미리 예측한다"
+  ],
+  "whys": [
+   "하나는 뒤돌아보고 하나는 내다본다"
+  ],
+  "isMine": false,
+  "titleEn": "Root cause analysis (RCA), FMEA"
+ },
+ {
+  "id": "mg8",
+  "kind": "card",
+  "group": "mg",
+  "title": "생명윤리의 네 원칙",
+  "slots": [
+   "자율성 존중, 악행 금지, 선행, 정의"
+  ],
+  "whys": [
+   "원칙끼리 부딪칠 때 윤리적 딜레마가 된다"
+  ],
+  "isMine": false,
+  "titleEn": "Autonomy, nonmaleficence, beneficence, justice"
+ },
+ {
+  "id": "mg9",
+  "kind": "card",
+  "group": "mg",
+  "title": "과실이 성립하는 요소",
+  "slots": [
+   "주의의무, 의무 위반, 손해, 인과관계"
+  ],
+  "whys": [
+   "넷이 모두 있어야 책임을 진다"
+  ],
+  "isMine": false,
+  "titleEn": "Negligence"
+ },
+ {
+  "id": "mg10",
+  "kind": "card",
+  "group": "mg",
+  "title": "환자 우선순위를 정하는 원칙",
+  "slots": [
+   "기도·호흡·순환 먼저, 급성이 만성보다, 불안정이 안정보다 먼저"
+  ],
+  "whys": [
+   "생명을 위협하는 것부터 본다"
+  ],
+  "isMine": false,
+  "titleEn": "Prioritization, ABC"
+ },
+ {
+  "id": "mg11",
+  "kind": "card",
+  "group": "mg",
+  "title": "매슬로의 욕구 5단계",
+  "slots": [
+   "생리, 안전, 사랑과 소속, 존중, 자아실현"
+  ],
+  "whys": [
+   "아래 단계가 채워져야 위로 간다"
+  ],
+  "isMine": false,
+  "titleEn": "Maslow's hierarchy of needs"
+ },
+ {
+  "id": "mg12",
+  "kind": "card",
+  "group": "mg",
+  "title": "변혁적 리더십과 거래적 리더십",
+  "slots": [
+   "변혁적은 비전과 동기로 변화를 이끌고, 거래적은 보상과 교환으로 성과를 관리한다"
+  ],
+  "whys": [
+   "무엇으로 사람을 움직이느냐가 다르다"
+  ],
+  "isMine": false,
+  "titleEn": "Transformational vs transactional leadership"
+ },
+ {
+  "id": "ph1",
+  "kind": "card",
+  "group": "ph",
+  "title": "헤파린의 검사와 해독제",
+  "slots": [
+   "aPTT, 프로타민 황산염"
+  ],
+  "whys": [
+   "aPTT가 길수록 피가 늦게 굳는다"
+  ],
+  "isMine": false,
+  "titleEn": "Heparin, protamine sulfate"
+ },
+ {
+  "id": "ph2",
+  "kind": "card",
+  "group": "ph",
+  "title": "와파린의 해독제와 음식",
+  "slots": [
+   "비타민 K. 녹색 잎채소 섭취량을 일정하게"
+  ],
+  "whys": [
+   "와파린은 비타민 K가 응고인자를 만드는 길을 막는다"
+  ],
+  "isMine": false,
+  "titleEn": "Warfarin, vitamin K"
+ },
+ {
+  "id": "ph3",
+  "kind": "card",
+  "group": "ph",
+  "title": "디곡신 독성의 증상과 위험을 키우는 것",
+  "slots": [
+   "오심, 구토, 시야가 노랗게 보임, 서맥과 부정맥. 저칼륨혈증이면 더 위험"
+  ],
+  "whys": [
+   "칼륨이 낮으면 디곡신이 심장에 더 세게 붙는다"
+  ],
+  "isMine": false,
+  "titleEn": "Digoxin toxicity"
+ },
+ {
+  "id": "ph4",
+  "kind": "card",
+  "group": "ph",
+  "title": "마약성 진통제 과량의 해독제와 먼저 볼 것",
+  "slots": [
+   "날록손. 호흡수"
+  ],
+  "whys": [
+   "마약성 진통제는 호흡을 먼저 억제한다"
+  ],
+  "isMine": false,
+  "titleEn": "Opioid, naloxone"
+ },
+ {
+  "id": "ph5",
+  "kind": "card",
+  "group": "ph",
+  "title": "벤조디아제핀의 해독제",
+  "slots": [
+   "플루마제닐"
+  ],
+  "whys": [
+   "같은 수용체에서 자리를 빼앗는다"
+  ],
+  "isMine": false,
+  "titleEn": "Benzodiazepine, flumazenil"
+ },
+ {
+  "id": "ph6",
+  "kind": "card",
+  "group": "ph",
+  "title": "아세트아미노펜 과량의 해독제와 손상되는 장기",
+  "slots": [
+   "아세틸시스테인. 간"
+  ],
+  "whys": [
+   "독성 대사물을 없애는 글루타티온을 채워준다"
+  ],
+  "isMine": false,
+  "titleEn": "Acetaminophen, acetylcysteine"
+ },
+ {
+  "id": "ph7",
+  "kind": "card",
+  "group": "ph",
+  "title": "푸로세미드를 줄 때 주의",
+  "slots": [
+   "저칼륨혈증, 탈수, 빠르게 정맥주사하면 이독성. 칼륨 수치 확인"
+  ],
+  "whys": [
+   "소변과 함께 칼륨이 빠져나간다"
+  ],
+  "isMine": false,
+  "titleEn": "Furosemide"
+ },
+ {
+  "id": "ph8",
+  "kind": "card",
+  "group": "ph",
+  "title": "ACE 억제제의 부작용",
+  "slots": [
+   "마른기침, 고칼륨혈증, 혈관부종, 첫 용량 저혈압"
+  ],
+  "whys": [
+   "이름이 -pril로 끝난다"
+  ],
+  "isMine": false,
+  "titleEn": "ACE inhibitors"
+ },
+ {
+  "id": "ph9",
+  "kind": "card",
+  "group": "ph",
+  "title": "약 이름 끝으로 계열 알기: -olol, -pril, -sartan, -statin, -prazole",
+  "slots": [
+   "베타차단제, ACE 억제제, 안지오텐신수용체차단제, 스타틴, 양성자펌프억제제"
+  ],
+  "whys": [
+   "같은 계열은 이름 끝이 같다"
+  ],
+  "isMine": false,
+  "titleEn": "Drug name suffixes"
+ },
+ {
+  "id": "ph10",
+  "kind": "card",
+  "group": "ph",
+  "title": "인슐린 종류별 작용 시작",
+  "slots": [
+   "초속효성 15분 이내, 속효성 30분~1시간, 중간형 1~2시간, 지속형은 정점 없이 하루 지속"
+  ],
+  "whys": [
+   "저혈당은 작용이 가장 센 정점 시간에 온다"
+  ],
+  "isMine": false,
+  "titleEn": "Insulin types"
+ },
+ {
+  "id": "ph11",
+  "kind": "card",
+  "group": "ph",
+  "title": "염화칼륨 정맥투여 원칙",
+  "slots": [
+   "한꺼번에 밀어 넣지 않는다. 희석해 주입펌프로, 소변량 확인"
+  ],
+  "whys": [
+   "빠르게 들어가면 심장이 멎는다"
+  ],
+  "isMine": false,
+  "titleEn": "Potassium chloride"
+ },
+ {
+  "id": "ph12",
+  "kind": "card",
+  "group": "ph",
+  "title": "겐타마이신과 반코마이신에서 볼 것",
+  "slots": [
+   "신독성과 이독성, 혈중농도. 반코마이신은 천천히 주입"
+  ],
+  "whys": [
+   "빨리 넣으면 얼굴과 목이 붉어지는 반응이 온다"
+  ],
+  "isMine": false,
+  "titleEn": "Aminoglycosides, vancomycin"
+ }
+]

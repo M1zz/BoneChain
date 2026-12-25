@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "k1",
+  "kind": "cause",
+  "title": "갑자기 숨이 찰 때, 무엇이 막았나",
+  "titleEn": "Sudden dyspnea",
+  "why": "폐로 가는 공기나 피의 길이 막힌다. 막은 것이 다르다.",
+  "members": [
+   {
+    "id": "c3",
+    "note": "공기가 가슴막안에"
+   },
+   {
+    "id": "c6",
+    "note": "공기가 정맥에"
+   },
+   {
+    "id": "l1",
+    "note": "골수 지방이 폐혈관에"
+   },
+   {
+    "id": "l3",
+    "note": "혈전이 폐동맥에"
+   }
+  ]
+ },
+ {
+  "id": "k2",
+  "kind": "cause",
+  "title": "폐포가 일을 못 하는 이유",
+  "titleEn": "Impaired gas exchange",
+  "why": "숨참은 같아도 폐포에서 벌어진 일이 다르다.",
+  "members": [
+   {
+    "id": "c1",
+    "note": "물이 고인다"
+   },
+   {
+    "id": "c4",
+    "note": "공기가 갇힌다"
+   },
+   {
+    "id": "c5",
+    "note": "쪼그라든다"
+   },
+   {
+    "id": "c3",
+    "note": "밖에서 눌린다"
+   }
+  ]
+ },
+ {
+  "id": "k3",
+  "kind": "symptom",
+  "title": "횡격막과 어깨는 한 신경",
+  "titleEn": "Phrenic nerve, C3–C5",
+  "why": "횡격막과 어깨의 감각이 같은 목 척수로 들어가, 배 속 문제가 어깨 통증으로 느껴진다.",
+  "members": [
+   {
+    "id": "a2",
+    "note": "오른쪽 어깨"
+   },
+   {
+    "id": "a6",
+    "note": "왼쪽 어깨"
+   },
+   {
+    "id": "h2",
+    "note": "다치면 숨이 멎는다"
+   }
+  ]
+ },
+ {
+  "id": "k4",
+  "kind": "symptom",
+  "title": "맥박과 혈압이 반대로 간다",
+  "titleEn": "Shock vs. Cushing triad",
+  "why": "피가 모자라면 맥박이 빨라지고, 뇌가 눌리면 맥박이 느려진다.",
+  "members": [
+   {
+    "id": "p5",
+    "note": "빈맥, 저혈압"
+   },
+   {
+    "id": "a6",
+    "note": "빈맥, 저혈압"
+   },
+   {
+    "id": "h5",
+    "note": "서맥, 맥압 증가"
+   }
+  ]
+ },
+ {
+  "id": "k5",
+  "kind": "symptom",
+  "title": "눌린 신경이 떨어뜨리는 곳",
+  "titleEn": "Wrist drop, foot drop",
+  "why": "신경이 지나는 자리를 알면 어디가 처지고 저릴지 알 수 있다.",
+  "members": [
+   {
+    "id": "r1",
+    "note": "손목이 처진다"
+   },
+   {
+    "id": "l4",
+    "note": "발이 처진다"
+   },
+   {
+    "id": "p1",
+    "note": "다리로 뻗치고 발이 처진다"
+   },
+   {
+    "id": "r5",
+    "note": "엄지~약지 절반이 저리다"
+   }
+  ]
+ },
+ {
+  "id": "k6",
+  "kind": "place",
+  "title": "배 아픈 자리로 장기 찾기",
+  "titleEn": "Abdominal pain location",
+  "why": "아픈 자리가 곧 장기의 자리다.",
+  "members": [
+   {
+    "id": "a2",
+    "note": "오른쪽 위"
+   },
+   {
+    "id": "a1",
+    "note": "오른쪽 아래"
+   },
+   {
+    "id": "a5",
+    "note": "명치에서 등으로"
+   },
+   {
+    "id": "a4",
+    "note": "옆구리"
+   }
+  ]
+ },
+ {
+  "id": "k7",
+  "kind": "place",
+  "title": "주사가 피해야 할 신경",
+  "titleEn": "Nerves near injection sites",
+  "why": "근육 밑으로 지나는 신경을 알면 안전한 자리가 보인다.",
+  "members": [
+   {
+    "id": "p1",
+    "note": "궁둥신경: 복측둔부로"
+   },
+   {
+    "id": "r2",
+    "note": "겨드랑신경: 견봉 아래 2~3손가락"
+   }
+  ]
+ },
+ {
+  "id": "k8",
+  "kind": "place",
+  "title": "넙다리뼈에서 생기는 두 가지",
+  "titleEn": "Femur",
+  "why": "몸통이 부러지면 지방이 새고, 머리를 바꾸면 빠질 수 있다.",
+  "members": [
+   {
+    "id": "l1",
+    "note": "몸통 골절: 지방이 폐로"
+   },
+   {
+    "id": "l2",
+    "note": "머리 치환: 탈구"
+   }
+  ]
+ },
+ {
+  "id": "k9",
+  "kind": "place",
+  "title": "자궁과 방광은 이웃",
+  "titleEn": "Uterus and bladder",
+  "why": "방광이 차면 자궁이 밀려 올라가 제대로 수축하지 못한다.",
+  "members": [
+   {
+    "id": "p2",
+    "note": "차면 두덩뼈 위가 불룩"
+   },
+   {
+    "id": "p3",
+    "note": "비워야 자궁이 수축"
+   },
+   {
+    "id": "mt10",
+    "note": "분만 뒤 자궁바닥 높이",
+    "symbol": "arrow.up.and.down"
+   }
+  ]
+ },
+ {
+  "id": "k10",
+  "kind": "place",
+  "title": "머리뼈 안의 압력",
+  "titleEn": "Intracranial pressure (ICP)",
+  "why": "머리뼈는 늘어나지 않아 피나 부기가 곧 압력이 된다. 아기는 천문이 부푼다.",
+  "members": [
+   {
+    "id": "h1",
+    "note": "동맥피가 고인다"
+   },
+   {
+    "id": "h5",
+    "note": "뇌가 붓는다"
+   },
+   {
+    "id": "n12",
+    "note": "정상 약 5~15 mmHg",
+    "symbol": "gauge.with.dots.needle.33percent"
+   },
+   {
+    "id": "pd2",
+    "note": "천문이 불룩해진다"
+   }
+  ]
+ },
+ {
+  "id": "k11",
+  "kind": "care",
+  "title": "문지를까, 말까",
+  "titleEn": "To massage or not",
+  "why": "이 넷 가운데 문지르는 것은 물렁한 자궁뿐이다.",
+  "members": [
+   {
+    "id": "p3",
+    "note": "문지른다: 자궁 수축"
+   },
+   {
+    "id": "l3",
+    "note": "금지: 혈전이 떨어진다"
+   },
+   {
+    "id": "p4",
+    "note": "금지: 조직이 더 상한다"
+   },
+   {
+    "id": "fn3",
+    "note": "금지: 멍, 빠른 흡수"
+   }
+  ]
+ },
+ {
+  "id": "k12",
+  "kind": "care",
+  "title": "머리와 팔, 올릴까 내릴까",
+  "titleEn": "Positioning",
+  "why": "피와 물, 공기가 어디로 가야 하는지를 생각한다.",
+  "members": [
+   {
+    "id": "c1",
+    "note": "상체를 올린다"
+   },
+   {
+    "id": "h5",
+    "note": "머리 30도, 목은 중립"
+   },
+   {
+    "id": "c6",
+    "note": "왼쪽 옆으로, 머리를 낮춘다"
+   },
+   {
+    "id": "r3",
+    "note": "팔은 심장 높이"
+   }
+  ]
+ },
+ {
+  "id": "k13",
+  "kind": "care",
+  "title": "칼슘글루콘산을 곁에 두는 때",
+  "titleEn": "Calcium gluconate",
+  "why": "칼슘이 모자라거나 마그네슘이 넘칠 때 쓴다.",
+  "members": [
+   {
+    "id": "h3",
+    "note": "칼슘이 떨어진다"
+   },
+   {
+    "id": "l5",
+    "note": "마그네슘이 넘친다"
+   },
+   {
+    "id": "n3",
+    "note": "칼슘 정상 약 8.6~10.2",
+    "symbol": "testtube.2"
+   }
+  ]
+ },
+ {
+  "id": "k14",
+  "kind": "care",
+  "title": "배를 누르면 안 되는 때",
+  "titleEn": "Palpate last",
+  "why": "누르면 소리가 바뀌고, 아픈 장기는 터질 수 있다.",
+  "members": [
+   {
+    "id": "s1",
+    "note": "촉진은 맨 마지막",
+    "symbol": "stethoscope"
+   },
+   {
+    "id": "a1",
+    "note": "천공을 조심"
+   },
+   {
+    "id": "a6",
+    "note": "깊은 촉진 금지"
+   }
+  ]
+ },
+ {
+  "id": "k15",
+  "kind": "care",
+  "title": "아픈 줄 모르면 눈으로 찾는다",
+  "titleEn": "Inspect the skin",
+  "why": "감각이나 움직임이 줄면 상처가 나도 모른다.",
+  "members": [
+   {
+    "id": "l6",
+    "note": "매일 발을 본다"
+   },
+   {
+    "id": "p4",
+    "note": "뼈 튀어나온 곳을 본다"
+   },
+   {
+    "id": "fn10",
+    "note": "브레이든 18점 이하면 위험",
+    "symbol": "checklist"
+   }
+  ]
+ },
+ {
+  "id": "k16",
+  "kind": "care",
+  "title": "해독제 짝 맞추기",
+  "titleEn": "Antidotes",
+  "why": "약마다 되돌리는 약이 하나씩 있다.",
+  "members": [
+   {
+    "id": "ph1",
+    "note": "프로타민",
+    "symbol": "drop.fill"
+   },
+   {
+    "id": "ph2",
+    "note": "비타민 K",
+    "symbol": "leaf.fill"
+   },
+   {
+    "id": "ph4",
+    "note": "날록손",
+    "symbol": "lungs.fill"
+   },
+   {
+    "id": "ph5",
+    "note": "플루마제닐",
+    "symbol": "moon.zzz.fill"
+   }
+  ]
+ },
+ {
+  "id": "k17",
+  "kind": "care",
+  "title": "인슐린을 놓기까지",
+  "titleEn": "Insulin",
+  "why": "맑은 것을 먼저 뽑고, 피하에 놓고, 작용 시간을 본다.",
+  "members": [
+   {
+    "id": "s4",
+    "note": "맑은 것 먼저",
+    "symbol": "syringe.fill"
+   },
+   {
+    "id": "fn3",
+    "note": "45~90도, 문지르지 않기"
+   },
+   {
+    "id": "ph10",
+    "note": "종류마다 시작이 다르다"
+   }
+  ]
+ },
+ {
+  "id": "k18",
+  "kind": "care",
+  "title": "수혈의 처음 15분",
+  "titleEn": "Blood transfusion",
+  "why": "심한 반응은 대개 초기에 나타난다.",
+  "members": [
+   {
+    "id": "fn12",
+    "note": "천천히, 곁에서",
+    "symbol": "drop.fill"
+   },
+   {
+    "id": "s5",
+    "note": "이상하면 즉시 멈춘다",
+    "symbol": "stop.circle.fill"
+   }
+  ]
+ },
+ {
+  "id": "k19",
+  "kind": "care",
+  "title": "피가 나기 쉬운 사람의 검사",
+  "titleEn": "Bleeding risk",
+  "why": "약마다 보는 검사가 다르다.",
+  "members": [
+   {
+    "id": "ph1",
+    "note": "헤파린: aPTT",
+    "symbol": "drop.fill"
+   },
+   {
+    "id": "n9",
+    "note": "와파린: PT/INR",
+    "symbol": "pills.fill"
+   },
+   {
+    "id": "n10",
+    "note": "혈소판 5만 미만",
+    "symbol": "circle.grid.3x3.fill"
+   }
+  ]
+ },
+ {
+  "id": "k20",
+  "kind": "care",
+  "title": "감염에서 누구를 지키나",
+  "titleEn": "Isolation precautions",
+  "why": "퍼뜨리지 않으려는 격리와, 옮지 않게 하려는 격리가 있다.",
+  "members": [
+   {
+    "id": "h4",
+    "note": "비말주의: 남을 지킨다"
+   },
+   {
+    "id": "d9",
+    "note": "공기는 N95, 비말은 수술용",
+    "symbol": "facemask.fill"
+   },
+   {
+    "id": "ad11",
+    "note": "보호격리: 환자를 지킨다",
+    "symbol": "shield.fill"
+   }
+  ]
+ },
+ {
+  "id": "k21",
+  "kind": "care",
+  "title": "무엇부터 할까",
+  "titleEn": "Prioritization",
+  "why": "생명에 가까운 것이 먼저다.",
+  "members": [
+   {
+    "id": "mg10",
+    "note": "기도·호흡·순환",
+    "symbol": "lungs.fill"
+   },
+   {
+    "id": "mg11",
+    "note": "생리 욕구부터",
+    "symbol": "triangle.fill"
+   },
+   {
+    "id": "cm9",
+    "note": "빨강부터",
+    "symbol": "flag.fill"
+   }
+  ]
+ },
+ {
+  "id": "k22",
+  "kind": "cause",
+  "title": "칼륨을 움직이는 약",
+  "titleEn": "Potassium",
+  "why": "칼륨이 높아도 낮아도 심장이 흔들린다.",
+  "members": [
+   {
+    "id": "n1",
+    "note": "높으면 뾰족한 T파",
+    "symbol": "waveform.path.ecg"
+   },
+   {
+    "id": "ph7",
+    "note": "푸로세미드는 낮춘다",
+    "symbol": "arrow.down.circle.fill"
+   },
+   {
+    "id": "ph8",
+    "note": "ACE 억제제는 높인다",
+    "symbol": "arrow.up.circle.fill"
+   },
+   {
+    "id": "ph3",
+    "note": "낮으면 디곡신 독성",
+    "symbol": "exclamationmark.triangle.fill"
+   }
+  ]
+ },
+ {
+  "id": "k23",
+  "kind": "cause",
+  "title": "동맥혈가스, 뽑고 읽기",
+  "titleEn": "Arterial blood gas (ABG)",
+  "why": "이산화탄소가 쌓이면 산이 되어 pH가 떨어진다.",
+  "members": [
+   {
+    "id": "r4",
+    "note": "노동맥에서 뽑는다"
+   },
+   {
+    "id": "n4",
+    "note": "정상범위와 견준다",
+    "symbol": "testtube.2"
+   },
+   {
+    "id": "n5",
+    "note": "PaCO₂ 높고 pH 낮음",
+    "symbol": "arrow.down.circle.fill"
+   },
+   {
+    "id": "c4",
+    "note": "이산화탄소가 쌓이는 병"
+   }
+  ]
+ },
+ {
+  "id": "k24",
+  "kind": "cause",
+  "title": "눌리면 피가 안 통한다",
+  "titleEn": "Pressure and ischemia",
+  "why": "압력이 혈관을 누르면 조직이 굶는다.",
+  "members": [
+   {
+    "id": "p4",
+    "note": "매트리스와 뼈 사이"
+   },
+   {
+    "id": "r3",
+    "note": "근막 안의 부기"
+   },
+   {
+    "id": "l4",
+    "note": "석고와 종아리뼈 머리 사이"
+   }
+  ]
+ },
+ {
+  "id": "k25",
+  "kind": "cause",
+  "title": "전자간증과 마그네슘",
+  "titleEn": "Preeclampsia",
+  "why": "경련을 막으려고 쓰는 약이 넘치면 반사부터 사라진다.",
+  "members": [
+   {
+    "id": "mt6",
+    "note": "20주 이후 고혈압",
+    "symbol": "gauge.with.dots.needle.67percent"
+   },
+   {
+    "id": "l5",
+    "note": "반사 소실, 호흡 억제"
+   },
+   {
+    "id": "n7",
+    "note": "소변이 줄면 약이 쌓인다",
+    "symbol": "drop.fill"
+   }
+  ]
+ },
+ {
+  "id": "k26",
+  "kind": "cause",
+  "title": "태아 심박이 느려진 이유",
+  "titleEn": "Fetal decelerations",
+  "why": "무엇이 눌렸는지, 피가 모자란지를 본다.",
+  "members": [
+   {
+    "id": "mt3",
+    "note": "정상 110~160회",
+    "symbol": "heart.fill"
+   },
+   {
+    "id": "mt4",
+    "note": "아두·태반·제대",
+    "symbol": "waveform.path"
+   },
+   {
+    "id": "mt5",
+    "note": "왼쪽으로, 옥시토신 중단",
+    "symbol": "bed.double.fill"
+   },
+   {
+    "id": "mt12",
+    "note": "수축이 너무 잦으면 멈춘다",
+    "symbol": "stop.circle.fill"
+   }
+  ]
+ },
+ {
+  "id": "k27",
+  "kind": "cause",
+  "title": "콩팥이 거르지 못하면",
+  "titleEn": "Kidney",
+  "why": "물과 노폐물, 칼륨이 몸에 남는다.",
+  "members": [
+   {
+    "id": "a4",
+    "note": "세균이 올라왔다"
+   },
+   {
+    "id": "n7",
+    "note": "시간당 약 30 mL는 나와야",
+    "symbol": "drop.fill"
+   },
+   {
+    "id": "ad6",
+    "note": "칼륨·인·나트륨 제한",
+    "symbol": "fork.knife"
+   },
+   {
+    "id": "ad7",
+    "note": "투석 팔은 아낀다",
+    "symbol": "hand.raised.fill"
+   }
+  ]
+ },
+ {
+  "id": "k28",
+  "kind": "cause",
+  "title": "간이 상하면",
+  "titleEn": "Liver",
+  "why": "간은 암모니아와 약을 처리한다.",
+  "members": [
+   {
+    "id": "a3",
+    "note": "암모니아가 뇌로 간다"
+   },
+   {
+    "id": "ph6",
+    "note": "약이 간을 상하게 한다",
+    "symbol": "pills.fill"
+   }
+  ]
+ },
+ {
+  "id": "k29",
+  "kind": "cause",
+  "title": "아기의 구토와 혈변",
+  "titleEn": "Infant GI emergencies",
+  "why": "막힌 자리가 다르고, 둘 다 탈수로 이어진다.",
+  "members": [
+   {
+    "id": "pd12",
+    "note": "위 출구: 분출성 구토",
+    "symbol": "arrow.up.circle.fill"
+   },
+   {
+    "id": "pd11",
+    "note": "장이 겹침: 젤리 같은 혈변",
+    "symbol": "circle.circle.fill"
+   },
+   {
+    "id": "pd6",
+    "note": "대천문 함몰, 소변 감소",
+    "symbol": "drop.fill"
+   }
+  ]
+ },
+ {
+  "id": "k30",
+  "kind": "symptom",
+  "title": "가슴 통증, 쉬면 가라앉나",
+  "titleEn": "Angina vs. MI",
+  "why": "잠깐 모자란 피와 아주 막힌 피의 차이다.",
+  "members": [
+   {
+    "id": "ad3",
+    "note": "협심증: 약으로 가라앉음",
+    "symbol": "pills.fill"
+   },
+   {
+    "id": "c2",
+    "note": "심근경색: 가라앉지 않음"
+   }
+  ]
+ },
+ {
+  "id": "k31",
+  "kind": "symptom",
+  "title": "고열과 뻣뻣한 근육",
+  "titleEn": "NMS, serotonin syndrome",
+  "why": "정신과 약을 쓰다가 열이 나면 약부터 의심한다.",
+  "members": [
+   {
+    "id": "ps7",
+    "note": "항정신병약: 심한 강직",
+    "symbol": "thermometer.high"
+   },
+   {
+    "id": "ps11",
+    "note": "SSRI: 초조, 근육 떨림",
+    "symbol": "waveform.path"
+   },
+   {
+    "id": "ps6",
+    "note": "열 없이 움직임만 이상",
+    "symbol": "figure.walk"
+   }
+  ]
+ },
+ {
+  "id": "k32",
+  "kind": "symptom",
+  "title": "갑자기 혼란스러워졌다면",
+  "titleEn": "Delirium",
+  "why": "치매는 서서히, 섬망은 갑자기 온다.",
+  "members": [
+   {
+    "id": "d8",
+    "note": "섬망은 오르내린다",
+    "symbol": "brain.head.profile"
+   },
+   {
+    "id": "ps10",
+    "note": "술 끊고 2~3일 뒤",
+    "symbol": "wineglass.fill"
+   },
+   {
+    "id": "n2",
+    "note": "나트륨이 낮을 때",
+    "symbol": "testtube.2"
+   }
+  ]
+ },
+ {
+  "id": "k33",
+  "kind": "symptom",
+  "title": "약이 넘친다는 신호",
+  "titleEn": "Drug toxicity",
+  "why": "치료 농도와 독성 농도가 가까운 약들이다.",
+  "members": [
+   {
+    "id": "ph3",
+    "note": "디곡신: 노란 시야",
+    "symbol": "eye.fill"
+   },
+   {
+    "id": "ps5",
+    "note": "리튬: 떨림, 설사",
+    "symbol": "hand.raised.fill"
+   },
+   {
+    "id": "ph12",
+    "note": "겐타마이신: 귀와 콩팥",
+    "symbol": "ear.fill"
+   },
+   {
+    "id": "l5",
+    "note": "마그네슘: 반사 소실"
+   }
+  ]
+ },
+ {
+  "id": "k34",
+  "kind": "compare",
+  "title": "왼쪽 심장과 오른쪽 심장",
+  "titleEn": "Left vs. right heart failure",
+  "why": "약해진 쪽의 바로 뒤에 피가 고인다.",
+  "members": [
+   {
+    "id": "c1",
+    "note": "왼쪽: 폐에 고인다"
+   },
+   {
+    "id": "d1",
+    "note": "오른쪽: 온몸에 고인다",
+    "symbol": "figure.stand"
+   }
+  ]
+ },
+ {
+  "id": "k35",
+  "kind": "compare",
+  "title": "임신 후반과 산후의 출혈",
+  "titleEn": "Obstetric bleeding",
+  "why": "통증이 있는지, 자궁이 단단한지를 본다.",
+  "members": [
+   {
+    "id": "d7",
+    "note": "박리는 아프고, 전치는 안 아프다",
+    "symbol": "exclamationmark.triangle.fill"
+   },
+   {
+    "id": "p3",
+    "note": "분만 뒤 자궁이 물렁하다"
+   }
+  ]
+ },
+ {
+  "id": "k36",
+  "kind": "compare",
+  "title": "주사 바늘의 각도",
+  "titleEn": "Injection angles",
+  "why": "깊이 넣을수록 바늘을 세운다.",
+  "members": [
+   {
+    "id": "fn2",
+    "note": "근육: 90도"
+   },
+   {
+    "id": "fn3",
+    "note": "피하: 45~90도"
+   },
+   {
+    "id": "fn4",
+    "note": "피내: 5~15도"
+   }
+  ]
+ },
+ {
+  "id": "k37",
+  "kind": "compare",
+  "title": "혈당이 낮을 때와 높을 때",
+  "titleEn": "Hypo- vs. hyperglycemia",
+  "why": "낮으면 뇌가 굶고, 높으면 물이 빠져나간다.",
+  "members": [
+   {
+    "id": "n6",
+    "note": "낮음: 당 15 g",
+    "symbol": "cube.fill"
+   },
+   {
+    "id": "d2",
+    "note": "낮으면 축축, 높으면 건조",
+    "symbol": "hand.raised.fill"
+   },
+   {
+    "id": "d5",
+    "note": "높음: DKA와 HHS",
+    "symbol": "flame.fill"
+   },
+   {
+    "id": "ad4",
+    "note": "공복 126 이상이면 당뇨",
+    "symbol": "testtube.2"
+   }
+  ]
+ },
+ {
+  "id": "k38",
+  "kind": "compare",
+  "title": "호르몬이 넘칠 때와 모자랄 때",
+  "titleEn": "Endocrine",
+  "why": "넘치면 몸이 빨라지거나 붓고, 모자라면 처진다.",
+  "members": [
+   {
+    "id": "d3",
+    "note": "갑상샘: 더위와 추위",
+    "symbol": "thermometer.medium"
+   },
+   {
+    "id": "ad10",
+    "note": "부신: 쿠싱과 애디슨"
+   },
+   {
+    "id": "h3",
+    "note": "부갑상샘: 칼슘이 떨어짐"
+   }
+  ]
+ },
+ {
+  "id": "k39",
+  "kind": "compare",
+  "title": "어른과 아기의 정상 수치",
+  "titleEn": "Vital signs by age",
+  "why": "어릴수록 심장도 숨도 빠르다.",
+  "members": [
+   {
+    "id": "fn1",
+    "note": "성인 맥박 60~100",
+    "symbol": "figure.stand"
+   },
+   {
+    "id": "pd1",
+    "note": "신생아 맥박 110~160",
+    "symbol": "figure.child"
+   },
+   {
+    "id": "mt3",
+    "note": "태아 심박 110~160",
+    "symbol": "heart.fill"
+   }
+  ]
+ },
+ {
+  "id": "k40",
+  "kind": "compare",
+  "title": "항체를 만들까, 받을까",
+  "titleEn": "Active vs. passive immunity",
+  "why": "만들면 오래가고, 받으면 빠르지만 짧다.",
+  "members": [
+   {
+    "id": "cm7",
+    "note": "만든다: 생백신",
+    "symbol": "syringe.fill"
+   },
+   {
+    "id": "mt11",
+    "note": "받는다: Rh 면역글로불린",
+    "symbol": "drop.fill"
+   },
+   {
+    "id": "cm6",
+    "note": "능동과 수동",
+    "symbol": "shield.fill"
+   }
+  ]
+ },
+ {
+  "id": "k41",
+  "kind": "compare",
+  "title": "사고가 나기 전과 난 뒤",
+  "titleEn": "RCA vs. FMEA",
+  "why": "언제 들여다보는지가 다르다.",
+  "members": [
+   {
+    "id": "mg7",
+    "note": "난 뒤 원인, 나기 전 예측",
+    "symbol": "magnifyingglass"
+   },
+   {
+    "id": "mg5",
+    "note": "닿기 전이면 근접오류",
+    "symbol": "exclamationmark.shield.fill"
+   }
+  ]
+ },
+ {
+  "id": "k42",
+  "kind": "compare",
+  "title": "돕는 말과 막는 말",
+  "titleEn": "Therapeutic communication",
+  "why": "느낌을 받아 주면 열리고, 판단하면 닫힌다.",
+  "members": [
+   {
+    "id": "ps1",
+    "note": "돕는 말: 경청, 반영",
+    "symbol": "ear.fill"
+   },
+   {
+    "id": "ps2",
+    "note": "막는 말: 충고, \"왜\"",
+    "symbol": "xmark.circle.fill"
+   },
+   {
+    "id": "ps4",
+    "note": "환청: 느낌은 받고 현실은 알림",
+    "symbol": "bubble.left.fill"
+   }
+  ]
+ },
+ {
+  "id": "k43",
+  "kind": "compare",
+  "title": "아이의 세 가지 자람",
+  "titleEn": "Child development",
+  "why": "몸, 마음, 생각이 저마다의 순서로 자란다.",
+  "members": [
+   {
+    "id": "pd3",
+    "note": "몸: 목부터 걷기까지",
+    "symbol": "figure.child"
+   },
+   {
+    "id": "pd4",
+    "note": "마음: 신뢰부터 정체성까지",
+    "symbol": "heart.fill"
+   },
+   {
+    "id": "pd5",
+    "note": "생각: 감각부터 추상까지",
+    "symbol": "brain.head.profile"
+   }
+  ]
+ },
+ {
+  "id": "k44",
+  "kind": "compare",
+  "title": "화상, 넓이와 물",
+  "titleEn": "Burns",
+  "why": "넓이를 먼저 재야 수액량이 나온다.",
+  "members": [
+   {
+    "id": "ad8",
+    "note": "9의 법칙으로 넓이"
+   },
+   {
+    "id": "ad9",
+    "note": "4 mL × 체중 × 넓이",
+    "symbol": "drop.fill"
+   }
+  ]
+ }
+]

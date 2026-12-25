@@ -1,0 +1,637 @@
+[
+ {
+  "id": "r1",
+  "term": "cost(o)-",
+  "meaning": "갈비뼈",
+  "note": "라틴어 costa(갈비뼈). 한자 늑(肋)과 같은 뜻이라 intercostal = 갈비사이 = 늑간, costal cartilage = 갈비연골 = 늑연골, costovertebral = 갈비척추로 그대로 옮겨진다.",
+  "match": [
+   "cost"
+  ]
+ },
+ {
+  "id": "r2",
+  "term": "-pnea",
+  "meaning": "숨, 호흡",
+  "note": "그리스어 pnoia(숨). 앞말만 바꾸면 된다: ortho-(곧은) 앉아야 쉬는 숨, dys-(나쁜) 힘든 숨, tachy-(빠른) 빈호흡, a-(없음) 무호흡.",
+  "match": [
+   "pnea"
+  ]
+ },
+ {
+  "id": "r3",
+  "term": "cardi(o)-",
+  "meaning": "심장",
+  "note": "그리스어 kardia(심장). myocardium = 심장의 근육, tachycardia = 빠른 심장(빈맥), bradycardia = 느린 심장(서맥).",
+  "match": [
+   "cardi"
+  ]
+ },
+ {
+  "id": "r4",
+  "term": "my(o)-",
+  "meaning": "근육",
+  "note": "그리스어 mys는 '쥐'이자 '근육'. 힘줄 아래 근육이 움직이는 모양이 쥐 같다고 봤다. 영어 muscle도 라틴어 musculus(작은 쥐)에서 왔다. myocardium 심장근육, myometrium 자궁근육.",
+  "match": [
+   "myo"
+  ]
+ },
+ {
+  "id": "r5",
+  "term": "-itis",
+  "meaning": "염증",
+  "note": "그리스어에서 온 접미사. 장기 이름 뒤에 붙이면 그 장기의 염증이다: 충수(appendic-), 쓸개(cholecyst-), 이자(pancreat-), 뇌막(mening-), 콩팥깔때기(pyelonephr-).",
+  "match": [
+   "itis"
+  ]
+ },
+ {
+  "id": "r6",
+  "term": "-emia",
+  "meaning": "피 속의 상태",
+  "note": "그리스어 haima(피). 앞에 물질 이름과 hyper-/hypo-를 붙인다: hyperkalemia 고칼륨혈증, hyponatremia 저나트륨혈증, hypoglycemia 저혈당, hypoxemia 저산소혈증.",
+  "match": [
+   "emia",
+   "hypoxem"
+  ]
+ },
+ {
+  "id": "r7",
+  "term": "hyper- / hypo-",
+  "meaning": "위, 넘침 / 아래, 모자람",
+  "note": "그리스어 hyper(위)와 hypo(아래). 철자 한 글자 차이라 헷갈리면 hypo-는 hypodermic(피부 아래 주사)을 떠올린다. hypotension 저혈압, hyperthyroidism 갑상샘 항진.",
+  "match": [
+   "^hyper",
+   "^hypo"
+  ]
+ },
+ {
+  "id": "r8",
+  "term": "tachy- / brady-",
+  "meaning": "빠름 / 느림",
+  "note": "그리스어 tachys(빠른)와 bradys(느린). 속도계 tachometer의 tachy-와 같다. 뒤에 -cardia(심장), -pnea(숨)를 붙인다.",
+  "match": [
+   "^tachy",
+   "^brady"
+  ]
+ },
+ {
+  "id": "r9",
+  "term": "pneum(o)- / pulmon-",
+  "meaning": "공기·폐",
+  "note": "폐를 가리키는 뿌리가 둘이다. 그리스어 pneuma(공기, 숨)에서 pneumothorax(공기+가슴 = 기흉), 라틴어 pulmo(폐)에서 pulmonary. 수술·질환 이름은 그리스어, 해부 이름은 라틴어가 많다.",
+  "match": [
+   "pneumo",
+   "pulmon"
+  ]
+ },
+ {
+  "id": "r10",
+  "term": "thorax",
+  "meaning": "가슴",
+  "note": "그리스어 thorax는 가슴을 덮는 갑옷. 그래서 가슴우리 전체를 가리킨다. pneumothorax = 가슴 안의 공기.",
+  "match": [
+   "thora"
+  ]
+ },
+ {
+  "id": "r11",
+  "term": "nephr(o)- / ren- / pyel(o)-",
+  "meaning": "콩팥 / 콩팥 / 콩팥깔때기",
+  "note": "콩팥도 뿌리가 둘이다. 그리스어 nephros는 질환(nephritis), 라틴어 ren은 형용사(renal). pyelos는 '대야'로, 소변이 모이는 콩팥깔때기(신우)다. pyelonephritis = 깔때기 + 콩팥 + 염증.",
+  "match": [
+   "nephr",
+   "renal",
+   "pyelo"
+  ]
+ },
+ {
+  "id": "r12",
+  "term": "hepat(o)- / -megaly",
+  "meaning": "간 / 커짐",
+  "note": "그리스어 hepar(간)와 megas(큰). hepatomegaly = 간비대, hepatitis = 간염.",
+  "match": [
+   "hepat"
+  ]
+ },
+ {
+  "id": "r13",
+  "term": "chole- + cyst",
+  "meaning": "담즙 + 주머니",
+  "note": "그리스어 chole(담즙)와 kystis(주머니). 담즙 주머니 = 쓸개(담낭). cholecystitis 담낭염, cholecystectomy 담낭절제술.",
+  "match": [
+   "cholecyst"
+  ]
+ },
+ {
+  "id": "r14",
+  "term": "-ectomy / -ostomy / -otomy",
+  "meaning": "잘라냄 / 구멍을 냄 / 째서 엶",
+  "note": "-otomy는 그리스어 tome(자름)로 째서 열기만 한다. 앞에 ec-(밖으로)가 붙은 -ectomy는 떼어낸다. -ostomy는 뿌리가 달라 stoma(입)에서 왔고 입구를 만든다. thyroidectomy, tracheostomy, tracheotomy.",
+  "match": [
+   "ectomy",
+   "ostomy",
+   "otomy"
+  ]
+ },
+ {
+  "id": "r15",
+  "term": "-plegia",
+  "meaning": "마비",
+  "note": "그리스어 plege(타격). 맞아서 쓰러진 것처럼 완전히 못 움직인다는 뜻. tetra-(넷) 팔다리 모두, hemi-(반) 한쪽, para-(곁) 두 다리.",
+  "match": [
+   "plegia"
+  ]
+ },
+ {
+  "id": "r16",
+  "term": "par- + esthesia",
+  "meaning": "비정상 + 감각",
+  "note": "그리스어 aisthesis(감각). 마취 anesthesia(감각 없음)와 같은 뿌리다. paresthesia = 저림 같은 이상감각.",
+  "match": [
+   "paresthesia"
+  ]
+ },
+ {
+  "id": "r17",
+  "term": "dys-",
+  "meaning": "나쁜, 힘든",
+  "note": "그리스어 dys-. dyspnea 힘든 숨, dysuria 아픈 배뇨, dysphagia 삼킴곤란. 뒤에 오는 말만 알면 뜻이 나온다.",
+  "match": [
+   "^dys"
+  ]
+ },
+ {
+  "id": "r18",
+  "term": "-uria",
+  "meaning": "소변",
+  "note": "그리스어 ouron(소변). dysuria 배뇨통, hematuria 혈뇨, oliguria 핍뇨, anuria 무뇨, polyuria 다뇨.",
+  "match": [
+   "uria"
+  ]
+ },
+ {
+  "id": "r19",
+  "term": "mening(o)-",
+  "meaning": "막 (뇌와 척수를 싸는)",
+  "note": "그리스어 meninx(막). meninges 뇌막, meningitis 수막염, middle meningeal artery 중간뇌막동맥. 수막염과 경막외출혈은 같은 막에서 생기는 일이다.",
+  "match": [
+   "mening"
+  ]
+ },
+ {
+  "id": "r20",
+  "term": "epi- + dura",
+  "meaning": "위 + 단단한 막",
+  "note": "dura mater는 라틴어로 '단단한 어머니'. 뇌를 감싸 보호하는 가장 바깥 막(경막, 硬膜)이다. epidural = 그 막의 바깥쪽.",
+  "match": [
+   "epidural"
+  ]
+ },
+ {
+  "id": "r21",
+  "term": "crani(o)-",
+  "meaning": "머리뼈",
+  "note": "그리스어 kranion(머리뼈). intra-(안)를 붙이면 intracranial = 머리뼈 안. 머리뼈는 늘어나지 않아 안의 압력이 오른다.",
+  "match": [
+   "crani"
+  ]
+ },
+ {
+  "id": "r22",
+  "term": "inter- / intra- / infra- / sub- / supra-",
+  "meaning": "사이 / 안 / 아래 / 밑 / 위",
+  "note": "라틴어 위치 접두사. intercostal 갈비 사이, intracranial 머리뼈 안, infrahyoid 목뿔뼈 아래, subclavian 빗장뼈 밑, suprapubic 두덩뼈 위. 우리말 새 용어는 이 순서를 그대로 옮긴 것이다.",
+  "match": [
+   "intercostal",
+   "intracranial",
+   "infrahyoid",
+   "infraclav",
+   "subcl",
+   "subcutaneous",
+   "suprapubic"
+  ]
+ },
+ {
+  "id": "r23",
+  "term": "clav-",
+  "meaning": "빗장, 열쇠",
+  "note": "라틴어 clavicula는 '작은 열쇠'. 우리말 빗장뼈와 한자 쇄골(鎖骨, 자물쇠 뼈)도 같은 비유다. midclavicular 빗장중간, subclavian 빗장밑.",
+  "match": [
+   "clav"
+  ]
+ },
+ {
+  "id": "r24",
+  "term": "brachi- / -ceps",
+  "meaning": "위팔 / 머리",
+  "note": "라틴어 brachium(위팔)과 caput(머리). triceps = 머리 셋 = 세갈래근(삼두근), quadriceps = 머리 넷 = 네갈래근(사두근). 숫자 접두사만 바뀐다.",
+  "match": [
+   "brachi",
+   "ceps"
+  ]
+ },
+ {
+  "id": "r25",
+  "term": "glute-",
+  "meaning": "볼기",
+  "note": "그리스어 gloutos(볼기). 크기순으로 maximus(큰), medius(중간), minimus(작은)가 붙는다. ventrogluteal = 볼기의 배쪽.",
+  "match": [
+   "glute"
+  ]
+ },
+ {
+  "id": "r26",
+  "term": "femor-",
+  "meaning": "넙다리",
+  "note": "라틴어 femur(넙다리). 뼈는 femur, 형용사는 femoral, 근육 이름 끝의 femoris는 '넙다리의'라는 뜻이다.",
+  "match": [
+   "femor",
+   "femur"
+  ]
+ },
+ {
+  "id": "r27",
+  "term": "fibula / perone-",
+  "meaning": "종아리뼈",
+  "note": "같은 뼈의 라틴어 이름과 그리스어 이름이다. fibula는 옷핀, perone도 핀. 정강뼈 옆에 붙은 가는 핀처럼 보여서다. 그래서 fibular nerve와 peroneal nerve는 같은 신경이다.",
+  "match": [
+   "fibul",
+   "perone"
+  ]
+ },
+ {
+  "id": "r28",
+  "term": "radi-",
+  "meaning": "바퀴살, 뻗어 나감",
+  "note": "라틴어 radius(바퀴살). 노뼈(radius)가 바퀴살처럼 돌아서 붙은 이름이고, 통증이 '퍼진다'(radiate)도 같은 말이다. 우리말 노뼈의 '노'와 한자 요골(橈骨)의 橈도 배 젓는 노.",
+  "match": [
+   "radi"
+  ]
+ },
+ {
+  "id": "r29",
+  "term": "carp-",
+  "meaning": "손목",
+  "note": "그리스어 karpos(손목). carpal bones 손목뼈, carpal tunnel 손목굴, 근육 이름의 carpi는 '손목의'.",
+  "match": [
+   "carp"
+  ]
+ },
+ {
+  "id": "r30",
+  "term": "embol- / thromb-",
+  "meaning": "마개 / 덩어리",
+  "note": "그리스어 embolos(마개)는 떠다니다 막는 것, thrombos(덩어리)는 그 자리에서 굳은 것. 혈전(thrombus)이 떨어져 흘러가면 색전(embolus)이 된다. 공기·지방도 마개가 될 수 있다.",
+  "match": [
+   "embol",
+   "thromb"
+  ]
+ },
+ {
+  "id": "r31",
+  "term": "a- + tel + ectasis",
+  "meaning": "불완전한 펴짐",
+  "note": "그리스어 ateles(불완전한) + ektasis(펴짐). 폐포가 다 펴지지 못한 상태가 무기폐다. bronchiectasis(기관지확장증)의 -ectasis와 같다.",
+  "match": [
+   "atelectasis"
+  ]
+ },
+ {
+  "id": "r32",
+  "term": "phren- / dia-phragm",
+  "meaning": "횡격막",
+  "note": "그리스어 phren은 횡격막. 그래서 횡격막신경이 phrenic nerve다. diaphragm은 dia(가로질러) + phragma(울타리)로, 우리말 가로막과 뜻이 같다.",
+  "match": [
+   "phren",
+   "diaphragm"
+  ]
+ },
+ {
+  "id": "r33",
+  "term": "hemat(o)- / -oma / -rrhage",
+  "meaning": "피 / 덩어리 / 터져 나옴",
+  "note": "그리스어 haima(피). hematoma = 피 덩어리(혈종), hemorrhage = 피가 터져 나옴(출혈), hematuria = 피 섞인 소변.",
+  "match": [
+   "hemat",
+   "hemorrh"
+  ]
+ },
+ {
+  "id": "r34",
+  "term": "a- + sterixis",
+  "meaning": "고정되지 않음",
+  "note": "그리스어 a-(없음) + sterixis(고정). 손목을 젖힌 자세를 유지하지 못해 퍼덕이는 것이 퍼덕떨림(asterixis)이다.",
+  "match": [
+   "asterixis"
+  ]
+ },
+ {
+  "id": "r35",
+  "term": "tetany",
+  "meaning": "팽팽하게 당김",
+  "note": "그리스어 tetanos(팽팽함). 파상풍 tetanus와 같은 말이다. 칼슘이 모자라면 신경이 쉽게 흥분해 근육이 당긴다.",
+  "match": [
+   "tetany"
+  ]
+ },
+ {
+  "id": "r36",
+  "term": "ascites / jaundice",
+  "meaning": "물주머니 / 노랑",
+  "note": "ascites는 그리스어 askos(가죽 부대)에서 와서 배가 부대처럼 차오른 복수, jaundice는 프랑스어 jaune(노랑)에서 온 황달이다.",
+  "match": [
+   "ascites",
+   "jaundice"
+  ]
+ },
+ {
+  "id": "r37",
+  "term": "a- + tonos",
+  "meaning": "긴장 없음",
+  "note": "그리스어 tonos(긴장). 근육의 tone과 같은 말이다. uterine atony = 자궁이 조여들지 못하는 상태라 물렁하고 피가 멎지 않는다.",
+  "match": [
+   "atony"
+  ]
+ },
+ {
+  "id": "r38",
+  "term": "Chvostek / Trousseau 징후",
+  "meaning": "저칼슘혈증의 두 징후",
+  "note": "크보스테크: 귀 앞에서 얼굴신경을 두드리면 입꼬리가 씰룩인다. 트루소: 혈압계 커프를 수축기압보다 높게 3분쯤 두면 손목과 손가락이 오그라든다. 둘 다 신경이 과민해진 것을 본다.",
+  "match": [
+   "chvostek",
+   "trousseau"
+  ]
+ },
+ {
+  "id": "r39",
+  "term": "Kernig / Brudzinski 징후",
+  "meaning": "뇌막 자극의 두 징후",
+  "note": "케르니히: 엉덩관절과 무릎을 굽힌 뒤 무릎을 펴면 아프고 저항한다. 브루진스키: 목을 굽히면 무릎과 엉덩관절이 저절로 굽는다. 둘 다 당겨진 뇌막을 덜 당기려는 반응이다.",
+  "match": [
+   "kernig",
+   "brudzinski"
+  ]
+ },
+ {
+  "id": "r40",
+  "term": "Murphy 징후",
+  "meaning": "담낭염",
+  "note": "오른쪽 갈비뼈 아래를 누른 채 숨을 들이쉬게 하면, 내려오던 쓸개가 손에 닿아 아파서 숨을 멈춘다.",
+  "match": [
+   "murphy"
+  ]
+ },
+ {
+  "id": "r41",
+  "term": "McBurney 점",
+  "meaning": "충수염의 압통점",
+  "note": "배꼽과 오른쪽 위앞엉덩뼈가시(ASIS)를 이은 선에서 바깥쪽 3분의 1 지점. 그 아래에 충수가 있다.",
+  "match": [
+   "mcburney"
+  ]
+ },
+ {
+  "id": "r42",
+  "term": "Kehr 징후",
+  "meaning": "비장 파열의 왼쪽 어깨 통증",
+  "note": "고인 피가 횡격막을 자극하면 횡격막신경(목 3~5번)을 타고 같은 분절의 어깨가 아프다. 담낭염의 오른쪽 어깨 통증, 심근경색의 왼팔 통증과 같은 연관통이다.",
+  "match": [
+   "kehr"
+  ]
+ },
+ {
+  "id": "r43",
+  "term": "Phalen / Tinel 검사",
+  "meaning": "손목굴증후군",
+  "note": "팔렌: 손목을 굽혀 손등을 맞대고 1분쯤 있으면 저리다. 티넬: 손목의 정중신경을 두드리면 찌릿하다. 둘 다 눌린 정중신경을 더 자극해 본다.",
+  "match": [
+   "phalen",
+   "tinel"
+  ]
+ },
+ {
+  "id": "r44",
+  "term": "Allen 검사",
+  "meaning": "손의 곁순환 확인",
+  "note": "노동맥과 자동맥을 함께 눌러 손을 창백하게 한 뒤 자동맥만 풀어 손이 다시 붉어지는지 본다. 붉어지면 노동맥을 찔러도 자동맥이 손을 먹여 살린다.",
+  "match": [
+   "allen"
+  ]
+ },
+ {
+  "id": "r45",
+  "term": "ventr- / dors-",
+  "meaning": "배쪽 / 등쪽",
+  "note": "라틴어 venter(배)와 dorsum(등). ventrogluteal 볼기의 배쪽, dorsum of the foot 발등, dorsiflexion 발등 쪽으로 굽힘.",
+  "match": [
+   "ventro",
+   "dors"
+  ]
+ },
+ {
+  "id": "r46",
+  "term": "sterno-cleido-mastoid",
+  "meaning": "복장뼈-빗장뼈-꼭지돌기",
+  "note": "근육이 붙는 세 곳을 이어 붙인 이름이다. 한자 흉쇄유돌근(胸鎖乳突筋)도 같은 순서. cleido-는 clavicle과 같은 '열쇠'다. 숨이 찰 때 도드라지는 호흡보조근.",
+  "match": [
+   "sternocleidomastoid"
+  ]
+ },
+ {
+  "id": "r47",
+  "term": "lumb- / psoas",
+  "meaning": "허리",
+  "note": "라틴어 lumbus(허리)에서 lumbar vertebrae 허리뼈, quadratus lumborum 허리네모근. psoas도 그리스어 psoa(허리)라 큰허리근이다.",
+  "match": [
+   "lumb",
+   "psoas"
+  ]
+ },
+ {
+  "id": "r48",
+  "term": "cervic-",
+  "meaning": "목",
+  "note": "라틴어 cervix(목). cervical vertebrae 목뼈(경추). 자궁경부 cervix도 '자궁의 목'이라는 같은 말이다.",
+  "match": [
+   "cervical"
+  ]
+ },
+ {
+  "id": "r49",
+  "term": "sacrum",
+  "meaning": "엉치뼈",
+  "note": "라틴어 os sacrum(신성한 뼈)을 줄인 말. sacral = 엉치의. 누웠을 때 가장 눌리는 뼈라 욕창이 잘 생긴다.",
+  "match": [
+   "sacr"
+  ]
+ },
+ {
+  "id": "r50",
+  "term": "pector-",
+  "meaning": "가슴",
+  "note": "라틴어 pectus(가슴). pectoralis major 큰가슴근. 협심증 angina pectoris도 '가슴의 조임'이다.",
+  "match": [
+   "pector"
+  ]
+ },
+ {
+  "id": "r51",
+  "term": "kal- / natr-",
+  "meaning": "칼륨 / 나트륨",
+  "note": "원소기호 K와 Na가 라틴어 kalium, natrium에서 왔다. 그래서 potassium은 hyperkalemia, sodium은 hyponatremia가 된다.",
+  "match": [
+   "kalemia",
+   "natremia"
+  ]
+ },
+ {
+  "id": "r52",
+  "term": "glyc-",
+  "meaning": "단것, 당",
+  "note": "그리스어 glykys(단). hypoglycemia 저혈당, hyperglycemia 고혈당. glucose, glycogen도 같은 뿌리다.",
+  "match": [
+   "glyc"
+  ]
+ },
+ {
+  "id": "r53",
+  "term": "thyroid",
+  "meaning": "방패 모양",
+  "note": "그리스어 thyreos(방패) + -oid(닮은). 한자 갑상(甲狀)도 '갑옷 모양'이다. para-(곁)를 붙이면 곁에 붙은 parathyroid 부갑상샘.",
+  "match": [
+   "thyroid"
+  ]
+ },
+ {
+  "id": "r54",
+  "term": "hyoid",
+  "meaning": "υ자 모양",
+  "note": "그리스 글자 입실론(υ)을 닮았다는 뜻. 목뿔뼈(설골)는 다른 뼈와 닿지 않고 근육에 매달려 있다. infrahyoid = 그 아래.",
+  "match": [
+   "hyoid"
+  ]
+ },
+ {
+  "id": "r55",
+  "term": "arthr(o)- + -plasty",
+  "meaning": "관절 + 성형",
+  "note": "그리스어 arthron(관절)과 plassein(빚다). arthroplasty = 관절을 새로 만드는 치환술. arthritis 관절염과 같은 뿌리다.",
+  "match": [
+   "arthroplasty"
+  ]
+ },
+ {
+  "id": "r56",
+  "term": "splen-",
+  "meaning": "지라",
+  "note": "그리스어 splen(지라). 장기는 spleen, 형용사는 splenic, 떼어내면 splenectomy.",
+  "match": [
+   "splen",
+   "spleen"
+  ]
+ },
+ {
+  "id": "r57",
+  "term": "append-",
+  "meaning": "매달린 것",
+  "note": "라틴어 appendere(매달다). 막창자에 매달린 꼬리가 appendix다. 책의 부록 appendix와 같은 말.",
+  "match": [
+   "append"
+  ]
+ },
+ {
+  "id": "r58",
+  "term": "deltoid",
+  "meaning": "Δ 모양",
+  "note": "그리스 글자 델타(Δ)를 닮았다는 뜻. 우리말 어깨세모근, 한자 삼각근(三角筋)이 모두 같은 모양을 말한다.",
+  "match": [
+   "deltoid"
+  ]
+ },
+ {
+  "id": "r59",
+  "term": "acr- + omion",
+  "meaning": "꼭대기 + 어깨",
+  "note": "그리스어 akron(꼭대기) + omos(어깨). 어깨뼈봉우리 = 견봉(肩峰). 말단비대증 acromegaly의 acro-와 같다.",
+  "match": [
+   "acromion"
+  ]
+ },
+ {
+  "id": "r60",
+  "term": "delirium / dementia",
+  "meaning": "고랑을 벗어남 / 정신에서 멀어짐",
+  "note": "delirium은 라틴어 de(벗어나) + lira(밭고랑)로 갑자기 길을 벗어난 것, dementia는 de + mens(정신)로 서서히 잃어가는 것이다. 어원이 경과의 차이를 말해 준다.",
+  "match": [
+   "delirium",
+   "dementia"
+  ]
+ },
+ {
+  "id": "r61",
+  "term": "placenta / previa / abruption",
+  "meaning": "납작한 떡 / 길 앞 / 뜯겨 나감",
+  "note": "placenta는 라틴어로 납작한 케이크. previa는 prae(앞) + via(길)로 아기가 나갈 길을 막은 것, abruption은 ab(떨어져) + rumpere(터지다)로 뜯겨 나간 것이라 아프다.",
+  "match": [
+   "placent"
+  ]
+ },
+ {
+  "id": "r62",
+  "term": "inspect / auscult / percuss / palp",
+  "meaning": "보다 / 듣다 / 두드리다 / 만지다",
+  "note": "모두 라틴어 동사에서 왔다. 배는 만지면 장음이 바뀌므로 듣기를 만지기보다 먼저 한다.",
+  "match": [
+   "auscultation"
+  ]
+ },
+ {
+  "id": "r63",
+  "term": "varic-",
+  "meaning": "부푼 정맥",
+  "note": "라틴어 varix(부풀어 꼬인 정맥). esophageal varices 식도정맥류, varicose veins 하지정맥류.",
+  "match": [
+   "varice"
+  ]
+ },
+ {
+  "id": "r64",
+  "term": "edema / erythema",
+  "meaning": "부풀음 / 붉음",
+  "note": "그리스어 oidema(부풀음)와 erythros(붉은). 적혈구 erythrocyte의 erythro-와 같다.",
+  "match": [
+   "edema",
+   "erythema"
+  ]
+ },
+ {
+  "id": "r65",
+  "term": "oculo- + motor",
+  "meaning": "눈 + 움직임",
+  "note": "라틴어 oculus(눈). 눈돌림신경(3번 뇌신경)은 눈을 움직이고 동공도 조인다. 그래서 눌리면 동공이 커진다.",
+  "match": [
+   "oculomotor"
+  ]
+ },
+ {
+  "id": "r66",
+  "term": "sphincter / detrusor",
+  "meaning": "조이는 것 / 밀어내는 것",
+  "note": "그리스어 sphingein(조이다)에서 조임근, 라틴어 detrudere(밀어내다)에서 방광의 배뇨근. 하나는 막고 하나는 짠다.",
+  "match": [
+   "sphincter",
+   "detrusor"
+  ]
+ },
+ {
+  "id": "r67",
+  "term": "gastrocnemius / soleus",
+  "meaning": "종아리의 배 / 가자미",
+  "note": "gastrocnemius는 그리스어 gaster(배) + kneme(정강이)로 종아리의 불룩한 배. soleus는 라틴어 solea(샌들, 가자미)라 우리말도 가자미근이다.",
+  "match": [
+   "gastrocnemius",
+   "soleus"
+  ]
+ }
+]

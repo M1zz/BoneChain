@@ -1,0 +1,3092 @@
+[
+ {
+  "id": "sternum",
+  "rect": [
+   122,
+   149,
+   76,
+   109
+  ],
+  "parts": [
+   {
+    "name": "목아래패임",
+    "nameEn": "Jugular notch",
+    "at": [
+     160,
+     162.4
+    ],
+    "note": "빗장뼈 사이로 손끝에 만져지는 오목한 곳"
+   },
+   {
+    "name": "복장뼈자루",
+    "nameEn": "Manubrium",
+    "at": [
+     160,
+     173
+    ],
+    "note": "위쪽 넓은 부분. 빗장뼈와 만난다"
+   },
+   {
+    "name": "복장뼈각",
+    "nameEn": "Sternal angle (루이각, angle of Louis)",
+    "at": [
+     160,
+     187.4
+    ],
+    "note": "둘째 갈비뼈 높이. 갈비뼈를 셀 때 여기서 시작한다"
+   },
+   {
+    "name": "복장뼈몸통",
+    "nameEn": "Body",
+    "at": [
+     160,
+     212
+    ],
+    "note": "가슴압박은 복장뼈의 아래쪽 절반을 누른다"
+   },
+   {
+    "name": "칼돌기",
+    "nameEn": "Xiphoid process",
+    "at": [
+     160,
+     239
+    ],
+    "note": "맨 아래 뾰족한 끝. 가슴압박 때 누르지 않는다"
+   }
+  ]
+ },
+ {
+  "id": "clavicle",
+  "rect": [
+   88,
+   128,
+   75,
+   53
+  ],
+  "parts": [
+   {
+    "name": "복장끝",
+    "nameEn": "Sternal end",
+    "at": [
+     149,
+     160.8
+    ],
+    "note": "복장뼈자루와 만나는 안쪽 끝"
+   },
+   {
+    "name": "빗장뼈몸통",
+    "nameEn": "Shaft",
+    "at": [
+     127,
+     155
+    ],
+    "note": "가운데 부분이 가장 잘 부러진다"
+   },
+   {
+    "name": "봉우리끝",
+    "nameEn": "Acromial end",
+    "at": [
+     103,
+     148.2
+    ],
+    "note": "어깨뼈 봉우리와 만나는 바깥쪽 끝"
+   }
+  ]
+ },
+ {
+  "id": "ribs_left",
+  "rect": [
+   155,
+   203,
+   79,
+   59
+  ],
+  "parts": [
+   {
+    "name": "5번째 갈비뼈",
+    "nameEn": "5th rib",
+    "at": [
+     214.6,
+     226.3
+    ],
+    "note": "둘째 갈비뼈부터 아래로 센다"
+   },
+   {
+    "name": "5번째 갈비사이",
+    "nameEn": "5th intercostal space",
+    "at": [
+     199,
+     241
+    ],
+    "note": "빗장뼈 중간선과 만나는 곳에서 심장끝이 뛴다"
+   },
+   {
+    "name": "6번째 갈비뼈",
+    "nameEn": "6th rib",
+    "at": [
+     217.7,
+     240.2
+    ],
+    "note": "다섯째 갈비사이의 아래쪽 경계"
+   },
+   {
+    "name": "갈비연골",
+    "nameEn": "Costal cartilage",
+    "at": [
+     182,
+     228
+    ],
+    "note": "갈비뼈를 복장뼈에 잇는 연골"
+   }
+  ]
+ },
+ {
+  "id": "ribs_right",
+  "rect": [
+   83,
+   188,
+   82,
+   87
+  ],
+  "parts": [
+   {
+    "name": "갈비뼈몸통",
+    "nameEn": "Body of rib",
+    "at": [
+     105.4,
+     226.3
+    ],
+    "note": "숨 쉴 때마다 오르내린다"
+   },
+   {
+    "name": "갈비뼈 아래모서리",
+    "nameEn": "Lower border of rib",
+    "at": [
+     106,
+     242.8
+    ],
+    "note": "신경과 혈관이 지나므로 바늘은 아래 갈비뼈의 위쪽으로 넣는다"
+   },
+   {
+    "name": "갈비연골",
+    "nameEn": "Costal cartilage",
+    "at": [
+     138,
+     228
+    ],
+    "note": "갈비뼈를 복장뼈에 잇는 연골"
+   }
+  ]
+ },
+ {
+  "id": "ribs_lower",
+  "rect": [
+   75,
+   215,
+   170,
+   117
+  ],
+  "parts": [
+   {
+    "name": "거짓갈비뼈",
+    "nameEn": "False ribs (8th-10th)",
+    "at": [
+     219,
+     267
+    ],
+    "note": "복장뼈에 바로 닿지 않고 위쪽 연골에 붙는다"
+   },
+   {
+    "name": "갈비모서리",
+    "nameEn": "Costal margin",
+    "at": [
+     120,
+     262
+    ],
+    "note": "오른쪽 갈비모서리 아래에서 간을 만진다"
+   },
+   {
+    "name": "뜬갈비뼈",
+    "nameEn": "Floating ribs (11th-12th)",
+    "at": [
+     198,
+     270.5
+    ],
+    "note": "앞쪽 끝이 어디에도 붙지 않는다"
+   }
+  ]
+ },
+ {
+  "id": "pectoralis",
+  "rect": [
+   156,
+   145,
+   84,
+   93
+  ],
+  "parts": [
+   {
+    "name": "빗장갈래",
+    "nameEn": "Clavicular head",
+    "at": [
+     203,
+     167
+    ],
+    "note": "빗장뼈 안쪽 절반에서 시작한다"
+   },
+   {
+    "name": "복장갈비갈래",
+    "nameEn": "Sternocostal head",
+    "at": [
+     188,
+     200
+    ],
+    "note": "복장뼈와 갈비연골에서 시작한다"
+   },
+   {
+    "name": "닿는곳",
+    "nameEn": "Insertion on the humerus",
+    "at": [
+     228,
+     180
+    ],
+    "note": "위팔뼈 위쪽에 붙어 팔을 안으로 모은다"
+   }
+  ]
+ },
+ {
+  "id": "intercostal",
+  "rect": [
+   78,
+   138,
+   164,
+   165
+  ],
+  "parts": [
+   {
+    "name": "바깥갈비사이근",
+    "nameEn": "External intercostal",
+    "at": [
+     108,
+     212
+    ],
+    "note": "들숨 때 갈비뼈를 끌어 올린다"
+   },
+   {
+    "name": "5번째 갈비사이",
+    "nameEn": "5th intercostal space",
+    "at": [
+     199.3,
+     241
+    ],
+    "note": "왼쪽에서 심장끝이 뛰는 자리"
+   }
+  ]
+ },
+ {
+  "id": "diaphragm",
+  "rect": [
+   81,
+   212,
+   158,
+   110
+  ],
+  "parts": [
+   {
+    "name": "중심널힘줄",
+    "nameEn": "Central tendon",
+    "at": [
+     160,
+     251
+    ],
+    "note": "근육이 모이는 가운데 힘줄. 위에 심장이 얹혀 있다"
+   },
+   {
+    "name": "오른쪽 지붕",
+    "nameEn": "Right dome",
+    "at": [
+     127,
+     240.5
+    ],
+    "note": "바로 아래에 간이 있다"
+   },
+   {
+    "name": "근육 부분",
+    "nameEn": "Muscular part",
+    "at": [
+     207,
+     263
+    ],
+    "note": "가로막신경(C3-5)이 움직인다. 줄어들면 내려가 숨이 들어온다"
+   }
+  ]
+ },
+ {
+  "id": "subclavius",
+  "rect": [
+   106,
+   145,
+   41,
+   29
+  ],
+  "parts": [
+   {
+    "name": "빗장밑근",
+    "nameEn": "Subclavius",
+    "at": [
+     126.3,
+     159.7
+    ],
+    "note": "빗장뼈를 아래로 당겨 고정한다"
+   },
+   {
+    "name": "빗장뼈",
+    "nameEn": "Clavicle",
+    "at": [
+     120,
+     153.6
+    ],
+    "note": "근육이 이 뼈의 아랫면에 붙는다"
+   },
+   {
+    "name": "첫째 갈비뼈",
+    "nameEn": "1st rib",
+    "at": [
+     142,
+     165
+    ],
+    "note": "근육이 시작하는 곳"
+   }
+  ]
+ },
+ {
+  "id": "neck",
+  "rect": [
+   115,
+   73,
+   90,
+   102
+  ],
+  "parts": [
+   {
+    "name": "목빗근",
+    "nameEn": "Sternocleidomastoid",
+    "at": [
+     138.6,
+     122
+    ],
+    "note": "머리를 돌리면 도드라진다. 숨이 차면 들숨을 돕는다"
+   },
+   {
+    "name": "목갈비근",
+    "nameEn": "Scalenes",
+    "at": [
+     178.5,
+     145
+    ],
+    "note": "첫째와 둘째 갈비뼈를 끌어 올린다"
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "rect": [
+   131,
+   156,
+   80,
+   98
+  ],
+  "parts": [
+   {
+    "name": "위대정맥",
+    "nameEn": "Superior vena cava",
+    "at": [
+     148.6,
+     180
+    ],
+    "note": "머리와 팔의 피가 오른심방으로 들어온다"
+   },
+   {
+    "name": "대동맥",
+    "nameEn": "Aorta",
+    "at": [
+     163,
+     176
+    ],
+    "note": "왼심실에서 온몸으로 나간다"
+   },
+   {
+    "name": "허파동맥",
+    "nameEn": "Pulmonary trunk",
+    "at": [
+     169,
+     195
+    ],
+    "note": "오른심실에서 폐로 나간다"
+   },
+   {
+    "name": "오른심장동맥",
+    "nameEn": "Right coronary artery",
+    "at": [
+     148,
+     211
+    ],
+    "note": "막히면 아래벽 심근경색이 흔하다"
+   },
+   {
+    "name": "앞심실사이가지",
+    "nameEn": "Left anterior descending (LAD)",
+    "at": [
+     184,
+     222
+    ],
+    "note": "막히면 앞벽 심근경색이 온다"
+   },
+   {
+    "name": "심장끝",
+    "nameEn": "Apex",
+    "at": [
+     197,
+     239
+    ],
+    "note": "왼쪽 5번째 갈비사이에서 뛴다"
+   }
+  ]
+ },
+ {
+  "id": "lungs",
+  "rect": [
+   83,
+   116,
+   153,
+   167
+  ],
+  "parts": [
+   {
+    "name": "오른위엽",
+    "nameEn": "Right upper lobe",
+    "at": [
+     130,
+     184
+    ],
+    "note": "오른쪽 폐는 엽이 세 개다"
+   },
+   {
+    "name": "오른중간엽",
+    "nameEn": "Right middle lobe",
+    "at": [
+     133,
+     224
+    ],
+    "note": "오른쪽에만 있다. 앞가슴에서 듣는다"
+   },
+   {
+    "name": "오른아래엽",
+    "nameEn": "Right lower lobe",
+    "at": [
+     110,
+     244
+    ],
+    "note": "대부분 뒤쪽에 있어 등에서 듣는다"
+   },
+   {
+    "name": "왼위엽",
+    "nameEn": "Left upper lobe",
+    "at": [
+     192,
+     190
+    ],
+    "note": "왼쪽 폐는 엽이 두 개다"
+   },
+   {
+    "name": "왼아래엽",
+    "nameEn": "Left lower lobe",
+    "at": [
+     211,
+     246
+    ],
+    "note": "대부분 뒤쪽에 있어 등에서 듣는다"
+   }
+  ]
+ },
+ {
+  "id": "pleura",
+  "rect": [
+   83,
+   116,
+   153,
+   167
+  ],
+  "parts": [
+   {
+    "name": "기관",
+    "nameEn": "Trachea",
+    "at": [
+     160,
+     160
+    ],
+    "note": "긴장기흉이면 반대쪽으로 밀린다"
+   },
+   {
+    "name": "쭈그러든 폐",
+    "nameEn": "Collapsed lung",
+    "at": [
+     140,
+     200
+    ],
+    "note": "공기에 눌려 펴지지 못한다. 숨소리가 줄거나 없다"
+   },
+   {
+    "name": "가슴막안",
+    "nameEn": "Pleural cavity",
+    "at": [
+     114,
+     232
+    ],
+    "note": "공기가 차면 두드릴 때 과다공명음이 난다"
+   }
+  ]
+ },
+ {
+  "id": "bronchi",
+  "rect": [
+   94,
+   122,
+   132,
+   139
+  ],
+  "parts": [
+   {
+    "name": "기관",
+    "nameEn": "Trachea",
+    "at": [
+     160,
+     156
+    ],
+    "note": "연골이 숨길을 열어 둔다"
+   },
+   {
+    "name": "기관갈림",
+    "nameEn": "Carina",
+    "at": [
+     160,
+     178
+    ],
+    "note": "좌우로 갈라지는 곳. 흡인관이 닿으면 기침이 난다"
+   },
+   {
+    "name": "오른주기관지",
+    "nameEn": "Right main bronchus",
+    "at": [
+     150,
+     188
+    ],
+    "note": "더 굵고 곧아 이물이 잘 들어간다"
+   },
+   {
+    "name": "왼주기관지",
+    "nameEn": "Left main bronchus",
+    "at": [
+     170,
+     188
+    ],
+    "note": "더 가늘고 옆으로 눕는다"
+   },
+   {
+    "name": "폐포",
+    "nameEn": "Alveoli",
+    "at": [
+     204,
+     240
+    ],
+    "note": "산소와 이산화탄소가 바뀌는 곳"
+   }
+  ]
+ },
+ {
+  "id": "vein",
+  "rect": [
+   74,
+   135,
+   90,
+   74
+  ],
+  "parts": [
+   {
+    "name": "빗장밑정맥",
+    "nameEn": "Subclavian vein",
+    "at": [
+     118,
+     163.4
+    ],
+    "note": "빗장뼈와 첫째 갈비뼈 사이를 지난다"
+   },
+   {
+    "name": "위대정맥",
+    "nameEn": "Superior vena cava",
+    "at": [
+     148,
+     191
+    ],
+    "note": "중심정맥관의 끝은 위대정맥 아래쪽에 둔다"
+   },
+   {
+    "name": "빗장뼈",
+    "nameEn": "Clavicle",
+    "at": [
+     112,
+     150.6
+    ],
+    "note": "바늘은 이 뼈 아래로 들어간다"
+   }
+  ]
+ },
+ {
+  "id": "skull",
+  "rect": [
+   118,
+   10,
+   84,
+   110
+  ],
+  "parts": [
+   {
+    "name": "이마뼈",
+    "nameEn": "Frontal bone",
+    "at": [
+     160,
+     32
+    ],
+    "note": "눈 위쪽 이마를 이룬다"
+   },
+   {
+    "name": "눈확",
+    "nameEn": "Orbit",
+    "at": [
+     144.4,
+     64
+    ],
+    "note": "안의 동공을 보고 뇌압을 살핀다"
+   },
+   {
+    "name": "관자뼈",
+    "nameEn": "Temporal bone",
+    "at": [
+     191,
+     55
+    ],
+    "note": "옆머리의 얇은 뼈"
+   },
+   {
+    "name": "아래턱뼈",
+    "nameEn": "Mandible",
+    "at": [
+     160,
+     109
+    ],
+    "note": "의식이 없으면 턱과 혀가 처져 숨길을 막는다"
+   }
+  ]
+ },
+ {
+  "id": "temporal",
+  "rect": [
+   166,
+   30,
+   38,
+   62
+  ],
+  "parts": [
+   {
+    "name": "관자놀이점",
+    "nameEn": "Pterion",
+    "at": [
+     189,
+     50
+    ],
+    "note": "머리뼈에서 가장 얇은 곳. 바로 안쪽에 동맥이 지난다"
+   },
+   {
+    "name": "광대활",
+    "nameEn": "Zygomatic arch",
+    "at": [
+     191.5,
+     76
+    ],
+    "note": "관자뼈와 광대뼈를 잇는다"
+   },
+   {
+    "name": "꼭지돌기",
+    "nameEn": "Mastoid process",
+    "at": [
+     190.6,
+     84
+    ],
+    "note": "귀 뒤에 만져진다. 멍이 들면 머리뼈바닥 골절을 의심한다"
+   }
+  ]
+ },
+ {
+  "id": "cspine",
+  "rect": [
+   137,
+   104,
+   46,
+   46
+  ],
+  "parts": [
+   {
+    "name": "1번 목뼈",
+    "nameEn": "Atlas (C1)",
+    "at": [
+     160,
+     113
+    ],
+    "note": "머리를 받친다"
+   },
+   {
+    "name": "4번 목뼈",
+    "nameEn": "C4",
+    "at": [
+     160,
+     127.3
+    ],
+    "note": "C3~5에서 가로막신경이 나온다. 다치면 숨쉬기 어렵다"
+   },
+   {
+    "name": "7번 목뼈",
+    "nameEn": "C7",
+    "at": [
+     160,
+     141.5
+    ],
+    "note": "목을 숙이면 뒤에서 가장 튀어나온다"
+   }
+  ]
+ },
+ {
+  "id": "hyoid",
+  "rect": [
+   140,
+   106,
+   40,
+   40
+  ],
+  "parts": [
+   {
+    "name": "목뿔뼈몸통",
+    "nameEn": "Body",
+    "at": [
+     160,
+     121.6
+    ],
+    "note": "삼킬 때 위로 올라간다"
+   },
+   {
+    "name": "큰뿔",
+    "nameEn": "Greater horn",
+    "at": [
+     151.6,
+     117.6
+    ],
+    "note": "목이 졸리면 부러지기 쉽다"
+   }
+  ]
+ },
+ {
+  "id": "temporalis",
+  "rect": [
+   168,
+   21,
+   46,
+   65
+  ],
+  "parts": [
+   {
+    "name": "부채꼴 부분",
+    "nameEn": "Fan-shaped origin",
+    "at": [
+     191,
+     42
+    ],
+    "note": "이를 악물면 단단해진다. 아래에 얇은 뼈가 있다"
+   },
+   {
+    "name": "닿는곳",
+    "nameEn": "Insertion on the mandible",
+    "at": [
+     190,
+     74
+    ],
+    "note": "아래턱뼈에 붙어 입을 다물게 한다"
+   }
+  ]
+ },
+ {
+  "id": "iris",
+  "rect": [
+   158,
+   50,
+   36,
+   30
+  ],
+  "parts": [
+   {
+    "name": "동공",
+    "nameEn": "Pupil",
+    "at": [
+     175.6,
+     64.4
+    ],
+    "note": "빛을 비추면 작아진다"
+   },
+   {
+    "name": "동공조임근",
+    "nameEn": "Sphincter pupillae",
+    "at": [
+     175.6,
+     61.4
+    ],
+    "note": "눈돌림신경이 눌리면 풀려 동공이 커진다"
+   },
+   {
+    "name": "흰자위",
+    "nameEn": "Sclera",
+    "at": [
+     182.6,
+     64.4
+    ],
+    "note": "황달이면 노래진다"
+   }
+  ]
+ },
+ {
+  "id": "strap",
+  "rect": [
+   138,
+   107,
+   44,
+   62
+  ],
+  "parts": [
+   {
+    "name": "목뿔뼈",
+    "nameEn": "Hyoid bone",
+    "at": [
+     160,
+     121.4
+    ],
+    "note": "띠근육이 매달린 뼈"
+   },
+   {
+    "name": "띠근육",
+    "nameEn": "Strap muscles",
+    "at": [
+     165,
+     140
+    ],
+    "note": "삼킨 뒤 목뿔뼈를 끌어 내린다. 바로 뒤가 갑상샘이다"
+   }
+  ]
+ },
+ {
+  "id": "nuchal",
+  "rect": [
+   92,
+   72,
+   136,
+   94
+  ],
+  "parts": [
+   {
+    "name": "뒤통수뼈 붙는곳",
+    "nameEn": "Occipital attachment",
+    "at": [
+     178,
+     97
+    ],
+    "note": "머리를 뒤로 젖힌다"
+   },
+   {
+    "name": "목덜미근육",
+    "nameEn": "Nuchal muscles",
+    "at": [
+     143,
+     120
+    ],
+    "note": "뇌막이 자극되면 굳어 목이 숙여지지 않는다"
+   }
+  ]
+ },
+ {
+  "id": "brain",
+  "rect": [
+   117,
+   6,
+   86,
+   100
+  ],
+  "parts": [
+   {
+    "name": "이마엽",
+    "nameEn": "Frontal lobe",
+    "at": [
+     149,
+     32
+    ],
+    "note": "판단과 성격, 움직임을 맡는다"
+   },
+   {
+    "name": "관자엽",
+    "nameEn": "Temporal lobe",
+    "at": [
+     134,
+     55
+    ],
+    "note": "듣기와 기억을 맡는다"
+   },
+   {
+    "name": "눈돌림신경",
+    "nameEn": "Oculomotor nerve (CN III)",
+    "at": [
+     168.6,
+     69.8
+    ],
+    "note": "눌리면 같은 쪽 동공이 커진다"
+   },
+   {
+    "name": "뇌줄기",
+    "nameEn": "Brainstem",
+    "at": [
+     160,
+     86
+    ],
+    "note": "호흡과 맥박의 중심. 눌리면 쿠싱 3징후가 나온다"
+   }
+  ]
+ },
+ {
+  "id": "meningeal_artery",
+  "rect": [
+   154,
+   12,
+   58,
+   82
+  ],
+  "parts": [
+   {
+    "name": "중간뇌막동맥",
+    "nameEn": "Middle meningeal artery",
+    "at": [
+     188,
+     68
+    ],
+    "note": "머리뼈와 뇌막 사이를 지난다"
+   },
+   {
+    "name": "앞가지",
+    "nameEn": "Frontal branch",
+    "at": [
+     183,
+     32
+    ],
+    "note": "관자놀이 안쪽을 지나 골절 때 찢어진다"
+   },
+   {
+    "name": "고인 피",
+    "nameEn": "Epidural hematoma",
+    "at": [
+     192,
+     52
+    ],
+    "note": "뇌막 밖에 빠르게 고여 뇌를 누른다"
+   }
+  ]
+ },
+ {
+  "id": "thyroid",
+  "rect": [
+   130,
+   118,
+   60,
+   58
+  ],
+  "parts": [
+   {
+    "name": "기관",
+    "nameEn": "Trachea",
+    "at": [
+     160,
+     136
+    ],
+    "note": "수술 뒤 목이 부으면 눌려 숨이 막힌다"
+   },
+   {
+    "name": "갑상샘",
+    "nameEn": "Thyroid gland",
+    "at": [
+     152,
+     143
+    ],
+    "note": "기관 앞에 나비 모양으로 붙는다"
+   },
+   {
+    "name": "부갑상샘",
+    "nameEn": "Parathyroid gland",
+    "at": [
+     168,
+     150
+    ],
+    "note": "함께 떼어지면 칼슘이 떨어져 손발이 저리다"
+   },
+   {
+    "name": "되돌이후두신경",
+    "nameEn": "Recurrent laryngeal nerve",
+    "at": [
+     156.1,
+     160
+    ],
+    "note": "다치면 목소리가 쉰다"
+   }
+  ]
+ },
+ {
+  "id": "meninges",
+  "rect": [
+   100,
+   -3,
+   120,
+   174
+  ],
+  "parts": [
+   {
+    "name": "뇌막",
+    "nameEn": "Meninges",
+    "at": [
+     160,
+     15.9
+    ],
+    "note": "뇌와 척수를 감싸는 세 겹의 막"
+   },
+   {
+    "name": "뇌척수액",
+    "nameEn": "Cerebrospinal fluid (CSF)",
+    "at": [
+     164.1,
+     92
+    ],
+    "note": "세균에 감염되면 뿌옇게 흐려진다"
+   },
+   {
+    "name": "척수",
+    "nameEn": "Spinal cord",
+    "at": [
+     160,
+     122
+    ],
+    "note": "뇌에서 이어져 허리뼈 1~2번까지 내려간다"
+   }
+  ]
+ },
+ {
+  "id": "phrenic",
+  "rect": [
+   117,
+   108,
+   86,
+   138
+  ],
+  "parts": [
+   {
+    "name": "신경뿌리 C3~5",
+    "nameEn": "Roots C3-C5",
+    "at": [
+     169.4,
+     129.4
+    ],
+    "note": "C3, 4, 5가 숨을 살린다"
+   },
+   {
+    "name": "가로막신경",
+    "nameEn": "Phrenic nerve",
+    "at": [
+     173.6,
+     180
+    ],
+    "note": "심장 옆을 지나 횡격막까지 내려간다"
+   },
+   {
+    "name": "횡격막에 닿는 곳",
+    "nameEn": "Diaphragmatic end",
+    "at": [
+     185,
+     236.6
+    ],
+    "note": "자극되면 딸꾹질이 난다"
+   }
+  ]
+ },
+ {
+  "id": "acromion",
+  "rect": [
+   203,
+   136,
+   34,
+   26
+  ],
+  "parts": [
+   {
+    "name": "어깨뼈봉우리",
+    "nameEn": "Acromion",
+    "at": [
+     224,
+     146.4
+    ],
+    "note": "삼각근 주사는 여기서 손가락 2~3개 너비 아래에 놓는다"
+   },
+   {
+    "name": "어깨뼈가시",
+    "nameEn": "Spine of the scapula",
+    "at": [
+     212,
+     152
+    ],
+    "note": "등 쪽에서 봉우리까지 이어지는 능선"
+   }
+  ]
+ },
+ {
+  "id": "humerus",
+  "rect": [
+   182,
+   138,
+   102,
+   145
+  ],
+  "parts": [
+   {
+    "name": "위팔뼈머리",
+    "nameEn": "Head",
+    "at": [
+     222,
+     161
+    ],
+    "note": "어깨관절을 이룬다"
+   },
+   {
+    "name": "수술목",
+    "nameEn": "Surgical neck",
+    "at": [
+     230,
+     176
+    ],
+    "note": "겨드랑신경이 감고 돌아 골절 때 다친다"
+   },
+   {
+    "name": "위팔뼈몸통",
+    "nameEn": "Shaft",
+    "at": [
+     233,
+     213
+    ],
+    "note": "노신경이 뒤에서 감고 내려간다"
+   },
+   {
+    "name": "안쪽위관절융기",
+    "nameEn": "Medial epicondyle",
+    "at": [
+     231.6,
+     262
+    ],
+    "note": "뒤로 자신경이 지나 부딪히면 찌릿하다"
+   }
+  ]
+ },
+ {
+  "id": "forearm",
+  "rect": [
+   214,
+   255,
+   77,
+   110
+  ],
+  "parts": [
+   {
+    "name": "노뼈머리",
+    "nameEn": "Radial head",
+    "at": [
+     247,
+     271
+    ],
+    "note": "팔꿈치에서 돌아 손바닥을 뒤집는다"
+   },
+   {
+    "name": "노뼈",
+    "nameEn": "Radius",
+    "at": [
+     254,
+     309
+    ],
+    "note": "엄지 쪽 뼈. 손을 짚고 넘어지면 아래끝이 잘 부러진다"
+   },
+   {
+    "name": "자뼈",
+    "nameEn": "Ulna",
+    "at": [
+     243.6,
+     305
+    ],
+    "note": "새끼손가락 쪽 뼈"
+   }
+  ]
+ },
+ {
+  "id": "styloid",
+  "rect": [
+   240,
+   326,
+   46,
+   46
+  ],
+  "parts": [
+   {
+    "name": "붓돌기",
+    "nameEn": "Radial styloid process",
+    "at": [
+     270,
+     350
+    ],
+    "note": "엄지 쪽 손목에서 만져진다. 안쪽에서 노동맥이 뛴다"
+   },
+   {
+    "name": "자뼈 끝",
+    "nameEn": "Head of the ulna",
+    "at": [
+     256,
+     348.6
+    ],
+    "note": "새끼손가락 쪽 손목에 튀어나온 곳"
+   }
+  ]
+ },
+ {
+  "id": "carpals",
+  "rect": [
+   250,
+   348,
+   28,
+   22
+  ],
+  "parts": [
+   {
+    "name": "손배뼈",
+    "nameEn": "Scaphoid",
+    "at": [
+     267.4,
+     357
+    ],
+    "note": "손을 짚고 넘어질 때 가장 잘 부러지는 손목뼈"
+   },
+   {
+    "name": "반달뼈",
+    "nameEn": "Lunate",
+    "at": [
+     262.4,
+     355.4
+    ],
+    "note": "어긋나면 손목굴의 정중신경을 누른다"
+   },
+   {
+    "name": "갈고리뼈",
+    "nameEn": "Hamate",
+    "at": [
+     259.6,
+     362
+    ],
+    "note": "손목굴의 새끼손가락 쪽 벽"
+   }
+  ]
+ },
+ {
+  "id": "deltoid",
+  "rect": [
+   200,
+   136,
+   51,
+   74
+  ],
+  "parts": [
+   {
+    "name": "주사 부위",
+    "nameEn": "Injection site",
+    "at": [
+     231,
+     170
+    ],
+    "note": "봉우리에서 손가락 2~3개 너비 아래, 가장 두꺼운 곳"
+   },
+   {
+    "name": "닿는곳",
+    "nameEn": "Deltoid insertion",
+    "at": [
+     234.6,
+     197
+    ],
+    "note": "위팔뼈 바깥쪽 가운데에 붙어 팔을 옆으로 든다"
+   }
+  ]
+ },
+ {
+  "id": "triceps",
+  "rect": [
+   191,
+   158,
+   84,
+   120
+  ],
+  "parts": [
+   {
+    "name": "힘살",
+    "nameEn": "Muscle belly",
+    "at": [
+     234,
+     208
+    ],
+    "note": "팔꿈치를 편다"
+   },
+   {
+    "name": "힘줄",
+    "nameEn": "Triceps tendon",
+    "at": [
+     239,
+     257
+    ],
+    "note": "두드려 C7 반사를 본다"
+   }
+  ]
+ },
+ {
+  "id": "forearm_flexors",
+  "rect": [
+   209,
+   251,
+   86,
+   122
+  ],
+  "parts": [
+   {
+    "name": "굽힘근 힘살",
+    "nameEn": "Flexor bellies",
+    "at": [
+     249,
+     296
+    ],
+    "note": "손목과 손가락을 굽힌다. 막 안이 부으면 신경이 눌린다"
+   },
+   {
+    "name": "굽힘근 힘줄",
+    "nameEn": "Flexor tendons",
+    "at": [
+     261,
+     342
+    ],
+    "note": "손목굴을 지나 손가락으로 간다"
+   }
+  ]
+ },
+ {
+  "id": "carpi_radialis",
+  "rect": [
+   207,
+   248,
+   89,
+   127
+  ],
+  "parts": [
+   {
+    "name": "힘살",
+    "nameEn": "Muscle belly",
+    "at": [
+     247,
+     292
+    ],
+    "note": "손목을 엄지 쪽으로 굽힌다"
+   },
+   {
+    "name": "힘줄",
+    "nameEn": "Tendon",
+    "at": [
+     262,
+     340
+    ],
+    "note": "이 힘줄 바로 바깥쪽에서 노동맥이 뛴다"
+   }
+  ]
+ },
+ {
+  "id": "thenar",
+  "rect": [
+   257,
+   353,
+   30,
+   30
+  ],
+  "parts": [
+   {
+    "name": "엄지두덩근",
+    "nameEn": "Thenar muscles",
+    "at": [
+     271,
+     368
+    ],
+    "note": "엄지를 다른 손가락에 맞댄다. 정중신경이 오래 눌리면 마른다"
+   }
+  ]
+ },
+ {
+  "id": "axillary_nerve",
+  "rect": [
+   198,
+   148,
+   49,
+   49
+  ],
+  "parts": [
+   {
+    "name": "겨드랑신경",
+    "nameEn": "Axillary nerve",
+    "at": [
+     224,
+     174
+    ],
+    "note": "위팔뼈 수술목을 감고 돈다"
+   },
+   {
+    "name": "삼각근 가지",
+    "nameEn": "Deltoid branch",
+    "at": [
+     237,
+     178
+    ],
+    "note": "다치면 팔을 옆으로 들지 못한다"
+   }
+  ]
+ },
+ {
+  "id": "radial_nerve",
+  "rect": [
+   154,
+   129,
+   190,
+   275
+  ],
+  "parts": [
+   {
+    "name": "위팔 부분",
+    "nameEn": "In the arm",
+    "at": [
+     236.7,
+     215
+    ],
+    "note": "위팔뼈 뒤 고랑을 지나 골절 때 다치기 쉽다"
+   },
+   {
+    "name": "아래팔 부분",
+    "nameEn": "In the forearm",
+    "at": [
+     258.4,
+     300
+    ],
+    "note": "손목을 펴는 근육을 움직인다. 다치면 손목이 처진다"
+   },
+   {
+    "name": "얕은가지",
+    "nameEn": "Superficial branch",
+    "at": [
+     278,
+     366
+    ],
+    "note": "손등 엄지 쪽 감각을 맡는다"
+   }
+  ]
+ },
+ {
+  "id": "forearm_vessels",
+  "rect": [
+   216,
+   244,
+   80,
+   128
+  ],
+  "parts": [
+   {
+    "name": "위팔동맥",
+    "nameEn": "Brachial artery",
+    "at": [
+     239.6,
+     256
+    ],
+    "note": "팔오금 안쪽. 혈압을 잴 때 듣는 곳"
+   },
+   {
+    "name": "노동맥",
+    "nameEn": "Radial artery",
+    "at": [
+     256,
+     296
+    ],
+    "note": "엄지 쪽. 손목에서 맥박을 잰다"
+   },
+   {
+    "name": "자동맥",
+    "nameEn": "Ulnar artery",
+    "at": [
+     243,
+     296
+    ],
+    "note": "새끼손가락 쪽으로 내려간다"
+   }
+  ]
+ },
+ {
+  "id": "radial_artery",
+  "rect": [
+   238,
+   320,
+   48,
+   60
+  ],
+  "parts": [
+   {
+    "name": "노동맥",
+    "nameEn": "Radial artery",
+    "at": [
+     266,
+     342
+    ],
+    "note": "동맥혈가스 검사에서 가장 먼저 고른다"
+   },
+   {
+    "name": "자동맥",
+    "nameEn": "Ulnar artery",
+    "at": [
+     254.6,
+     344
+    ],
+    "note": "알렌검사로 이 동맥만으로 손에 피가 도는지 본다"
+   },
+   {
+    "name": "손바닥활",
+    "nameEn": "Palmar arch",
+    "at": [
+     263,
+     373.8
+    ],
+    "note": "두 동맥이 손바닥에서 이어진다"
+   }
+  ]
+ },
+ {
+  "id": "carpal_tunnel",
+  "rect": [
+   240,
+   334,
+   48,
+   76
+  ],
+  "parts": [
+   {
+    "name": "굽힘근지지띠",
+    "nameEn": "Flexor retinaculum",
+    "at": [
+     259,
+     358
+    ],
+    "note": "손목굴의 지붕. 두꺼워지면 신경을 누른다"
+   },
+   {
+    "name": "정중신경",
+    "nameEn": "Median nerve",
+    "at": [
+     260.2,
+     344
+    ],
+    "note": "손목굴 안을 지난다"
+   },
+   {
+    "name": "손가락 가지",
+    "nameEn": "Digital branches",
+    "at": [
+     267,
+     386
+    ],
+    "note": "엄지부터 약지 절반까지 감각을 맡는다"
+   }
+  ]
+ },
+ {
+  "id": "lumbar",
+  "rect": [
+   123,
+   267,
+   74,
+   98
+  ],
+  "parts": [
+   {
+    "name": "1번 허리뼈",
+    "nameEn": "L1",
+    "at": [
+     160,
+     284.3
+    ],
+    "note": "척수는 1~2번 높이에서 끝난다"
+   },
+   {
+    "name": "3~4번 사이",
+    "nameEn": "L3-L4 interspace",
+    "at": [
+     160,
+     322
+    ],
+    "note": "허리천자를 하는 자리. 척수가 없다"
+   },
+   {
+    "name": "4번 허리뼈",
+    "nameEn": "L4",
+    "at": [
+     176,
+     328.8
+    ],
+    "note": "엉덩뼈능선과 같은 높이다"
+   }
+  ]
+ },
+ {
+  "id": "cva",
+  "rect": [
+   114,
+   249,
+   92,
+   65
+  ],
+  "parts": [
+   {
+    "name": "갈비척추각",
+    "nameEn": "Costovertebral angle",
+    "at": [
+     172,
+     281
+    ],
+    "note": "주먹으로 가볍게 두드려 아프면 신우신염을 의심한다"
+   },
+   {
+    "name": "12번째 갈비뼈",
+    "nameEn": "12th rib",
+    "at": [
+     187,
+     283.5
+    ],
+    "note": "등 쪽에서 이 뼈 아래에 콩팥이 있다"
+   }
+  ]
+ },
+ {
+  "id": "cartilage9",
+  "rect": [
+   87,
+   258,
+   37,
+   33
+  ],
+  "parts": [
+   {
+    "name": "9번째 갈비연골",
+    "nameEn": "9th costal cartilage",
+    "at": [
+     112.6,
+     275
+    ],
+    "note": "배곧은근 바깥 모서리와 만나는 곳. 머피징후를 본다"
+   },
+   {
+    "name": "9번째 갈비뼈",
+    "nameEn": "9th rib",
+    "at": [
+     97,
+     276.4
+    ],
+    "note": "옆구리를 돌아 앞으로 온다"
+   }
+  ]
+ },
+ {
+  "id": "asis",
+  "rect": [
+   88,
+   334,
+   62,
+   70
+  ],
+  "parts": [
+   {
+    "name": "위앞엉덩뼈가시",
+    "nameEn": "ASIS",
+    "at": [
+     97,
+     357
+    ],
+    "note": "배꼽과 잇는 선의 바깥쪽 3분의 1이 맥버니점이다"
+   },
+   {
+    "name": "엉덩뼈능선",
+    "nameEn": "Iliac crest",
+    "at": [
+     117,
+     341.6
+    ],
+    "note": "좌우를 이으면 4번 허리뼈 높이다"
+   }
+  ]
+ },
+ {
+  "id": "abdominal_wall",
+  "rect": [
+   81,
+   245,
+   158,
+   174
+  ],
+  "parts": [
+   {
+    "name": "배벽근육",
+    "nameEn": "Abdominal wall muscles",
+    "at": [
+     106,
+     320
+    ],
+    "note": "염증이 배막까지 퍼지면 판자처럼 굳는다"
+   },
+   {
+    "name": "맥버니점",
+    "nameEn": "McBurney point",
+    "at": [
+     119,
+     349
+    ],
+    "note": "막창자꼬리가 있는 자리. 눌렀다 뗄 때 더 아프다"
+   }
+  ]
+ },
+ {
+  "id": "rectus",
+  "rect": [
+   89,
+   216,
+   142,
+   206
+  ],
+  "parts": [
+   {
+    "name": "배곧은근",
+    "nameEn": "Rectus abdominis",
+    "at": [
+     147,
+     310
+    ],
+    "note": "윗몸을 일으킨다"
+   },
+   {
+    "name": "바깥 모서리",
+    "nameEn": "Lateral border",
+    "at": [
+     126,
+     276
+    ],
+    "note": "오른쪽 갈비연골과 만나는 곳이 머피징후 자리다"
+   }
+  ]
+ },
+ {
+  "id": "quadratus",
+  "rect": [
+   102,
+   267,
+   116,
+   91
+  ],
+  "parts": [
+   {
+    "name": "허리네모근",
+    "nameEn": "Quadratus lumborum",
+    "at": [
+     187,
+     312
+    ],
+    "note": "콩팥 뒤를 받친다"
+   },
+   {
+    "name": "엉덩뼈능선 붙는곳",
+    "nameEn": "Iliac crest attachment",
+    "at": [
+     196,
+     341
+    ],
+    "note": "골반에서 시작해 마지막 갈비뼈까지 간다"
+   }
+  ]
+ },
+ {
+  "id": "psoas",
+  "rect": [
+   100,
+   274,
+   120,
+   152
+  ],
+  "parts": [
+   {
+    "name": "큰허리근",
+    "nameEn": "Psoas major",
+    "at": [
+     180,
+     330
+    ],
+    "note": "넓적다리를 들어 올린다. 충수염이면 다리를 펼 때 아프다"
+   },
+   {
+    "name": "닿는곳",
+    "nameEn": "Femoral insertion",
+    "at": [
+     209,
+     414
+    ],
+    "note": "넙다리뼈 안쪽 작은돌기에 붙는다"
+   }
+  ]
+ },
+ {
+  "id": "appendix",
+  "rect": [
+   77,
+   274,
+   80,
+   114
+  ],
+  "parts": [
+   {
+    "name": "막창자",
+    "nameEn": "Cecum",
+    "at": [
+     116.6,
+     344
+    ],
+    "note": "큰창자가 시작되는 곳"
+   },
+   {
+    "name": "막창자꼬리",
+    "nameEn": "Appendix",
+    "at": [
+     125,
+     364
+    ],
+    "note": "입구가 막히면 붓고 터질 수 있다"
+   }
+  ]
+ },
+ {
+  "id": "gallbladder",
+  "rect": [
+   104,
+   260,
+   47,
+   37
+  ],
+  "parts": [
+   {
+    "name": "쓸개",
+    "nameEn": "Gallbladder",
+    "at": [
+     118,
+     279
+    ],
+    "note": "쓸개즙을 모았다가 기름진 음식이 오면 내보낸다"
+   },
+   {
+    "name": "쓸개관",
+    "nameEn": "Bile duct",
+    "at": [
+     141.6,
+     280
+    ],
+    "note": "돌이 막으면 황달이 온다"
+   }
+  ]
+ },
+ {
+  "id": "liver",
+  "rect": [
+   87,
+   227,
+   123,
+   94
+  ],
+  "parts": [
+   {
+    "name": "오른엽",
+    "nameEn": "Right lobe",
+    "at": [
+     118,
+     266
+    ],
+    "note": "해독하고 피를 굳히는 단백질을 만든다"
+   },
+   {
+    "name": "왼엽",
+    "nameEn": "Left lobe",
+    "at": [
+     172,
+     254.6
+    ],
+    "note": "명치 쪽으로 뻗는다"
+   },
+   {
+    "name": "문맥",
+    "nameEn": "Portal vein",
+    "at": [
+     155,
+     279
+    ],
+    "note": "간이 굳으면 압력이 올라 복수와 정맥류가 생긴다"
+   }
+  ]
+ },
+ {
+  "id": "kidneys",
+  "rect": [
+   112,
+   272,
+   96,
+   74
+  ],
+  "parts": [
+   {
+    "name": "콩팥",
+    "nameEn": "Kidney",
+    "at": [
+     194,
+     298
+    ],
+    "note": "피를 걸러 소변을 만든다"
+   },
+   {
+    "name": "콩팥동맥",
+    "nameEn": "Renal artery",
+    "at": [
+     173,
+     292.5
+    ],
+    "note": "좁아지면 혈압이 오른다"
+   },
+   {
+    "name": "요관",
+    "nameEn": "Ureter",
+    "at": [
+     176,
+     335
+    ],
+    "note": "돌이 걸리면 옆구리에서 사타구니로 아프다"
+   }
+  ]
+ },
+ {
+  "id": "pancreas",
+  "rect": [
+   119,
+   260,
+   95,
+   67
+  ],
+  "parts": [
+   {
+    "name": "샘창자",
+    "nameEn": "Duodenum",
+    "at": [
+     134,
+     288
+    ],
+    "note": "이자액과 쓸개즙이 들어온다"
+   },
+   {
+    "name": "이자머리",
+    "nameEn": "Head",
+    "at": [
+     148,
+     298
+    ],
+    "note": "샘창자에 안겨 있다"
+   },
+   {
+    "name": "이자몸통",
+    "nameEn": "Body",
+    "at": [
+     172,
+     289
+    ],
+    "note": "척추 바로 앞이라 통증이 등으로 뚫는다"
+   },
+   {
+    "name": "이자꼬리",
+    "nameEn": "Tail",
+    "at": [
+     198,
+     276.4
+    ],
+    "note": "지라에 닿는다"
+   }
+  ]
+ },
+ {
+  "id": "spleen",
+  "rect": [
+   196,
+   241,
+   33,
+   46
+  ],
+  "parts": [
+   {
+    "name": "지라",
+    "nameEn": "Spleen",
+    "at": [
+     217,
+     264
+    ],
+    "note": "피가 많아 터지면 쇼크가 온다"
+   },
+   {
+    "name": "지라문",
+    "nameEn": "Splenic hilum",
+    "at": [
+     210,
+     263
+    ],
+    "note": "혈관이 드나드는 안쪽 면"
+   }
+  ]
+ },
+ {
+  "id": "hipbone",
+  "rect": [
+   88,
+   334,
+   144,
+   102
+  ],
+  "parts": [
+   {
+    "name": "엉덩뼈",
+    "nameEn": "Ilium",
+    "at": [
+     205,
+     358
+    ],
+    "note": "안쪽으로 큰 혈관이 지나 부러지면 피가 많이 난다"
+   },
+   {
+    "name": "엉덩관절절구",
+    "nameEn": "Acetabulum",
+    "at": [
+     205.6,
+     398
+    ],
+    "note": "넙다리뼈 머리가 들어가는 곳"
+   },
+   {
+    "name": "두덩뼈",
+    "nameEn": "Pubis",
+    "at": [
+     171,
+     408
+    ],
+    "note": "앞쪽에서 좌우가 만난다"
+   },
+   {
+    "name": "궁둥뼈",
+    "nameEn": "Ischium",
+    "at": [
+     193,
+     426.6
+    ],
+    "note": "앉을 때 닿는 뼈. 욕창이 잘 생긴다"
+   }
+  ]
+ },
+ {
+  "id": "sacrum",
+  "rect": [
+   129,
+   343,
+   62,
+   77
+  ],
+  "parts": [
+   {
+    "name": "엉치뼈",
+    "nameEn": "Sacrum",
+    "at": [
+     160,
+     366
+    ],
+    "note": "누워 지내면 가장 많이 눌리는 곳"
+   },
+   {
+    "name": "엉치뼈구멍",
+    "nameEn": "Sacral foramina",
+    "at": [
+     169.8,
+     372.8
+    ],
+    "note": "다리와 방광으로 가는 신경이 나온다"
+   },
+   {
+    "name": "꼬리뼈",
+    "nameEn": "Coccyx",
+    "at": [
+     160,
+     403
+    ],
+    "note": "기대앉으면 눌린다"
+   }
+  ]
+ },
+ {
+  "id": "pubis",
+  "rect": [
+   136,
+   388,
+   48,
+   36
+  ],
+  "parts": [
+   {
+    "name": "두덩뼈결합",
+    "nameEn": "Pubic symphysis",
+    "at": [
+     160,
+     409
+    ],
+    "note": "방광이 차면 이 위가 불룩해진다"
+   },
+   {
+    "name": "두덩뼈",
+    "nameEn": "Pubis",
+    "at": [
+     172,
+     408.4
+    ],
+    "note": "자궁바닥 높이를 여기서부터 잰다"
+   }
+  ]
+ },
+ {
+  "id": "trochanter",
+  "rect": [
+   82,
+   382,
+   50,
+   50
+  ],
+  "parts": [
+   {
+    "name": "큰돌기",
+    "nameEn": "Greater trochanter",
+    "at": [
+     94,
+     399
+    ],
+    "note": "엉덩이 옆에서 만져진다. 옆으로 누우면 눌린다"
+   },
+   {
+    "name": "넙다리뼈목",
+    "nameEn": "Femoral neck",
+    "at": [
+     105,
+     404
+    ],
+    "note": "나이 든 사람이 넘어질 때 잘 부러진다"
+   }
+  ]
+ },
+ {
+  "id": "gluteus_medius",
+  "rect": [
+   81,
+   331,
+   56,
+   79
+  ],
+  "parts": [
+   {
+    "name": "주사 부위",
+    "nameEn": "Ventrogluteal site",
+    "at": [
+     104,
+     362
+    ],
+    "note": "앞쪽 가시와 능선 사이. 큰 신경과 혈관이 없다"
+   },
+   {
+    "name": "닿는곳",
+    "nameEn": "Trochanteric insertion",
+    "at": [
+     94,
+     392
+    ],
+    "note": "큰돌기에 붙어 다리를 옆으로 벌린다"
+   }
+  ]
+ },
+ {
+  "id": "detrusor",
+  "rect": [
+   139,
+   373,
+   42,
+   45
+  ],
+  "parts": [
+   {
+    "name": "방광배뇨근",
+    "nameEn": "Detrusor muscle",
+    "at": [
+     160,
+     396
+    ],
+    "note": "줄어들면 소변이 나온다. 힘을 잃으면 소변이 남는다"
+   }
+  ]
+ },
+ {
+  "id": "myometrium",
+  "rect": [
+   126,
+   336,
+   68,
+   84
+  ],
+  "parts": [
+   {
+    "name": "자궁바닥",
+    "nameEn": "Fundus",
+    "at": [
+     160,
+     352
+    ],
+    "note": "출산 뒤 단단한지 만져 본다"
+   },
+   {
+    "name": "자궁근육층",
+    "nameEn": "Myometrium",
+    "at": [
+     150,
+     374
+    ],
+    "note": "줄어들며 혈관을 조여 피를 멈춘다"
+   },
+   {
+    "name": "자궁목",
+    "nameEn": "Cervix",
+    "at": [
+     160,
+     404
+    ],
+    "note": "출산 때 열린다"
+   }
+  ]
+ },
+ {
+  "id": "gluteus_maximus",
+  "rect": [
+   74,
+   337,
+   172,
+   122
+  ],
+  "parts": [
+   {
+    "name": "큰볼기근",
+    "nameEn": "Gluteus maximus",
+    "at": [
+     195,
+     390
+    ],
+    "note": "엉덩관절을 편다. 궁둥신경이 아래로 지난다"
+   },
+   {
+    "name": "엉치뼈 붙는곳",
+    "nameEn": "Sacral origin",
+    "at": [
+     176,
+     372
+    ],
+    "note": "누우면 뼈와 침대 사이에서 눌린다"
+   }
+  ]
+ },
+ {
+  "id": "iliacus",
+  "rect": [
+   92,
+   300,
+   136,
+   130
+  ],
+  "parts": [
+   {
+    "name": "엉덩근",
+    "nameEn": "Iliacus",
+    "at": [
+     207,
+     362
+    ],
+    "note": "골반뼈 안쪽 면을 채운다"
+   },
+   {
+    "name": "큰허리근",
+    "nameEn": "Psoas major",
+    "at": [
+     181,
+     332
+    ],
+    "note": "엉덩근과 합쳐 넓적다리를 들어 올린다"
+   }
+  ]
+ },
+ {
+  "id": "sciatic",
+  "rect": [
+   85,
+   360,
+   74,
+   120
+  ],
+  "parts": [
+   {
+    "name": "신경뿌리",
+    "nameEn": "Roots (L4-S3)",
+    "at": [
+     143,
+     378
+    ],
+    "note": "허리뼈 4번부터 엉치뼈 3번까지의 신경이 모인다"
+   },
+   {
+    "name": "궁둥신경",
+    "nameEn": "Sciatic nerve",
+    "at": [
+     118,
+     412
+    ],
+    "note": "몸에서 가장 굵은 신경. 큰볼기근 아래를 지난다"
+   },
+   {
+    "name": "넓적다리 부분",
+    "nameEn": "In the thigh",
+    "at": [
+     114.6,
+     455
+    ],
+    "note": "다치면 발목을 들지 못한다"
+   }
+  ]
+ },
+ {
+  "id": "bladder",
+  "rect": [
+   135,
+   353,
+   50,
+   67
+  ],
+  "parts": [
+   {
+    "name": "소변",
+    "nameEn": "Urine",
+    "at": [
+     160,
+     388
+    ],
+    "note": "못 누면 두덩뼈 위로 불룩해진다"
+   },
+   {
+    "name": "방광벽",
+    "nameEn": "Bladder wall",
+    "at": [
+     144.8,
+     388
+    ],
+    "note": "오래 늘어나면 줄어드는 힘을 잃는다"
+   }
+  ]
+ },
+ {
+  "id": "uterus",
+  "rect": [
+   126,
+   336,
+   68,
+   84
+  ],
+  "parts": [
+   {
+    "name": "태반 자리",
+    "nameEn": "Placental site",
+    "at": [
+     160,
+     357
+    ],
+    "note": "태반이 떨어진 뒤 열린 혈관이 남는다"
+   },
+   {
+    "name": "자궁안",
+    "nameEn": "Uterine cavity",
+    "at": [
+     160,
+     376
+    ],
+    "note": "태반 조각이 남으면 피가 멎지 않는다"
+   },
+   {
+    "name": "자궁벽",
+    "nameEn": "Uterine wall",
+    "at": [
+     142.6,
+     368
+    ],
+    "note": "물렁하면 바로 자궁바닥을 마사지한다"
+   }
+  ]
+ },
+ {
+  "id": "capillaries",
+  "rect": [
+   123,
+   342,
+   74,
+   68
+  ],
+  "parts": [
+   {
+    "name": "세동맥",
+    "nameEn": "Arterioles",
+    "at": [
+     178,
+     362.4
+    ],
+    "note": "산소를 실은 피가 들어온다"
+   },
+   {
+    "name": "눌리는 자리",
+    "nameEn": "Pressure point",
+    "at": [
+     160,
+     384
+    ],
+    "note": "뼈와 침대 사이에서 눌려 피가 막힌다"
+   },
+   {
+    "name": "세정맥",
+    "nameEn": "Venules",
+    "at": [
+     142,
+     362.4
+    ],
+    "note": "쓰고 난 피가 나간다"
+   }
+  ]
+ },
+ {
+  "id": "pelvic_vessels",
+  "rect": [
+   90,
+   305,
+   140,
+   135
+  ],
+  "parts": [
+   {
+    "name": "배대동맥",
+    "nameEn": "Abdominal aorta",
+    "at": [
+     160,
+     327
+    ],
+    "note": "골반 위에서 좌우로 갈라진다"
+   },
+   {
+    "name": "속엉덩동맥",
+    "nameEn": "Internal iliac artery",
+    "at": [
+     178,
+     374
+    ],
+    "note": "골반안 장기로 간다. 골반골절 때 다친다"
+   },
+   {
+    "name": "바깥엉덩동맥",
+    "nameEn": "External iliac artery",
+    "at": [
+     196,
+     384
+    ],
+    "note": "다리로 내려간다"
+   }
+  ]
+ },
+ {
+  "id": "femur_head",
+  "rect": [
+   82,
+   382,
+   50,
+   50
+  ],
+  "parts": [
+   {
+    "name": "넙다리뼈머리",
+    "nameEn": "Femoral head",
+    "at": [
+     114,
+     398
+    ],
+    "note": "목이 부러지면 피가 끊겨 괴사하기 쉽다"
+   },
+   {
+    "name": "넙다리뼈목",
+    "nameEn": "Femoral neck",
+    "at": [
+     105,
+     404
+    ],
+    "note": "부러지면 다리가 짧아지고 바깥으로 돌아간다"
+   },
+   {
+    "name": "큰돌기",
+    "nameEn": "Greater trochanter",
+    "at": [
+     94,
+     399
+    ],
+    "note": "중간볼기근이 붙는다"
+   }
+  ]
+ },
+ {
+  "id": "femur",
+  "rect": [
+   59,
+   375,
+   108,
+   155
+  ],
+  "parts": [
+   {
+    "name": "넙다리뼈머리",
+    "nameEn": "Head",
+    "at": [
+     114,
+     398
+    ],
+    "note": "엉덩관절을 이룬다"
+   },
+   {
+    "name": "넙다리뼈몸통",
+    "nameEn": "Shaft",
+    "at": [
+     102.6,
+     440
+    ],
+    "note": "부러지면 1리터 넘게 피가 날 수 있다"
+   },
+   {
+    "name": "넙다리뼈관절융기",
+    "nameEn": "Condyles",
+    "at": [
+     127,
+     505
+    ],
+    "note": "무릎관절을 이룬다"
+   }
+  ]
+ },
+ {
+  "id": "tibia",
+  "rect": [
+   80,
+   505,
+   82,
+   117
+  ],
+  "parts": [
+   {
+    "name": "정강뼈",
+    "nameEn": "Tibia",
+    "at": [
+     124,
+     556
+    ],
+    "note": "앞쪽은 살이 얇아 뼈가 바로 만져진다"
+   },
+   {
+    "name": "종아리뼈",
+    "nameEn": "Fibula",
+    "at": [
+     111.4,
+     556
+    ],
+    "note": "가는 바깥쪽 뼈"
+   },
+   {
+    "name": "안쪽복사",
+    "nameEn": "Medial malleolus",
+    "at": [
+     134.4,
+     603
+    ],
+    "note": "바로 뒤에서 뒤정강동맥이 뛴다"
+   },
+   {
+    "name": "가쪽복사",
+    "nameEn": "Lateral malleolus",
+    "at": [
+     116.6,
+     604
+    ],
+    "note": "발목을 삐면 이 아래가 붓는다"
+   }
+  ]
+ },
+ {
+  "id": "fibula_head",
+  "rect": [
+   94,
+   508,
+   46,
+   42
+  ],
+  "parts": [
+   {
+    "name": "종아리뼈머리",
+    "nameEn": "Head",
+    "at": [
+     109,
+     524
+    ],
+    "note": "무릎 바깥쪽에서 만져진다"
+   },
+   {
+    "name": "종아리뼈목",
+    "nameEn": "Neck",
+    "at": [
+     110,
+     534
+    ],
+    "note": "신경이 피부 바로 아래로 감고 돈다. 누르지 않는다"
+   }
+  ]
+ },
+ {
+  "id": "tuberosity",
+  "rect": [
+   92,
+   488,
+   48,
+   62
+  ],
+  "parts": [
+   {
+    "name": "무릎뼈",
+    "nameEn": "Patella",
+    "at": [
+     121.4,
+     499
+    ],
+    "note": "바로 아래 힘줄을 두드려 무릎반사를 본다"
+   },
+   {
+    "name": "정강뼈거친면",
+    "nameEn": "Tibial tuberosity",
+    "at": [
+     121.6,
+     528
+    ],
+    "note": "무릎힘줄이 붙는다"
+   },
+   {
+    "name": "안쪽 평평한 면",
+    "nameEn": "Proximal medial surface",
+    "at": [
+     130.6,
+     532
+    ],
+    "note": "어른의 골내주사를 놓는 자리"
+   }
+  ]
+ },
+ {
+  "id": "metatarsal",
+  "rect": [
+   97,
+   611,
+   45,
+   33
+  ],
+  "parts": [
+   {
+    "name": "첫째 발허리뼈머리",
+    "nameEn": "1st metatarsal head",
+    "at": [
+     133,
+     627
+    ],
+    "note": "당뇨발 궤양이 잘 생긴다"
+   },
+   {
+    "name": "다섯째 발허리뼈머리",
+    "nameEn": "5th metatarsal head",
+    "at": [
+     108.8,
+     625
+    ],
+    "note": "신발에 눌리기 쉽다"
+   }
+  ]
+ },
+ {
+  "id": "quadriceps",
+  "rect": [
+   47,
+   366,
+   126,
+   182
+  ],
+  "parts": [
+   {
+    "name": "넙다리네갈래근",
+    "nameEn": "Quadriceps femoris",
+    "at": [
+     110,
+     440
+    ],
+    "note": "무릎을 편다"
+   },
+   {
+    "name": "가쪽넓은근",
+    "nameEn": "Vastus lateralis",
+    "at": [
+     97.5,
+     425
+    ],
+    "note": "아기의 근육주사 자리"
+   },
+   {
+    "name": "무릎힘줄",
+    "nameEn": "Patellar tendon",
+    "at": [
+     121.4,
+     522
+    ],
+    "note": "두드리면 다리가 튄다. L2~4를 본다"
+   }
+  ]
+ },
+ {
+  "id": "calf",
+  "rect": [
+   79,
+   499,
+   85,
+   122
+  ],
+  "parts": [
+   {
+    "name": "장딴지근",
+    "nameEn": "Gastrocnemius",
+    "at": [
+     121,
+     545
+    ],
+    "note": "걸을 때 정맥피를 짜 올린다"
+   },
+   {
+    "name": "아킬레스힘줄",
+    "nameEn": "Achilles tendon",
+    "at": [
+     124.6,
+     592
+    ],
+    "note": "끊어지면 발끝으로 서지 못한다"
+   }
+  ]
+ },
+ {
+  "id": "tibialis",
+  "rect": [
+   81,
+   514,
+   81,
+   117
+  ],
+  "parts": [
+   {
+    "name": "앞정강근",
+    "nameEn": "Tibialis anterior",
+    "at": [
+     115,
+     550
+    ],
+    "note": "발등을 들어 올린다. 힘이 빠지면 발이 처진다"
+   },
+   {
+    "name": "힘줄",
+    "nameEn": "Tendon",
+    "at": [
+     125,
+     598
+    ],
+    "note": "발등을 들면 발목 앞에 도드라진다"
+   }
+  ]
+ },
+ {
+  "id": "foot_intrinsic",
+  "rect": [
+   105,
+   612,
+   33,
+   25
+  ],
+  "parts": [
+   {
+    "name": "발 속근육",
+    "nameEn": "Intrinsic foot muscles",
+    "at": [
+     124,
+     626
+    ],
+    "note": "약해지면 발가락이 굽고 눌리는 곳이 바뀐다"
+   }
+  ]
+ },
+ {
+  "id": "prosthesis",
+  "rect": [
+   78,
+   373,
+   64,
+   90
+  ],
+  "parts": [
+   {
+    "name": "인공절구",
+    "nameEn": "Acetabular cup",
+    "at": [
+     119,
+     390
+    ],
+    "note": "골반에 끼운 컵"
+   },
+   {
+    "name": "인공머리",
+    "nameEn": "Femoral head component",
+    "at": [
+     113.6,
+     398
+    ],
+    "note": "다리를 꼬거나 90도 넘게 굽히면 빠질 수 있다"
+   },
+   {
+    "name": "줄기",
+    "nameEn": "Femoral stem",
+    "at": [
+     100,
+     430
+    ],
+    "note": "넙다리뼈 속에 박힌 기둥"
+   }
+  ]
+ },
+ {
+  "id": "marrow",
+  "rect": [
+   78,
+   384,
+   66,
+   108
+  ],
+  "parts": [
+   {
+    "name": "골수의 지방",
+    "nameEn": "Marrow fat",
+    "at": [
+     102.4,
+     436
+    ],
+    "note": "큰 뼈가 부러지면 혈관으로 새어 나온다"
+   },
+   {
+    "name": "넙다리정맥",
+    "nameEn": "Femoral vein",
+    "at": [
+     113.2,
+     440
+    ],
+    "note": "지방이 심장을 거쳐 폐로 간다"
+   },
+   {
+    "name": "지방방울",
+    "nameEn": "Fat droplet",
+    "at": [
+     112.6,
+     451.5
+    ],
+    "note": "폐혈관을 막으면 숨이 차고 점상출혈이 생긴다"
+   }
+  ]
+ },
+ {
+  "id": "deep_veins",
+  "rect": [
+   84,
+   498,
+   70,
+   114
+  ],
+  "parts": [
+   {
+    "name": "오금정맥",
+    "nameEn": "Popliteal vein",
+    "at": [
+     122,
+     512
+    ],
+    "note": "종아리 정맥이 무릎 뒤에서 모인다"
+   },
+   {
+    "name": "혈전",
+    "nameEn": "Thrombus",
+    "at": [
+     125,
+     560
+    ],
+    "note": "떨어지면 폐로 간다. 주무르지 않는다"
+   },
+   {
+    "name": "종아리 깊은정맥",
+    "nameEn": "Deep calf vein",
+    "at": [
+     126.4,
+     588
+    ],
+    "note": "오래 누워 있으면 피가 고인다"
+   }
+  ]
+ },
+ {
+  "id": "fibular_nerve",
+  "rect": [
+   56,
+   466,
+   117,
+   170
+  ],
+  "parts": [
+   {
+    "name": "감는 자리",
+    "nameEn": "At the fibular neck",
+    "at": [
+     105.4,
+     522
+    ],
+    "note": "다리를 꼬거나 석고붕대가 조이면 눌린다"
+   },
+   {
+    "name": "깊은가지",
+    "nameEn": "Deep branch",
+    "at": [
+     115.6,
+     555
+    ],
+    "note": "발목을 들어 올린다"
+   },
+   {
+    "name": "얕은가지",
+    "nameEn": "Superficial branch",
+    "at": [
+     110.8,
+     575
+    ],
+    "note": "발등 감각을 맡는다"
+   }
+  ]
+ },
+ {
+  "id": "femoral_nerve",
+  "rect": [
+   69,
+   280,
+   124,
+   200
+  ],
+  "parts": [
+   {
+    "name": "신경뿌리 L2~4",
+    "nameEn": "Roots L2-L4",
+    "at": [
+     160,
+     312
+    ],
+    "note": "무릎반사가 이 높이를 본다"
+   },
+   {
+    "name": "넙다리신경",
+    "nameEn": "Femoral nerve",
+    "at": [
+     115,
+     420
+    ],
+    "note": "넙다리네갈래근을 움직인다"
+   }
+  ]
+ },
+ {
+  "id": "foot_nerves",
+  "rect": [
+   97,
+   576,
+   46,
+   64
+  ],
+  "parts": [
+   {
+    "name": "발목 부분",
+    "nameEn": "At the ankle",
+    "at": [
+     126,
+     600
+    ],
+    "note": "감각이 떨어지면 다쳐도 모른다"
+   },
+   {
+    "name": "발가락 가지",
+    "nameEn": "Digital branch",
+    "at": [
+     121.6,
+     622
+    ],
+    "note": "당뇨병이면 발끝부터 저려 온다"
+   }
+  ]
+ }
+]

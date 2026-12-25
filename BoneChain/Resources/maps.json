@@ -1,0 +1,2159 @@
+[
+ {
+  "region": "c",
+  "start": "sternum",
+  "spots": [
+   {
+    "id": "sternum",
+    "layer": 0,
+    "name": "복장뼈(흉골)",
+    "nameEn": "Sternum",
+    "art": null,
+    "at": [
+     160,
+     207
+    ],
+    "items": []
+   },
+   {
+    "id": "clavicle",
+    "layer": 0,
+    "name": "빗장뼈(쇄골)",
+    "nameEn": "Clavicle",
+    "art": null,
+    "at": [
+     125,
+     162
+    ],
+    "items": []
+   },
+   {
+    "id": "ribs_left",
+    "layer": 0,
+    "name": "왼쪽 5번째 갈비사이",
+    "nameEn": "Left 5th intercostal space",
+    "art": null,
+    "at": [
+     198,
+     241
+    ],
+    "items": []
+   },
+   {
+    "id": "ribs_right",
+    "layer": 0,
+    "name": "오른쪽 갈비뼈",
+    "nameEn": "Right ribs",
+    "art": null,
+    "at": [
+     113,
+     229
+    ],
+    "items": []
+   },
+   {
+    "id": "ribs_lower",
+    "layer": 0,
+    "name": "아래쪽 갈비뼈",
+    "nameEn": "Lower ribs",
+    "art": null,
+    "at": [
+     219,
+     277
+    ],
+    "items": []
+   },
+   {
+    "id": "pectoralis",
+    "layer": 1,
+    "name": "큰가슴근(대흉근)",
+    "nameEn": "Pectoralis major",
+    "art": "pectoralis",
+    "at": [
+     190,
+     190
+    ],
+    "items": []
+   },
+   {
+    "id": "intercostal",
+    "layer": 1,
+    "name": "갈비사이근(늑간근)",
+    "nameEn": "Intercostal muscles",
+    "art": "intercostal",
+    "at": [
+     199.3,
+     241
+    ],
+    "items": []
+   },
+   {
+    "id": "diaphragm",
+    "layer": 1,
+    "name": "횡격막(가로막)",
+    "nameEn": "Diaphragm",
+    "art": "diaphragm",
+    "at": [
+     200,
+     262
+    ],
+    "items": []
+   },
+   {
+    "id": "subclavius",
+    "layer": 1,
+    "name": "빗장밑근(쇄골하근)",
+    "nameEn": "Subclavius",
+    "art": "subclavius",
+    "at": [
+     126.3,
+     159.7
+    ],
+    "items": []
+   },
+   {
+    "id": "neck",
+    "layer": 1,
+    "name": "목빗근·목갈비근",
+    "nameEn": "Sternocleidomastoid and scalenes",
+    "art": "neck_accessory",
+    "at": [
+     143.3,
+     156.3
+    ],
+    "items": []
+   },
+   {
+    "id": "heart",
+    "layer": 2,
+    "name": "심장",
+    "nameEn": "Heart",
+    "art": "heart",
+    "at": [
+     178,
+     218
+    ],
+    "items": [
+     "c1",
+     "c2"
+    ]
+   },
+   {
+    "id": "lungs",
+    "layer": 2,
+    "name": "폐",
+    "nameEn": "Lungs",
+    "art": "lungs",
+    "at": [
+     209,
+     238
+    ],
+    "items": [
+     "c5"
+    ]
+   },
+   {
+    "id": "pleura",
+    "layer": 2,
+    "name": "가슴막안(흉막강)",
+    "nameEn": "Pleural cavity",
+    "art": "pleura",
+    "at": [
+     122,
+     225
+    ],
+    "items": [
+     "c3"
+    ]
+   },
+   {
+    "id": "bronchi",
+    "layer": 2,
+    "name": "기관지",
+    "nameEn": "Bronchi",
+    "art": "bronchi",
+    "at": [
+     160,
+     160
+    ],
+    "items": [
+     "c4"
+    ]
+   },
+   {
+    "id": "vein",
+    "layer": 2,
+    "name": "빗장밑정맥",
+    "nameEn": "Subclavian vein",
+    "art": "subclavian_vein",
+    "at": [
+     125,
+     164.3
+    ],
+    "items": [
+     "c6"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "ends": [
+     "sternum",
+     "clavicle"
+    ],
+    "why": "빗장뼈 안쪽 끝이 복장뼈와 만난다"
+   },
+   {
+    "ends": [
+     "sternum",
+     "ribs_left"
+    ],
+    "why": "갈비뼈가 갈비연골로 복장뼈에 이어진다"
+   },
+   {
+    "ends": [
+     "ribs_left",
+     "ribs_lower"
+    ],
+    "why": "갈비뼈를 아래로 세어 내려간 자리다"
+   },
+   {
+    "ends": [
+     "sternum",
+     "pectoralis"
+    ],
+    "why": "복장뼈에서 시작해 가슴 앞을 덮는 근육이다"
+   },
+   {
+    "ends": [
+     "clavicle",
+     "subclavius"
+    ],
+    "why": "빗장뼈 아랫면에 붙은 근육이다"
+   },
+   {
+    "ends": [
+     "clavicle",
+     "neck"
+    ],
+    "why": "목빗근은 빗장뼈와 복장뼈에 붙는다"
+   },
+   {
+    "ends": [
+     "ribs_left",
+     "intercostal"
+    ],
+    "why": "갈비뼈 사이를 채운 근육이다"
+   },
+   {
+    "ends": [
+     "ribs_right",
+     "intercostal"
+    ],
+    "why": "갈비뼈 사이를 채운 근육이다"
+   },
+   {
+    "ends": [
+     "ribs_lower",
+     "diaphragm"
+    ],
+    "why": "횡격막은 아래쪽 갈비뼈에 붙어 있다"
+   },
+   {
+    "ends": [
+     "pectoralis",
+     "heart"
+    ],
+    "why": "가슴벽 안쪽, 복장뼈 뒤에 심장이 있다"
+   },
+   {
+    "ends": [
+     "intercostal",
+     "heart"
+    ],
+    "why": "왼쪽 다섯째 갈비사이 안쪽에서 심장끝이 뛴다"
+   },
+   {
+    "ends": [
+     "intercostal",
+     "pleura"
+    ],
+    "why": "갈비사이근 바로 안쪽이 가슴막안이다"
+   },
+   {
+    "ends": [
+     "diaphragm",
+     "lungs"
+    ],
+    "why": "횡격막이 내려가야 폐 아래쪽이 펴진다"
+   },
+   {
+    "ends": [
+     "subclavius",
+     "vein"
+    ],
+    "why": "빗장밑근 뒤로 빗장밑정맥이 지난다"
+   },
+   {
+    "ends": [
+     "neck",
+     "bronchi"
+    ],
+    "why": "숨길이 좁아지면 목 근육까지 써서 숨을 쉰다"
+   },
+   {
+    "ends": [
+     "vein",
+     "heart"
+    ],
+    "why": "빗장밑정맥의 피는 심장 오른쪽으로 간다"
+   },
+   {
+    "ends": [
+     "heart",
+     "lungs"
+    ],
+    "why": "심장과 폐는 피를 주고받는다"
+   },
+   {
+    "ends": [
+     "bronchi",
+     "lungs"
+    ],
+    "why": "기관지는 갈라져 폐 속 폐포까지 이어진다"
+   }
+  ],
+  "routes": {
+   "c1": [
+    "ribs_left",
+    "intercostal",
+    "heart"
+   ],
+   "c2": [
+    "sternum",
+    "pectoralis",
+    "heart"
+   ],
+   "c3": [
+    "ribs_right",
+    "intercostal",
+    "pleura"
+   ],
+   "c4": [
+    "clavicle",
+    "neck",
+    "bronchi"
+   ],
+   "c5": [
+    "ribs_lower",
+    "diaphragm",
+    "lungs"
+   ],
+   "c6": [
+    "clavicle",
+    "subclavius",
+    "vein"
+   ]
+  }
+ },
+ {
+  "region": "h",
+  "start": "skull",
+  "spots": [
+   {
+    "id": "neck",
+    "layer": 1,
+    "name": "목빗근·목갈비근",
+    "nameEn": "Sternocleidomastoid and scalenes",
+    "art": "neck_accessory",
+    "at": [
+     143.3,
+     156.3
+    ],
+    "items": []
+   },
+   {
+    "id": "skull",
+    "layer": 0,
+    "name": "머리뼈(두개골)",
+    "nameEn": "Skull (cranium)",
+    "art": null,
+    "at": [
+     160,
+     30
+    ],
+    "items": []
+   },
+   {
+    "id": "temporal",
+    "layer": 0,
+    "name": "관자뼈(측두골)",
+    "nameEn": "Temporal bone",
+    "art": null,
+    "at": [
+     191,
+     57
+    ],
+    "items": []
+   },
+   {
+    "id": "cspine",
+    "layer": 0,
+    "name": "목뼈(경추)",
+    "nameEn": "Cervical vertebrae",
+    "art": null,
+    "at": [
+     160,
+     127
+    ],
+    "items": []
+   },
+   {
+    "id": "hyoid",
+    "layer": 0,
+    "name": "목뿔뼈(설골)",
+    "nameEn": "Hyoid bone",
+    "art": "hyoid",
+    "at": [
+     160,
+     121.4
+    ],
+    "items": []
+   },
+   {
+    "id": "temporalis",
+    "layer": 1,
+    "name": "관자근(측두근)",
+    "nameEn": "Temporalis",
+    "art": "temporalis",
+    "at": [
+     190,
+     45
+    ],
+    "items": []
+   },
+   {
+    "id": "iris",
+    "layer": 1,
+    "name": "동공조임근",
+    "nameEn": "Sphincter pupillae",
+    "art": "iris",
+    "at": [
+     175.6,
+     61.6
+    ],
+    "items": []
+   },
+   {
+    "id": "strap",
+    "layer": 1,
+    "name": "목뿔아래근(띠근육)",
+    "nameEn": "Infrahyoid (strap) muscles",
+    "art": "strap",
+    "at": [
+     165,
+     138
+    ],
+    "items": []
+   },
+   {
+    "id": "nuchal",
+    "layer": 1,
+    "name": "목덜미근육",
+    "nameEn": "Nuchal muscles",
+    "art": "nuchal",
+    "at": [
+     144,
+     113
+    ],
+    "items": []
+   },
+   {
+    "id": "brain",
+    "layer": 2,
+    "name": "뇌와 눈돌림신경",
+    "nameEn": "Brain and oculomotor nerve (CN III)",
+    "art": "brain",
+    "at": [
+     160,
+     46
+    ],
+    "items": [
+     "h5"
+    ]
+   },
+   {
+    "id": "meningeal_artery",
+    "layer": 2,
+    "name": "중간뇌막동맥",
+    "nameEn": "Middle meningeal artery",
+    "art": "meningeal_artery",
+    "at": [
+     189.6,
+     60
+    ],
+    "items": [
+     "h1"
+    ]
+   },
+   {
+    "id": "thyroid",
+    "layer": 2,
+    "name": "갑상샘",
+    "nameEn": "Thyroid gland",
+    "art": "thyroid",
+    "at": [
+     151,
+     143
+    ],
+    "items": [
+     "h3"
+    ]
+   },
+   {
+    "id": "meninges",
+    "layer": 2,
+    "name": "뇌막과 뇌척수액",
+    "nameEn": "Meninges and cerebrospinal fluid (CSF)",
+    "art": "meninges",
+    "at": [
+     160,
+     100
+    ],
+    "items": [
+     "h4"
+    ]
+   },
+   {
+    "id": "phrenic",
+    "layer": 2,
+    "name": "가로막신경(횡격막신경)",
+    "nameEn": "Phrenic nerve",
+    "art": "phrenic",
+    "at": [
+     173,
+     158
+    ],
+    "items": [
+     "h2"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "ends": [
+     "skull",
+     "temporal"
+    ],
+    "why": "머리뼈의 옆면이 관자뼈다"
+   },
+   {
+    "ends": [
+     "skull",
+     "cspine"
+    ],
+    "why": "머리뼈는 목뼈 위에 얹혀 있다"
+   },
+   {
+    "ends": [
+     "cspine",
+     "hyoid"
+    ],
+    "why": "목뿔뼈는 셋째 목뼈 높이 앞쪽에 떠 있다"
+   },
+   {
+    "ends": [
+     "temporal",
+     "temporalis"
+    ],
+    "why": "관자근이 이 얇은 뼈를 덮고 있다"
+   },
+   {
+    "ends": [
+     "skull",
+     "iris"
+    ],
+    "why": "머리뼈의 눈확 안에 눈이 있다"
+   },
+   {
+    "ends": [
+     "hyoid",
+     "strap"
+    ],
+    "why": "목뿔뼈에서 아래로 내려오는 근육이다"
+   },
+   {
+    "ends": [
+     "cspine",
+     "neck"
+    ],
+    "why": "목갈비근은 목뼈 옆에서 시작한다"
+   },
+   {
+    "ends": [
+     "cspine",
+     "nuchal"
+    ],
+    "why": "목덜미근육은 목뼈 뒤를 덮는다"
+   },
+   {
+    "ends": [
+     "temporalis",
+     "meningeal_artery"
+    ],
+    "why": "근육과 얇은 뼈 바로 안쪽으로 동맥이 지난다"
+   },
+   {
+    "ends": [
+     "iris",
+     "brain"
+    ],
+    "why": "뇌에서 나온 눈돌림신경이 동공을 조인다"
+   },
+   {
+    "ends": [
+     "strap",
+     "thyroid"
+    ],
+    "why": "띠근육 바로 뒤에 갑상샘이 있다"
+   },
+   {
+    "ends": [
+     "neck",
+     "phrenic"
+    ],
+    "why": "가로막신경은 앞목갈비근 앞을 타고 내려간다"
+   },
+   {
+    "ends": [
+     "nuchal",
+     "meninges"
+    ],
+    "why": "뇌막에 염증이 생기면 목덜미가 굳는다"
+   },
+   {
+    "ends": [
+     "brain",
+     "meninges"
+    ],
+    "why": "뇌막이 뇌와 척수를 감싼다"
+   },
+   {
+    "ends": [
+     "brain",
+     "meningeal_artery"
+    ],
+    "why": "동맥이 터지면 고인 피가 뇌를 누른다"
+   }
+  ],
+  "routes": {
+   "h1": [
+    "temporal",
+    "temporalis",
+    "meningeal_artery"
+   ],
+   "h2": [
+    "cspine",
+    "neck",
+    "phrenic"
+   ],
+   "h3": [
+    "hyoid",
+    "strap",
+    "thyroid"
+   ],
+   "h4": [
+    "cspine",
+    "nuchal",
+    "meninges"
+   ],
+   "h5": [
+    "skull",
+    "iris",
+    "brain"
+   ]
+  }
+ },
+ {
+  "region": "r",
+  "start": "humerus",
+  "spots": [
+   {
+    "id": "acromion",
+    "layer": 0,
+    "name": "어깨뼈봉우리(견봉)",
+    "nameEn": "Acromion",
+    "art": null,
+    "at": [
+     225,
+     147.5
+    ],
+    "items": []
+   },
+   {
+    "id": "humerus",
+    "layer": 0,
+    "name": "위팔뼈(상완골)",
+    "nameEn": "Humerus",
+    "art": null,
+    "at": [
+     234,
+     213
+    ],
+    "items": []
+   },
+   {
+    "id": "forearm",
+    "layer": 0,
+    "name": "노뼈와 자뼈(요골·척골)",
+    "nameEn": "Radius and ulna",
+    "art": null,
+    "at": [
+     253,
+     306
+    ],
+    "items": []
+   },
+   {
+    "id": "styloid",
+    "layer": 0,
+    "name": "노뼈 붓돌기",
+    "nameEn": "Radial styloid process",
+    "art": null,
+    "at": [
+     270,
+     350
+    ],
+    "items": []
+   },
+   {
+    "id": "carpals",
+    "layer": 0,
+    "name": "손목뼈(수근골)",
+    "nameEn": "Carpal bones",
+    "art": null,
+    "at": [
+     264,
+     359
+    ],
+    "items": []
+   },
+   {
+    "id": "deltoid",
+    "layer": 1,
+    "name": "어깨세모근(삼각근)",
+    "nameEn": "Deltoid",
+    "art": "deltoid",
+    "at": [
+     230,
+     168
+    ],
+    "items": []
+   },
+   {
+    "id": "triceps",
+    "layer": 1,
+    "name": "위팔세갈래근(상완삼두근)",
+    "nameEn": "Triceps brachii",
+    "art": "triceps",
+    "at": [
+     234,
+     205
+    ],
+    "items": []
+   },
+   {
+    "id": "forearm_flexors",
+    "layer": 1,
+    "name": "아래팔 굽힘근",
+    "nameEn": "Forearm flexors",
+    "art": "forearm_flexors",
+    "at": [
+     249,
+     296
+    ],
+    "items": []
+   },
+   {
+    "id": "carpi_radialis",
+    "layer": 1,
+    "name": "노쪽손목굽힘근",
+    "nameEn": "Flexor carpi radialis",
+    "art": "carpi_radialis",
+    "at": [
+     262,
+     340
+    ],
+    "items": []
+   },
+   {
+    "id": "thenar",
+    "layer": 1,
+    "name": "엄지두덩근",
+    "nameEn": "Thenar muscles",
+    "art": "thenar",
+    "at": [
+     271,
+     368
+    ],
+    "items": []
+   },
+   {
+    "id": "axillary_nerve",
+    "layer": 2,
+    "name": "겨드랑신경(액와신경)",
+    "nameEn": "Axillary nerve",
+    "art": "axillary_nerve",
+    "at": [
+     230.7,
+     172.7
+    ],
+    "items": [
+     "r2"
+    ]
+   },
+   {
+    "id": "radial_nerve",
+    "layer": 2,
+    "name": "노신경(요골신경)",
+    "nameEn": "Radial nerve",
+    "art": "radial_nerve",
+    "at": [
+     236.7,
+     215
+    ],
+    "items": [
+     "r1"
+    ]
+   },
+   {
+    "id": "forearm_vessels",
+    "layer": 2,
+    "name": "아래팔 동맥",
+    "nameEn": "Forearm arteries",
+    "art": "forearm_vessels",
+    "at": [
+     256,
+     296
+    ],
+    "items": [
+     "r3"
+    ]
+   },
+   {
+    "id": "radial_artery",
+    "layer": 2,
+    "name": "노동맥(요골동맥)",
+    "nameEn": "Radial artery",
+    "art": "radial_artery",
+    "at": [
+     266,
+     342
+    ],
+    "items": [
+     "r4"
+    ]
+   },
+   {
+    "id": "carpal_tunnel",
+    "layer": 2,
+    "name": "손목굴의 정중신경",
+    "nameEn": "Median nerve in the carpal tunnel",
+    "art": "carpal_tunnel",
+    "at": [
+     264,
+     358
+    ],
+    "items": [
+     "r5"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "ends": [
+     "acromion",
+     "humerus"
+    ],
+    "why": "봉우리 바로 아래가 어깨관절이다"
+   },
+   {
+    "ends": [
+     "humerus",
+     "forearm"
+    ],
+    "why": "팔꿈치에서 만난다"
+   },
+   {
+    "ends": [
+     "forearm",
+     "styloid"
+    ],
+    "why": "노뼈의 엄지 쪽 끝이 붓돌기다"
+   },
+   {
+    "ends": [
+     "styloid",
+     "carpals"
+    ],
+    "why": "붓돌기 바로 아래가 손목뼈다"
+   },
+   {
+    "ends": [
+     "acromion",
+     "deltoid"
+    ],
+    "why": "봉우리에서 시작해 어깨를 덮는다"
+   },
+   {
+    "ends": [
+     "humerus",
+     "deltoid"
+    ],
+    "why": "위팔뼈 바깥쪽 가운데에 붙는다"
+   },
+   {
+    "ends": [
+     "humerus",
+     "triceps"
+    ],
+    "why": "위팔뼈 뒤쪽을 덮는 근육이다"
+   },
+   {
+    "ends": [
+     "forearm",
+     "forearm_flexors"
+    ],
+    "why": "두 뼈의 앞쪽을 덮는 근육이다"
+   },
+   {
+    "ends": [
+     "styloid",
+     "carpi_radialis"
+    ],
+    "why": "힘줄이 붓돌기 안쪽을 지난다"
+   },
+   {
+    "ends": [
+     "carpals",
+     "thenar"
+    ],
+    "why": "엄지두덩근은 손목뼈에서 시작한다"
+   },
+   {
+    "ends": [
+     "deltoid",
+     "axillary_nerve"
+    ],
+    "why": "근육 아래로 겨드랑신경이 돌아 들어온다"
+   },
+   {
+    "ends": [
+     "triceps",
+     "radial_nerve"
+    ],
+    "why": "근육과 뼈 사이로 노신경이 감고 내려간다"
+   },
+   {
+    "ends": [
+     "forearm_flexors",
+     "forearm_vessels"
+    ],
+    "why": "근육막 안이 부으면 혈관과 신경이 눌린다"
+   },
+   {
+    "ends": [
+     "carpi_radialis",
+     "radial_artery"
+    ],
+    "why": "힘줄 바로 바깥쪽에서 노동맥이 뛴다"
+   },
+   {
+    "ends": [
+     "thenar",
+     "carpal_tunnel"
+    ],
+    "why": "정중신경이 손목굴을 나와 이 근육을 움직인다"
+   },
+   {
+    "ends": [
+     "axillary_nerve",
+     "radial_nerve"
+    ],
+    "why": "둘 다 팔신경얼기 뒤다발에서 갈라진다"
+   },
+   {
+    "ends": [
+     "forearm_vessels",
+     "radial_artery"
+    ],
+    "why": "아래팔 동맥의 엄지 쪽 가지다"
+   },
+   {
+    "ends": [
+     "radial_artery",
+     "carpal_tunnel"
+    ],
+    "why": "노동맥은 손목굴 밖으로, 정중신경은 안으로 지난다"
+   }
+  ],
+  "routes": {
+   "r1": [
+    "humerus",
+    "triceps",
+    "radial_nerve"
+   ],
+   "r2": [
+    "acromion",
+    "deltoid",
+    "axillary_nerve"
+   ],
+   "r3": [
+    "forearm",
+    "forearm_flexors",
+    "forearm_vessels"
+   ],
+   "r4": [
+    "styloid",
+    "carpi_radialis",
+    "radial_artery"
+   ],
+   "r5": [
+    "carpals",
+    "thenar",
+    "carpal_tunnel"
+   ]
+  }
+ },
+ {
+  "region": "a",
+  "start": "lumbar",
+  "spots": [
+   {
+    "id": "ribs_lower",
+    "layer": 0,
+    "name": "아래쪽 갈비뼈",
+    "nameEn": "Lower ribs",
+    "art": null,
+    "at": [
+     219,
+     277
+    ],
+    "items": []
+   },
+   {
+    "id": "diaphragm",
+    "layer": 1,
+    "name": "횡격막(가로막)",
+    "nameEn": "Diaphragm",
+    "art": "diaphragm",
+    "at": [
+     200,
+     262
+    ],
+    "items": []
+   },
+   {
+    "id": "lumbar",
+    "layer": 0,
+    "name": "허리뼈(요추)",
+    "nameEn": "Lumbar vertebrae",
+    "art": null,
+    "at": [
+     160,
+     300
+    ],
+    "items": []
+   },
+   {
+    "id": "cva",
+    "layer": 0,
+    "name": "갈비척추각",
+    "nameEn": "Costovertebral angle (CVA)",
+    "art": null,
+    "at": [
+     173,
+     280
+    ],
+    "items": []
+   },
+   {
+    "id": "cartilage9",
+    "layer": 0,
+    "name": "오른쪽 9번째 갈비연골",
+    "nameEn": "Right 9th costal cartilage",
+    "art": null,
+    "at": [
+     112,
+     275
+    ],
+    "items": []
+   },
+   {
+    "id": "asis",
+    "layer": 0,
+    "name": "위앞엉덩뼈가시",
+    "nameEn": "Anterior superior iliac spine (ASIS)",
+    "art": null,
+    "at": [
+     97,
+     359
+    ],
+    "items": []
+   },
+   {
+    "id": "abdominal_wall",
+    "layer": 1,
+    "name": "배벽근육",
+    "nameEn": "Abdominal wall muscles",
+    "art": "abdominal_wall",
+    "at": [
+     107,
+     330
+    ],
+    "items": []
+   },
+   {
+    "id": "rectus",
+    "layer": 1,
+    "name": "배곧은근(복직근)",
+    "nameEn": "Rectus abdominis",
+    "art": "rectus",
+    "at": [
+     126,
+     276
+    ],
+    "items": []
+   },
+   {
+    "id": "quadratus",
+    "layer": 1,
+    "name": "허리네모근(요방형근)",
+    "nameEn": "Quadratus lumborum",
+    "art": "quadratus",
+    "at": [
+     187,
+     312
+    ],
+    "items": []
+   },
+   {
+    "id": "psoas",
+    "layer": 1,
+    "name": "큰허리근(대요근)",
+    "nameEn": "Psoas major",
+    "art": "psoas",
+    "at": [
+     180,
+     330
+    ],
+    "items": []
+   },
+   {
+    "id": "appendix",
+    "layer": 2,
+    "name": "막창자꼬리(충수)",
+    "nameEn": "Vermiform appendix",
+    "art": "appendix",
+    "at": [
+     125,
+     362
+    ],
+    "items": [
+     "a1"
+    ]
+   },
+   {
+    "id": "gallbladder",
+    "layer": 2,
+    "name": "쓸개(담낭)",
+    "nameEn": "Gallbladder",
+    "art": "gallbladder",
+    "at": [
+     118,
+     280
+    ],
+    "items": [
+     "a2"
+    ]
+   },
+   {
+    "id": "liver",
+    "layer": 2,
+    "name": "간",
+    "nameEn": "Liver",
+    "art": "liver",
+    "at": [
+     128,
+     258
+    ],
+    "items": [
+     "a3"
+    ]
+   },
+   {
+    "id": "kidneys",
+    "layer": 2,
+    "name": "콩팥(신장)",
+    "nameEn": "Kidneys",
+    "art": "kidneys",
+    "at": [
+     193,
+     297
+    ],
+    "items": [
+     "a4"
+    ]
+   },
+   {
+    "id": "pancreas",
+    "layer": 2,
+    "name": "이자(췌장)",
+    "nameEn": "Pancreas",
+    "art": "pancreas",
+    "at": [
+     168,
+     290
+    ],
+    "items": [
+     "a5"
+    ]
+   },
+   {
+    "id": "spleen",
+    "layer": 2,
+    "name": "지라(비장)",
+    "nameEn": "Spleen",
+    "art": "spleen",
+    "at": [
+     215,
+     265
+    ],
+    "items": [
+     "a6"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "ends": [
+     "lumbar",
+     "cva"
+    ],
+    "why": "열두째 갈비뼈가 척추와 만나는 자리다"
+   },
+   {
+    "ends": [
+     "lumbar",
+     "asis"
+    ],
+    "why": "넷째 허리뼈 높이의 능선이 앞으로 와서 끝난다"
+   },
+   {
+    "ends": [
+     "cva",
+     "ribs_lower"
+    ],
+    "why": "갈비뼈를 따라 앞으로 돌아 나온다"
+   },
+   {
+    "ends": [
+     "ribs_lower",
+     "cartilage9"
+    ],
+    "why": "갈비뼈 앞쪽 끝은 연골로 이어진다"
+   },
+   {
+    "ends": [
+     "ribs_lower",
+     "diaphragm"
+    ],
+    "why": "횡격막은 아래쪽 갈비뼈에 붙어 있다"
+   },
+   {
+    "ends": [
+     "cartilage9",
+     "rectus"
+    ],
+    "why": "배곧은근 바깥 모서리가 이 연골을 지난다"
+   },
+   {
+    "ends": [
+     "asis",
+     "abdominal_wall"
+    ],
+    "why": "배벽근육이 이 뼈에 붙는다"
+   },
+   {
+    "ends": [
+     "cva",
+     "quadratus"
+    ],
+    "why": "허리네모근은 열두째 갈비뼈에 붙는다"
+   },
+   {
+    "ends": [
+     "lumbar",
+     "psoas"
+    ],
+    "why": "허리뼈 옆에서 시작하는 근육이다"
+   },
+   {
+    "ends": [
+     "rectus",
+     "abdominal_wall"
+    ],
+    "why": "배 앞은 배곧은근, 옆은 배벽근육이 감싼다"
+   },
+   {
+    "ends": [
+     "diaphragm",
+     "liver"
+    ],
+    "why": "횡격막 오른쪽 바로 아래에 간이 있다"
+   },
+   {
+    "ends": [
+     "diaphragm",
+     "spleen"
+    ],
+    "why": "횡격막 왼쪽 바로 아래에 지라가 있다"
+   },
+   {
+    "ends": [
+     "rectus",
+     "gallbladder"
+    ],
+    "why": "바깥 모서리와 갈비연골이 만나는 곳 안쪽이다"
+   },
+   {
+    "ends": [
+     "abdominal_wall",
+     "appendix"
+    ],
+    "why": "오른쪽 아랫배 벽 안쪽에 있다"
+   },
+   {
+    "ends": [
+     "quadratus",
+     "kidneys"
+    ],
+    "why": "콩팥은 허리네모근 앞에 기대 있다"
+   },
+   {
+    "ends": [
+     "psoas",
+     "kidneys"
+    ],
+    "why": "콩팥은 큰허리근 바깥쪽에 기대 있다"
+   },
+   {
+    "ends": [
+     "psoas",
+     "pancreas"
+    ],
+    "why": "이자는 척추와 큰허리근 앞을 가로지른다"
+   },
+   {
+    "ends": [
+     "psoas",
+     "appendix"
+    ],
+    "why": "염증이 닿으면 다리를 펼 때 아프다"
+   },
+   {
+    "ends": [
+     "liver",
+     "gallbladder"
+    ],
+    "why": "쓸개는 간 아랫면에 붙어 있다"
+   },
+   {
+    "ends": [
+     "gallbladder",
+     "pancreas"
+    ],
+    "why": "쓸개관과 이자관은 샘창자에서 만난다"
+   },
+   {
+    "ends": [
+     "pancreas",
+     "spleen"
+    ],
+    "why": "이자 꼬리는 지라에 닿는다"
+   }
+  ],
+  "routes": {
+   "a1": [
+    "asis",
+    "abdominal_wall",
+    "appendix"
+   ],
+   "a2": [
+    "cartilage9",
+    "rectus",
+    "gallbladder"
+   ],
+   "a3": [
+    "ribs_lower",
+    "diaphragm",
+    "liver"
+   ],
+   "a4": [
+    "cva",
+    "quadratus",
+    "kidneys"
+   ],
+   "a5": [
+    "lumbar",
+    "psoas",
+    "pancreas"
+   ],
+   "a6": [
+    "ribs_lower",
+    "diaphragm",
+    "spleen"
+   ]
+  }
+ },
+ {
+  "region": "p",
+  "start": "hipbone",
+  "spots": [
+   {
+    "id": "asis",
+    "layer": 0,
+    "name": "위앞엉덩뼈가시",
+    "nameEn": "Anterior superior iliac spine (ASIS)",
+    "art": null,
+    "at": [
+     97,
+     359
+    ],
+    "items": []
+   },
+   {
+    "id": "hipbone",
+    "layer": 0,
+    "name": "골반뼈",
+    "nameEn": "Hip bone",
+    "art": null,
+    "at": [
+     205,
+     358
+    ],
+    "items": []
+   },
+   {
+    "id": "sacrum",
+    "layer": 0,
+    "name": "엉치뼈(천골)",
+    "nameEn": "Sacrum",
+    "art": null,
+    "at": [
+     160,
+     370
+    ],
+    "items": []
+   },
+   {
+    "id": "pubis",
+    "layer": 0,
+    "name": "두덩뼈결합(치골결합)",
+    "nameEn": "Pubic symphysis",
+    "art": null,
+    "at": [
+     160,
+     409
+    ],
+    "items": []
+   },
+   {
+    "id": "trochanter",
+    "layer": 0,
+    "name": "큰돌기(대전자)",
+    "nameEn": "Greater trochanter",
+    "art": null,
+    "at": [
+     94,
+     398
+    ],
+    "items": []
+   },
+   {
+    "id": "gluteus_medius",
+    "layer": 1,
+    "name": "중간볼기근(중둔근)",
+    "nameEn": "Gluteus medius",
+    "art": "gluteus_medius",
+    "at": [
+     102,
+     370
+    ],
+    "items": []
+   },
+   {
+    "id": "detrusor",
+    "layer": 1,
+    "name": "방광배뇨근",
+    "nameEn": "Detrusor muscle",
+    "art": "detrusor",
+    "at": [
+     160,
+     400
+    ],
+    "items": []
+   },
+   {
+    "id": "myometrium",
+    "layer": 1,
+    "name": "자궁근육층",
+    "nameEn": "Myometrium",
+    "art": "myometrium",
+    "at": [
+     153,
+     372
+    ],
+    "items": []
+   },
+   {
+    "id": "gluteus_maximus",
+    "layer": 1,
+    "name": "큰볼기근(대둔근)",
+    "nameEn": "Gluteus maximus",
+    "art": "gluteus_maximus",
+    "at": [
+     195,
+     385
+    ],
+    "items": []
+   },
+   {
+    "id": "iliacus",
+    "layer": 1,
+    "name": "엉덩근(장골근)",
+    "nameEn": "Iliacus",
+    "art": "iliacus",
+    "at": [
+     205,
+     364
+    ],
+    "items": []
+   },
+   {
+    "id": "sciatic",
+    "layer": 2,
+    "name": "궁둥신경(좌골신경)",
+    "nameEn": "Sciatic nerve",
+    "art": "sciatic",
+    "at": [
+     118,
+     410
+    ],
+    "items": [
+     "p1"
+    ]
+   },
+   {
+    "id": "bladder",
+    "layer": 2,
+    "name": "방광",
+    "nameEn": "Urinary bladder",
+    "art": "bladder",
+    "at": [
+     160,
+     390
+    ],
+    "items": [
+     "p2"
+    ]
+   },
+   {
+    "id": "uterus",
+    "layer": 2,
+    "name": "자궁",
+    "nameEn": "Uterus",
+    "art": "uterus",
+    "at": [
+     160,
+     364
+    ],
+    "items": [
+     "p3"
+    ]
+   },
+   {
+    "id": "capillaries",
+    "layer": 2,
+    "name": "피부 모세혈관",
+    "nameEn": "Capillaries of skin and subcutaneous tissue",
+    "art": "capillaries",
+    "at": [
+     160,
+     376
+    ],
+    "items": [
+     "p4"
+    ]
+   },
+   {
+    "id": "pelvic_vessels",
+    "layer": 2,
+    "name": "골반 혈관",
+    "nameEn": "Pelvic veins and arteries",
+    "art": "pelvic_vessels",
+    "at": [
+     196,
+     384
+    ],
+    "items": [
+     "p5"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "ends": [
+     "hipbone",
+     "sacrum"
+    ],
+    "why": "골반뼈는 뒤에서 엉치뼈와 만난다"
+   },
+   {
+    "ends": [
+     "hipbone",
+     "pubis"
+    ],
+    "why": "좌우 골반뼈는 앞에서 두덩뼈결합으로 만난다"
+   },
+   {
+    "ends": [
+     "hipbone",
+     "asis"
+    ],
+    "why": "골반뼈 능선의 앞쪽 끝이다"
+   },
+   {
+    "ends": [
+     "asis",
+     "trochanter"
+    ],
+    "why": "두 곳을 손으로 짚어 주사 자리를 잡는다"
+   },
+   {
+    "ends": [
+     "asis",
+     "gluteus_medius"
+    ],
+    "why": "가시 뒤쪽 능선 아래에서 시작한다"
+   },
+   {
+    "ends": [
+     "trochanter",
+     "gluteus_medius"
+    ],
+    "why": "중간볼기근은 큰돌기에 붙는다"
+   },
+   {
+    "ends": [
+     "sacrum",
+     "gluteus_maximus"
+    ],
+    "why": "큰볼기근은 엉치뼈 뒤에서 시작한다"
+   },
+   {
+    "ends": [
+     "hipbone",
+     "iliacus"
+    ],
+    "why": "골반뼈 안쪽 면을 채운 근육이다"
+   },
+   {
+    "ends": [
+     "pubis",
+     "detrusor"
+    ],
+    "why": "방광은 두덩뼈 바로 뒤에 있다"
+   },
+   {
+    "ends": [
+     "pubis",
+     "myometrium"
+    ],
+    "why": "자궁바닥 높이는 두덩뼈에서부터 잰다"
+   },
+   {
+    "ends": [
+     "gluteus_medius",
+     "sciatic"
+    ],
+    "why": "자리를 안쪽 아래로 잘못 잡으면 신경에 닿는다"
+   },
+   {
+    "ends": [
+     "gluteus_maximus",
+     "sciatic"
+    ],
+    "why": "궁둥신경은 큰볼기근 아래를 지난다"
+   },
+   {
+    "ends": [
+     "gluteus_maximus",
+     "capillaries"
+    ],
+    "why": "엉치뼈 위는 근육이 얇아 피부 혈관이 바로 눌린다"
+   },
+   {
+    "ends": [
+     "iliacus",
+     "pelvic_vessels"
+    ],
+    "why": "근육 안쪽을 따라 큰 혈관이 지난다"
+   },
+   {
+    "ends": [
+     "detrusor",
+     "bladder"
+    ],
+    "why": "방광벽을 이루는 근육이다"
+   },
+   {
+    "ends": [
+     "myometrium",
+     "uterus"
+    ],
+    "why": "자궁벽을 이루는 근육이다"
+   },
+   {
+    "ends": [
+     "bladder",
+     "uterus"
+    ],
+    "why": "방광이 차면 자궁이 밀려 잘 줄어들지 못한다"
+   },
+   {
+    "ends": [
+     "uterus",
+     "pelvic_vessels"
+    ],
+    "why": "자궁동맥은 골반 혈관에서 갈라져 온다"
+   }
+  ],
+  "routes": {
+   "p1": [
+    "trochanter",
+    "gluteus_medius",
+    "sciatic"
+   ],
+   "p2": [
+    "pubis",
+    "detrusor",
+    "bladder"
+   ],
+   "p3": [
+    "pubis",
+    "myometrium",
+    "uterus"
+   ],
+   "p4": [
+    "sacrum",
+    "gluteus_maximus",
+    "capillaries"
+   ],
+   "p5": [
+    "hipbone",
+    "iliacus",
+    "pelvic_vessels"
+   ]
+  }
+ },
+ {
+  "region": "l",
+  "start": "femur",
+  "spots": [
+   {
+    "id": "gluteus_medius",
+    "layer": 1,
+    "name": "중간볼기근(중둔근)",
+    "nameEn": "Gluteus medius",
+    "art": "gluteus_medius",
+    "at": [
+     102,
+     370
+    ],
+    "items": []
+   },
+   {
+    "id": "femur_head",
+    "layer": 0,
+    "name": "넙다리뼈 머리와 목",
+    "nameEn": "Head and neck of the femur",
+    "art": null,
+    "at": [
+     109,
+     399
+    ],
+    "items": []
+   },
+   {
+    "id": "femur",
+    "layer": 0,
+    "name": "넙다리뼈 몸통",
+    "nameEn": "Shaft of the femur",
+    "art": null,
+    "at": [
+     105,
+     455
+    ],
+    "items": []
+   },
+   {
+    "id": "tuberosity",
+    "layer": 0,
+    "name": "정강뼈거친면",
+    "nameEn": "Tibial tuberosity",
+    "art": null,
+    "at": [
+     121.5,
+     528
+    ],
+    "items": []
+   },
+   {
+    "id": "fibula_head",
+    "layer": 0,
+    "name": "종아리뼈머리",
+    "nameEn": "Head of the fibula",
+    "art": null,
+    "at": [
+     109,
+     524
+    ],
+    "items": []
+   },
+   {
+    "id": "tibia",
+    "layer": 0,
+    "name": "정강뼈와 종아리뼈",
+    "nameEn": "Tibia and fibula",
+    "art": null,
+    "at": [
+     123,
+     566
+    ],
+    "items": []
+   },
+   {
+    "id": "metatarsal",
+    "layer": 0,
+    "name": "발허리뼈머리",
+    "nameEn": "Metatarsal heads",
+    "art": null,
+    "at": [
+     122,
+     628
+    ],
+    "items": []
+   },
+   {
+    "id": "quadriceps",
+    "layer": 1,
+    "name": "넙다리네갈래근(대퇴사두근)",
+    "nameEn": "Quadriceps femoris",
+    "art": "quadriceps",
+    "at": [
+     109,
+     445
+    ],
+    "items": []
+   },
+   {
+    "id": "calf",
+    "layer": 1,
+    "name": "장딴지근과 가자미근",
+    "nameEn": "Gastrocnemius and soleus",
+    "art": "calf",
+    "at": [
+     120,
+     555
+    ],
+    "items": []
+   },
+   {
+    "id": "tibialis",
+    "layer": 1,
+    "name": "앞정강근(전경골근)",
+    "nameEn": "Tibialis anterior",
+    "art": "tibialis",
+    "at": [
+     115,
+     550
+    ],
+    "items": []
+   },
+   {
+    "id": "foot_intrinsic",
+    "layer": 1,
+    "name": "발 속근육",
+    "nameEn": "Intrinsic muscles of the foot",
+    "art": "foot_intrinsic",
+    "at": [
+     124,
+     626
+    ],
+    "items": []
+   },
+   {
+    "id": "prosthesis",
+    "layer": 2,
+    "name": "인공 엉덩관절",
+    "nameEn": "Hip prosthesis",
+    "art": "prosthesis",
+    "at": [
+     113,
+     398
+    ],
+    "items": [
+     "l2"
+    ]
+   },
+   {
+    "id": "marrow",
+    "layer": 2,
+    "name": "골수의 지방",
+    "nameEn": "Bone marrow fat",
+    "art": "marrow",
+    "at": [
+     102.5,
+     436
+    ],
+    "items": [
+     "l1"
+    ]
+   },
+   {
+    "id": "femoral_nerve",
+    "layer": 2,
+    "name": "넙다리신경(대퇴신경)",
+    "nameEn": "Femoral nerve",
+    "art": "femoral_nerve",
+    "at": [
+     115,
+     420
+    ],
+    "items": [
+     "l5"
+    ]
+   },
+   {
+    "id": "fibular_nerve",
+    "layer": 2,
+    "name": "온종아리신경(총비골신경)",
+    "nameEn": "Common fibular (peroneal) nerve",
+    "art": "fibular_nerve",
+    "at": [
+     104.6,
+     522
+    ],
+    "items": [
+     "l4"
+    ]
+   },
+   {
+    "id": "deep_veins",
+    "layer": 2,
+    "name": "종아리 깊은정맥",
+    "nameEn": "Deep veins of the calf",
+    "art": "deep_veins",
+    "at": [
+     124,
+     562
+    ],
+    "items": [
+     "l3"
+    ]
+   },
+   {
+    "id": "foot_nerves",
+    "layer": 2,
+    "name": "발의 신경과 혈관",
+    "nameEn": "Nerves and small vessels of the foot",
+    "art": "foot_nerves",
+    "at": [
+     124,
+     612
+    ],
+    "items": [
+     "l6"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "ends": [
+     "femur_head",
+     "femur"
+    ],
+    "why": "머리와 목 아래로 몸통이 이어진다"
+   },
+   {
+    "ends": [
+     "femur",
+     "tuberosity"
+    ],
+    "why": "무릎 아래 정강뼈 앞쪽이다"
+   },
+   {
+    "ends": [
+     "tuberosity",
+     "tibia"
+    ],
+    "why": "정강뼈를 따라 내려간다"
+   },
+   {
+    "ends": [
+     "fibula_head",
+     "tibia"
+    ],
+    "why": "종아리뼈 위쪽 끝이 머리다"
+   },
+   {
+    "ends": [
+     "tibia",
+     "metatarsal"
+    ],
+    "why": "발목을 지나 발허리뼈로 간다"
+   },
+   {
+    "ends": [
+     "femur_head",
+     "gluteus_medius"
+    ],
+    "why": "중간볼기근이 엉덩관절을 잡아 준다"
+   },
+   {
+    "ends": [
+     "femur",
+     "quadriceps"
+    ],
+    "why": "넙다리뼈 앞을 덮는 근육이다"
+   },
+   {
+    "ends": [
+     "tuberosity",
+     "quadriceps"
+    ],
+    "why": "이 근육의 힘줄이 거친면에 붙는다"
+   },
+   {
+    "ends": [
+     "tibia",
+     "calf"
+    ],
+    "why": "뼈 뒤쪽을 채운 근육이다"
+   },
+   {
+    "ends": [
+     "fibula_head",
+     "tibialis"
+    ],
+    "why": "머리 바로 앞에서 내려가는 근육이다"
+   },
+   {
+    "ends": [
+     "metatarsal",
+     "foot_intrinsic"
+    ],
+    "why": "발허리뼈 사이를 채운 근육이다"
+   },
+   {
+    "ends": [
+     "gluteus_medius",
+     "prosthesis"
+    ],
+    "why": "이 근육이 약하면 인공관절이 빠지기 쉽다"
+   },
+   {
+    "ends": [
+     "quadriceps",
+     "marrow"
+    ],
+    "why": "근육에 싸인 뼈 속이 골수다"
+   },
+   {
+    "ends": [
+     "quadriceps",
+     "femoral_nerve"
+    ],
+    "why": "넙다리신경이 이 근육을 움직인다"
+   },
+   {
+    "ends": [
+     "calf",
+     "deep_veins"
+    ],
+    "why": "종아리 근육 사이로 깊은정맥이 지난다"
+   },
+   {
+    "ends": [
+     "tibialis",
+     "fibular_nerve"
+    ],
+    "why": "온종아리신경의 가지가 이 근육을 움직인다"
+   },
+   {
+    "ends": [
+     "foot_intrinsic",
+     "foot_nerves"
+    ],
+    "why": "가는 신경과 혈관이 근육 사이를 지난다"
+   },
+   {
+    "ends": [
+     "marrow",
+     "deep_veins"
+    ],
+    "why": "지방도 혈전도 정맥을 타고 폐로 간다"
+   },
+   {
+    "ends": [
+     "fibular_nerve",
+     "foot_nerves"
+    ],
+    "why": "신경이 발등까지 이어진다"
+   }
+  ],
+  "routes": {
+   "l1": [
+    "femur",
+    "quadriceps",
+    "marrow"
+   ],
+   "l2": [
+    "femur_head",
+    "gluteus_medius",
+    "prosthesis"
+   ],
+   "l3": [
+    "tibia",
+    "calf",
+    "deep_veins"
+   ],
+   "l4": [
+    "fibula_head",
+    "tibialis",
+    "fibular_nerve"
+   ],
+   "l5": [
+    "tuberosity",
+    "quadriceps",
+    "femoral_nerve"
+   ],
+   "l6": [
+    "metatarsal",
+    "foot_intrinsic",
+    "foot_nerves"
+   ]
+  }
+ }
+]
