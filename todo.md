@@ -43,4 +43,6 @@
 - [x] 지도와 자세히 보기를 여섯 부위 모두로 (장소 87곳). 두 부위에 걸친 곳은 하나로 이어짐
 - [x] "외웠음" 표시: 자세히 보기(돋보기), 항목 상세. 항목은 복습 일정에도 반영
 - [x] 팔·다리 지도는 지금 있는 곳을 따라가며 크게 보임. 확대할 때 뼈와 점이 어긋나던 문제 고침
-- [ ] 배포: 깃 레포, 앱 고유 ID, App Store Connect 앱 등록, 스토어 문구·스크린샷
+- [x] 배포 준비: 공개 레포 M1zz/BoneChain, 앱 ID com.leeo.BoneChain, 테스트 9개, 스토어 문구·그림(한국어·영어), 소개·지원·개인정보 페이지
+- [ ] (사람) App Store Connect 에 앱 등록 → DeployBar --deploy BoneChain 으로 TestFlight
+- [ ] (사람) 내용 전공자 감수 → deploy.env 의 AUTO_SUBMIT 을 on 으로 바꾸고 심사 제출
