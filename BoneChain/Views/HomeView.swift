@@ -13,6 +13,7 @@ struct HomeView: View {
 
     @Environment(Store.self) private var store
     @Environment(Router.self) private var router
+    @Environment(\.openURL) private var openURL
     @AppStorage(Preference.showsOriginal) private var showsOriginal = true
     @AppStorage("homeMode") private var mode = Mode.body
     /// The region shown enlarged. `nil` shows the whole skeleton.
@@ -79,7 +80,8 @@ struct HomeView: View {
                 }
             }
             .alert("내용 안내", isPresented: $showsNotice) {
-                Button("닫기") {}
+                Button("간호 교재 보기(OpenStax)") { openURL(URL(string: "https://openstax.org/subjects/nursing")!) }
+                Button("닫기", role: .cancel) {}
             } message: {
                 Text("기본 내용은 전공자 감수를 받지 않은 초안입니다. 시험과 실습 전에 교재와 기관 지침으로 확인하세요. 환자 처치의 근거로 쓰지 마세요. 기록은 이 기기에만 저장됩니다.")
             }

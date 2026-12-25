@@ -1490,6 +1490,16 @@
           }
         }
       }
+    },
+    "간호 교재 보기(OpenStax)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open nursing textbooks (OpenStax)"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

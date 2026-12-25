@@ -1,0 +1,32 @@
+{
+  "features": [
+    {
+      "id": "explore-body-map",
+      "test": "BoneChainTests/MapTests",
+      "title": "여섯 부위를 지도로 돌아보고 크게 보기",
+      "steps": ["몸에서 부위를 누른다", "이웃한 곳으로 옮겨 가며 돋보기를 누른다"],
+      "expect": "모든 곳에 갈 수 있고, 크게 본 그림과 부분 이름이 나온다"
+    },
+    {
+      "id": "mark-memorized",
+      "test": "BoneChainTests/ProgressTests/testMarkedPlaceIsKeptAndCanBeTakenBack",
+      "title": "외웠음 표시",
+      "steps": ["돋보기로 크게 본 화면에서 초록 체크를 누른다", "앱을 껐다 다시 연다"],
+      "expect": "표시가 남아 있고 다시 누르면 풀린다"
+    },
+    {
+      "id": "review-schedule",
+      "test": "BoneChainTests/ProgressTests",
+      "title": "잊기 전에 복습으로 돌아오기",
+      "steps": ["항목을 외우고 퀴즈에서 한 칸을 틀린다"],
+      "expect": "틀린 것은 다음 날 다시 나오고, 맞힌 것은 간격이 길어진다"
+    },
+    {
+      "id": "study-content",
+      "test": "BoneChainTests/ContentTests",
+      "title": "부위 · 과목 · 관계별로 외우기",
+      "steps": ["관계와 과목 탭에서 항목을 열고 외운다"],
+      "expect": "빈 과목이 없고 모든 항목이 퀴즈로 끝난다"
+    }
+  ]
+}
