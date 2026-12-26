@@ -18,7 +18,9 @@ struct RegionMap: Decodable {
 
         var point: CGPoint { CGPoint(at) }
         /// Without the older term in brackets, for buttons.
-        var shortName: String { String(name.prefix { $0 != "(" }) }
+        func shortName(in order: TermOrder) -> String {
+            order.shortName(name, nameEn)
+        }
     }
 
     struct Link: Decodable {

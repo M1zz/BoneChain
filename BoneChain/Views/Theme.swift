@@ -133,17 +133,19 @@ struct BoxDots: View {
 /// Label for a chain or card in lists. Every line stays on one line, so rows have a known height.
 struct ItemRow: View {
     @Environment(Store.self) private var store
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let item: StudyItem
 
     var body: some View {
+        let term = order.pair(item.title, item.titleEn)
+
         HStack(spacing: 14) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(item.title)
+                Text(term.first)
                     .font(.headline)
                     .foregroundStyle(Theme.ink)
-                if showsOriginal, let original = item.titleEn {
-                    Text(original)
+                if let second = term.second {
+                    Text(second)
                         .font(.body)
                         .foregroundStyle(Theme.ink)
                 }
@@ -175,9 +177,38 @@ struct Fitted<Content: View>: View {
     }
 }
 
-enum Preference {
-    /// Whether the original medical term is shown under the Korean one.
-    static let showsOriginal = "showsOriginal"
+/// Which of the two names of a thing comes first: the original medical term or the Korean one.
+enum TermOrder: String, CaseIterable {
+    case original, korean, koreanOnly
+
+    static let key = "termOrder"
+
+    /// The original term leads, since charts and wards use it. Whoever had turned it off keeps it off.
+    static var initial: TermOrder {
+        UserDefaults.standard.object(forKey: "showsOriginal") as? Bool == false ? .koreanOnly : .original
+    }
+
+    var title: String {
+        switch self {
+        case .original: return String(localized: "원어 먼저")
+        case .korean: return String(localized: "한글 먼저")
+        case .koreanOnly: return String(localized: "한글만")
+        }
+    }
+
+    /// The name to show large, and the one to show under it.
+    func pair(_ korean: String, _ original: String?) -> (first: String, second: String?) {
+        guard let original, !original.isEmpty, self != .koreanOnly else { return (korean, nil) }
+        return self == .original ? (original, korean) : (korean, original)
+    }
+
+    /// The one name there is room for on a button.
+    func name(_ korean: String, _ original: String?) -> String { pair(korean, original).first }
+
+    /// The same without the abbreviation or the older term in brackets.
+    func shortName(_ korean: String, _ original: String?) -> String {
+        name(korean, original).prefix { $0 != "(" }.trimmingCharacters(in: .whitespaces)
+    }
 }
 
 /// Identifiable wrappers used to present the session and the editor.

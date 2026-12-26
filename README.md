@@ -12,7 +12,7 @@ SwiftUI app for iPhone and iPad. iOS 17+, Xcode 16 or later, no dependencies.
 
 - `BoneChain/Model` — content types, review schedule (`Store`), session flow (`StudySession`)
 - `BoneChain/Views` — one home screen (`HomeView`: skeleton map, chains of the selected region, card decks, today's review), search (`LibraryView`), the session, the chain editor
-- `BoneChain/Resources/content.json` — 33 chains and 44 cards. `titleEn` and `slotsEn` hold the original (English) medical terms shown under the Korean. Edit this file to change the content.
+- `BoneChain/Resources/content.json` — 33 chains and 44 cards. `titleEn` and `slotsEn` hold the original (English) medical terms, shown first unless the learner puts Korean first (`TermOrder`). A `titleEn` must not give the answer away. Edit this file to change the content.
 - `BoneChain/Resources/roots.json` — word roots and named signs. Each is matched to items by the `match` fragments found in their English terms, and shown as "어원으로 묶어 외우기" with the other items that share it.
 - `BoneChain/Localizable.xcstrings` — interface text, Korean (source) and English
 - `BoneChain/Assets.xcassets` — one template image per body region, app icon, accent color

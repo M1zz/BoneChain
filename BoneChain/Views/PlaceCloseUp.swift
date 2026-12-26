@@ -4,7 +4,7 @@ import SwiftUI
 struct PlaceCloseUp: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(Store.self) private var store
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let spot: RegionMap.Spot
     let detail: PlaceDetail
     @State private var chosen: Int?
@@ -66,11 +66,13 @@ struct PlaceCloseUp: View {
     }
 
     private func title(_ name: String, _ original: String, note: String?) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(name)
+        let term = order.pair(name, original)
+
+        return VStack(alignment: .leading, spacing: 2) {
+            Text(term.first)
                 .font(.title2.weight(.heavy))
-            if showsOriginal {
-                Text(original)
+            if let second = term.second {
+                Text(second)
                     .font(.body.weight(.medium))
                     .opacity(0.8)
             }
@@ -138,7 +140,7 @@ struct PlaceCloseUp: View {
                             HStack(spacing: 8) {
                                 StepMark(number: index + 1)
                                     .accessibilityHidden(true)
-                                Text(detail.parts[index].name)
+                                Text(order.shortName(detail.parts[index].name, detail.parts[index].nameEn))
                                     .font(.body.weight(.semibold))
                                     .multilineTextAlignment(.leading)
                                     .lineLimit(2)

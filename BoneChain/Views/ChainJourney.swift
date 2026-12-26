@@ -229,11 +229,16 @@ struct SlotRail: View {
 
 /// Why this step follows from the last, then the step itself.
 struct StepText: View {
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let item: StudyItem
     let scene: ChainScene
     let index: Int
     let allowsOriginal: Bool
+
+    /// Without room for both, the sentence is shown in Korean: here the meaning matters more than the name.
+    private var term: (first: String, second: String?) {
+        (allowsOriginal ? order : .koreanOnly).pair(item.slots[index], item.original(at: index))
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
@@ -244,8 +249,8 @@ struct StepText: View {
             }
             answer
                 .foregroundStyle(Theme.ink)
-            if showsOriginal && allowsOriginal && !item.original(at: index).isEmpty {
-                Text(item.original(at: index))
+            if let second = term.second {
+                Text(second)
                     .font(.body)
                     .foregroundStyle(Theme.dim)
             }
@@ -256,7 +261,7 @@ struct StepText: View {
     /// Symptoms and care carry the same number or symbol as their mark on the picture.
     @ViewBuilder
     private var answer: some View {
-        let parts = ChainScene.parts(of: item.slots[index])
+        let parts = ChainScene.parts(of: term.first)
         let symbols = index == 3 ? scene.symptom.indices.map { "\($0 + 1).circle.fill" } : (index == 4 ? scene.care.map(\.symbol) : [])
 
         if index >= 3, parts.count == symbols.count {
@@ -274,7 +279,7 @@ struct StepText: View {
                 }
             }
         } else {
-            Text(item.slots[index])
+            Text(term.first)
                 .font(.title3.weight(.heavy))
         }
     }

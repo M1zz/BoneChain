@@ -30,7 +30,7 @@ extension Relation.Kind {
 /// Items, cords and hub each have their own band, so nothing can overlap.
 struct RelationBoard: View {
     @Environment(Store.self) private var store
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let relation: Relation
     /// The item being studied, outlined on the map.
     var current: String?
@@ -63,11 +63,13 @@ struct RelationBoard: View {
     }
 
     private var hub: some View {
-        VStack(spacing: 2) {
-            Text(relation.title)
+        let term = order.pair(relation.title, relation.titleEn)
+
+        return VStack(spacing: 2) {
+            Text(term.first)
                 .font(.title3.weight(.black))
-            if showsOriginal {
-                Text(relation.titleEn)
+            if let second = term.second {
+                Text(second)
                     .font(.body.weight(.semibold))
                     .lineLimit(1)
             }
@@ -118,9 +120,9 @@ struct RelationBoard: View {
                 ItemVisual(item: item, symbol: member.symbol)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                 // May break before a bracket, so "(COPD)" stays whole.
-                Text(item.title.replacingOccurrences(of: "(", with: "\u{200B}("))
+                Text(order.name(item.title, item.titleEn).replacingOccurrences(of: "(", with: "\u{200B}("))
                     .font(.body.weight(.semibold))
-                    .foregroundStyle(Theme.dim)
+                    .foregroundStyle(Theme.ink)
                     .lineLimit(3)
                     .layoutPriority(1)
                 Text(hides ? String(localized: "무엇이 다를까요?") : member.note)

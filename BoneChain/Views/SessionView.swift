@@ -28,7 +28,7 @@ struct SessionView: View {
 
 private struct SessionContent: View {
     @Environment(Store.self) private var store
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let session: StudySession
     let close: () -> Void
 
@@ -192,16 +192,18 @@ private struct SessionContent: View {
 
     /// The name or the question alone, so the learner guesses before reading.
     private func opening(_ item: StudyItem) -> some View {
-        VStack(alignment: .leading, spacing: 12) {
+        let term = order.pair(item.title, item.titleEn)
+
+        return VStack(alignment: .leading, spacing: 12) {
             Spacer()
             Text(item.groupTitle)
                 .font(.title3.weight(.semibold))
                 .foregroundStyle(Theme.dim)
-            Text(item.title)
+            Text(term.first)
                 .font(.largeTitle.weight(.black))
                 .foregroundStyle(Theme.ink)
-            if showsOriginal, let original = item.titleEn {
-                Text(original)
+            if let second = term.second {
+                Text(second)
                     .font(.title2.weight(.medium))
                     .foregroundStyle(Theme.dim)
             }
@@ -219,7 +221,7 @@ private struct SessionContent: View {
     /// A one-line title above something that needs the room.
     private func staged<Content: View>(_ item: StudyItem, @ViewBuilder content: () -> Content) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(item.title)
+            Text(order.name(item.title, item.titleEn))
                 .font(.title3.weight(.black))
                 .foregroundStyle(Theme.ink)
                 .lineLimit(1)

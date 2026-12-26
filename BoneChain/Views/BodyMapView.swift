@@ -346,22 +346,24 @@ struct PlaceFigure: View {
 
 /// The bone a chain hangs on, or another of its slots, in Korean and in the original term.
 struct PlaceName: View {
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let item: StudyItem
     var slot = 0
     var showsTitle = true
     var allowsOriginal = true
 
     var body: some View {
+        let term = order.pair(item.slots[slot], item.original(at: slot))
+
         VStack(alignment: .leading, spacing: 2) {
-            Text(item.slots[slot])
+            Text(term.first)
                 .font(.title3.weight(.heavy))
-            if showsOriginal, allowsOriginal, !item.original(at: slot).isEmpty {
-                Text(item.original(at: slot))
+            if allowsOriginal, let second = term.second {
+                Text(second)
                     .font(.body.weight(.medium))
             }
             if showsTitle {
-                Text(item.title)
+                Text(order.name(item.title, item.titleEn))
                     .font(.body)
                     .opacity(0.85)
             }

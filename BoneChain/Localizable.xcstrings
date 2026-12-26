@@ -1191,6 +1191,16 @@
         }
       }
     },
+    "용어 표시": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terms"
+          }
+        }
+      }
+    },
     "원어 (선택)": {
       "localizations": {
         "en": {
@@ -1201,12 +1211,12 @@
         }
       }
     },
-    "원어 함께 보기": {
+    "원어 먼저": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show Original Terms"
+            "value": "English First"
           }
         }
       }
@@ -1567,6 +1577,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erase all study history?"
+          }
+        }
+      }
+    },
+    "한글 먼저": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korean First"
+          }
+        }
+      }
+    },
+    "한글만": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korean Only"
           }
         }
       }

@@ -52,18 +52,20 @@ struct SlotRow<Content: View>: View {
 
 /// An answer in Korean, its original term and the reason it follows.
 struct AnswerText: View {
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let text: String
     var original = ""
     var why = ""
 
     var body: some View {
+        let term = order.pair(text, original)
+
         VStack(alignment: .leading, spacing: 4) {
-            Text(text)
+            Text(term.first)
                 .font(.title3.weight(.heavy))
                 .foregroundStyle(Theme.ink)
-            if showsOriginal && !original.isEmpty {
-                Text(original)
+            if let second = term.second {
+                Text(second)
                     .font(.body.weight(.medium))
                     .foregroundStyle(Theme.ink)
             }
@@ -80,6 +82,7 @@ struct AnswerText: View {
 /// The five slots of a chain. One is open in full; the rest fold to a line, so the chain always fits the screen.
 struct ChainRows: View {
     let item: StudyItem
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     @Binding var focus: Int
     /// Slots still hidden from the learner.
     var isCovered: (Int) -> Bool = { _ in false }
@@ -134,7 +137,7 @@ struct ChainRows: View {
             withAnimation(.snappy) { focus = index }
         } label: {
             HStack(spacing: 8) {
-                Text(item.slots[index])
+                Text(order.name(item.slots[index], item.original(at: index)))
                     .font(.body.weight(.semibold))
                     .foregroundStyle(Theme.ink)
                     .multilineTextAlignment(.leading)
@@ -159,19 +162,21 @@ struct ChainRows: View {
 
 /// Title of an item with its original term underneath and, for a chain, where it sits on the skeleton.
 struct ItemTitle: View {
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let item: StudyItem
     var font = Font.title.weight(.black)
     var showsPlace = true
 
     var body: some View {
+        let term = order.pair(item.title, item.titleEn)
+
         HStack(alignment: .top, spacing: 12) {
             VStack(alignment: .leading, spacing: 4) {
-                Text(item.title)
+                Text(term.first)
                     .font(font)
                     .foregroundStyle(Theme.ink)
-                if showsOriginal, let original = item.titleEn {
-                    Text(original)
+                if let second = term.second {
+                    Text(second)
                         .font(.title3.weight(.medium))
                         .foregroundStyle(Theme.dim)
                 }

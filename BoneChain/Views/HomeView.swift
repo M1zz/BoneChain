@@ -14,7 +14,7 @@ struct HomeView: View {
     @Environment(Store.self) private var store
     @Environment(Router.self) private var router
     @Environment(\.openURL) private var openURL
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     @AppStorage("homeMode") private var mode = Mode.body
     /// The region shown enlarged. `nil` shows the whole skeleton.
     @State private var zoomed: BodyRegion?
@@ -45,7 +45,10 @@ struct HomeView: View {
                                 router.editor = EditorRequest(item: nil, region: zoomed ?? .chest)
                             }
                             Button("공부할 과목 고르기", systemImage: "switch.2") { choosesSubjects = true }
-                            Toggle("원어 함께 보기", systemImage: "character.bubble", isOn: $showsOriginal)
+                            Picker("용어 표시", systemImage: "character.bubble", selection: $order) {
+                                ForEach(TermOrder.allCases, id: \.self) { Text($0.title) }
+                            }
+                            .pickerStyle(.menu)
                             Button("내용 안내", systemImage: "info.circle") { showsNotice = true }
                             Button("학습 기록 지우기", systemImage: "trash", role: .destructive) {
                                 confirmReset = true
@@ -327,6 +330,7 @@ private struct RegionCard: View {
 /// The chains of a region. Choosing one marks its bone on the picture.
 private struct ChainPicker: View {
     @Environment(Store.self) private var store
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let chains: [StudyItem]
     @Binding var selected: String?
     @State private var page = 0
@@ -365,7 +369,7 @@ private struct ChainPicker: View {
                         .foregroundStyle(store.isDue(item) ? Theme.boxFill : Theme.action)
                         .accessibilityHidden(true)
                 }
-                Text(item.title)
+                Text(order.name(item.title, item.titleEn))
                     .font(.body.weight(.semibold))
                     .foregroundStyle(Theme.ink)
                     .multilineTextAlignment(.leading)

@@ -41,7 +41,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 상황, 뜻, 그림, 관계를 하나씩 본 다음 퀴즈로 떠올립니다. 외운 것은 잊어버릴 때쯤 다시 나오고, 틀린 것은 다음 날 다시 나옵니다.
 
 내 것으로 만들기
-직접 만든 내용을 더하고, 내 사진을 붙일 수 있습니다. 한국어 옆에 영어 원어를 함께 보거나 끌 수 있습니다.
+직접 만든 내용을 더하고, 내 사진을 붙일 수 있습니다. 영어 원어를 크게 앞세우고 한국어 뜻을 아래에 둡니다. 순서를 바꾸거나 한국어만 볼 수도 있습니다.
 
 계정과 광고가 없고, 기록은 기기에만 저장됩니다. 아이폰과 아이패드에서 됩니다.
 
@@ -84,7 +84,7 @@ Learn nursing from bone to muscle, organ and symptom, on a map of the body.
 Made for students who study nursing in Korean and need the English terms too.
 
 LANGUAGE
-Buttons and menus are in English. Study content is explained in Korean, with the original English medical terms beside it.
+Buttons and menus are in English. Study content is explained in Korean, with the original English medical terms shown first.
 
 A MAP OF THE BODY
 Visit 87 places in the head and neck, chest, abdomen, pelvis, arm and leg. Tap the magnifier to see a place up close with its parts named. Places you have memorized stay green.

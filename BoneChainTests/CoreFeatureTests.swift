@@ -169,3 +169,23 @@ final class SubjectTests: XCTestCase {
         XCTAssertTrue(store.isOn(.physiology))
     }
 }
+
+/// The original term and the Korean one.
+final class TermTests: XCTestCase {
+    func testOriginalLeadsAndMissingOneFallsBackToKorean() {
+        XCTAssertTrue(TermOrder.original.pair("심장", "Heart") == ("Heart", "심장"))
+        XCTAssertTrue(TermOrder.korean.pair("심장", "Heart") == ("심장", "Heart"))
+        XCTAssertTrue(TermOrder.koreanOnly.pair("심장", "Heart") == ("심장", nil))
+        XCTAssertTrue(TermOrder.original.pair("심장", nil) == ("심장", nil))
+        XCTAssertTrue(TermOrder.original.pair("심장", "") == ("심장", nil))
+    }
+
+    /// Symptoms and care are numbered on the picture, so both languages must list as many.
+    func testBothLanguagesListTheSameSymptomsAndCare() {
+        for item in Store(fileURL: nil).base where item.kind == .chain {
+            for slot in 3...4 {
+                XCTAssertEqual(ChainScene.parts(of: item.slots[slot]).count, ChainScene.parts(of: item.original(at: slot)).count, "\(item.id) \(slot)")
+            }
+        }
+    }
+}

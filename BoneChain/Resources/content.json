@@ -223,7 +223,7 @@
    "Temporalis",
    "Middle meningeal artery",
    "Lucid interval followed by rapid deterioration, ipsilateral pupil dilation",
-   "Serial level of consciousness (LOC) and pupil checks, report changes immediately"
+   "Serial level of consciousness (LOC) and pupil checks with immediate reporting of changes"
   ],
   "pin": [
    191,
@@ -388,7 +388,7 @@
    "Abdominal wall muscles (obliques, transversus abdominis)",
    "Vermiform appendix",
    "McBurney point tenderness, rebound tenderness; sudden relief suggests perforation",
-   "NPO; no heat, enemas or laxatives; report changes in pain"
+   "NPO, no heat/enemas/laxatives, report changes in pain"
   ],
   "pin": [
    97,
@@ -949,7 +949,7 @@
    "Gluteus medius (hip abductors)",
    "Hip prosthesis",
    "Sudden pain, leg shortening, internal rotation",
-   "Abduction pillow, no hip flexion beyond 90°, no leg crossing"
+   "Abduction pillow, no hip flexion beyond 90° or leg crossing"
   ],
   "pin": [
    108,
@@ -981,7 +981,7 @@
    "Tibia and fibula",
    "Gastrocnemius and soleus",
    "Deep veins of the calf and pulmonary artery",
-   "Unilateral calf swelling, warmth and pain; sudden dyspnea suggests pulmonary embolism (PE)",
+   "Unilateral calf swelling with warmth and pain, sudden dyspnea suggests pulmonary embolism (PE)",
    "Do not massage the calf, prophylaxis and anticoagulants as prescribed, watch for bleeding"
   ],
   "pin": [
@@ -1048,7 +1048,7 @@
    "Quadriceps femoris",
    "Femoral nerve and spinal cord L2–L4",
    "Loss of patellar reflex (deep tendon reflex), then respiratory depression",
-   "Check reflexes, respiratory rate and urine output; calcium gluconate ready; stop infusion and notify"
+   "Check reflexes/respiratory rate/urine output, calcium gluconate ready, stop infusion and notify if abnormal"
   ],
   "pin": [
    121.5,
@@ -2404,7 +2404,10 @@
    "한 번의 값보다 그 사람의 평소 값과 추세를 본다"
   ],
   "isMine": false,
-  "titleEn": "Vital signs"
+  "titleEn": "Vital signs",
+  "slotsEn": [
+   "36.1–37.2℃, 60–100 beats/min, 12–20 breaths/min, below 120/80 mmHg"
+  ]
  },
  {
   "id": "fn2",
@@ -2418,7 +2421,10 @@
    "바늘길이 어긋나 약이 피하조직으로 새지 않는다"
   ],
   "isMine": false,
-  "titleEn": "Intramuscular injection, Z-track"
+  "titleEn": "Intramuscular injection, Z-track",
+  "slotsEn": [
+   "90 degrees. Pull the skin aside, inject, withdraw, then release"
+  ]
  },
  {
   "id": "fn3",
@@ -2432,7 +2438,10 @@
    "문지르면 흡수가 빨라지거나 멍이 든다"
   ],
   "isMine": false,
-  "titleEn": "Subcutaneous injection"
+  "titleEn": "Subcutaneous injection",
+  "slotsEn": [
+   "45–90 degrees. Do not massage the site"
+  ]
  },
  {
   "id": "fn4",
@@ -2446,7 +2455,10 @@
    "진피에 얕게 고여야 반응을 읽을 수 있다"
   ],
   "isMine": false,
-  "titleEn": "Intradermal injection, wheal"
+  "titleEn": "Intradermal injection",
+  "slotsEn": [
+   "5–15 degrees. A small wheal (bleb) forms"
+  ]
  },
  {
   "id": "fn5",
@@ -2460,7 +2472,10 @@
    "여기에 투약 이유와 기록을 더해 7가지로 가르치기도 한다"
   ],
   "isMine": false,
-  "titleEn": "Five rights of medication administration"
+  "titleEn": "Five rights of medication administration",
+  "slotsEn": [
+   "Right patient, drug, dose, route, time"
+  ]
  },
  {
   "id": "fn6",
@@ -2474,7 +2489,10 @@
    "손이 병원 감염의 가장 흔한 길이다"
   ],
   "isMine": false,
-  "titleEn": "Five moments for hand hygiene"
+  "titleEn": "Five moments for hand hygiene",
+  "slotsEn": [
+   "Before touching a patient, before a clean/aseptic procedure, after body fluid exposure, after touching a patient, after touching patient surroundings"
+  ]
  },
  {
   "id": "fn7",
@@ -2488,7 +2506,10 @@
    "소변이 거꾸로 흐르면 요로감염이 생긴다"
   ],
   "isMine": false,
-  "titleEn": "Indwelling urinary catheter"
+  "titleEn": "Indwelling urinary catheter",
+  "slotsEn": [
+   "Below the bladder, off the floor"
+  ]
  },
  {
   "id": "fn8",
@@ -2502,7 +2523,10 @@
    "공기를 넣어 듣는 방법은 폐에 들어가도 소리가 날 수 있다"
   ],
   "isMine": false,
-  "titleEn": "Nasogastric tube placement"
+  "titleEn": "Nasogastric tube placement",
+  "slotsEn": [
+   "X-ray. At the bedside, gastric aspirate pH of 5 or below"
+  ]
  },
  {
   "id": "fn9",
@@ -2516,7 +2540,10 @@
    "역류와 흡인을 막는다"
   ],
   "isMine": false,
-  "titleEn": "Enteral tube feeding"
+  "titleEn": "Enteral tube feeding",
+  "slotsEn": [
+   "Head of bed at 30–45 degrees, kept up for 30–60 minutes afterward"
+  ]
  },
  {
   "id": "fn10",
@@ -2530,7 +2557,10 @@
    "감각, 습기, 활동, 움직임, 영양, 마찰·전단력 여섯 항목"
   ],
   "isMine": false,
-  "titleEn": "Braden scale"
+  "titleEn": "Pressure injury risk assessment",
+  "slotsEn": [
+   "Braden scale. At risk at 18 or below; the lower, the higher the risk"
+  ]
  },
  {
   "id": "fn11",
@@ -2544,7 +2574,10 @@
    "1 L가 늘 때마다 약 4%씩 오른다"
   ],
   "isMine": false,
-  "titleEn": "Nasal cannula, FiO₂"
+  "titleEn": "Nasal cannula, FiO₂",
+  "slotsEn": [
+   "1–6 L/min, about 24–44% FiO₂"
+  ]
  },
  {
   "id": "fn12",
@@ -2558,7 +2591,10 @@
    "심한 수혈반응은 대개 초기에 나타나고, 오래 두면 세균이 자란다"
   ],
   "isMine": false,
-  "titleEn": "Blood transfusion"
+  "titleEn": "Blood transfusion",
+  "slotsEn": [
+   "Infuse slowly and stay with the patient. Finish one unit within 4 hours"
+  ]
  },
  {
   "id": "ad1",
@@ -2572,7 +2608,10 @@
    "치료할 수 있는 시간이 짧아 발견이 곧 치료다"
   ],
   "isMine": false,
-  "titleEn": "Stroke, FAST"
+  "titleEn": "Stroke, FAST",
+  "slotsEn": [
+   "Face drooping, Arm weakness, Speech difficulty, Time to call for help"
+  ]
  },
  {
   "id": "ad2",
@@ -2586,7 +2625,10 @@
    "늦으면 살릴 뇌조직보다 출혈 위험이 커진다"
   ],
   "isMine": false,
-  "titleEn": "Thrombolysis, alteplase"
+  "titleEn": "Thrombolysis in ischemic stroke",
+  "slotsEn": [
+   "Within 4.5 hours of symptom onset"
+  ]
  },
  {
   "id": "ad3",
@@ -2600,7 +2642,10 @@
    "혈관을 넓혀 심장의 일을 줄인다. 저혈압과 두통에 주의"
   ],
   "isMine": false,
-  "titleEn": "Nitroglycerin"
+  "titleEn": "Nitroglycerin",
+  "slotsEn": [
+   "Every 5 minutes, up to 3 doses. If pain persists, suspect myocardial infarction (MI)"
+  ]
  },
  {
   "id": "ad4",
@@ -2614,7 +2659,10 @@
    "당화혈색소는 지난 2~3개월의 평균 혈당을 보여준다"
   ],
   "isMine": false,
-  "titleEn": "Diabetes mellitus, HbA1c"
+  "titleEn": "Diagnosis of diabetes mellitus",
+  "slotsEn": [
+   "Fasting glucose ≥ 126 mg/dL, HbA1c ≥ 6.5%, 2-hour OGTT ≥ 200 mg/dL, or random glucose ≥ 200 mg/dL with symptoms"
+  ]
  },
  {
   "id": "ad5",
@@ -2628,7 +2676,10 @@
    "두 번 이상 방문해 잰 값으로 판단한다"
   ],
   "isMine": false,
-  "titleEn": "Hypertension"
+  "titleEn": "Hypertension",
+  "slotsEn": [
+   "140/90 mmHg or higher"
+  ]
  },
  {
   "id": "ad6",
@@ -2642,7 +2693,10 @@
    "콩팥이 내보내지 못하는 것들이다"
   ],
   "isMine": false,
-  "titleEn": "Chronic kidney disease"
+  "titleEn": "Chronic kidney disease",
+  "slotsEn": [
+   "Restrict protein, sodium, potassium and phosphorus; control fluids"
+  ]
  },
  {
   "id": "ad7",
@@ -2656,7 +2710,10 @@
    "혈관이 막히면 투석 통로를 잃는다"
   ],
   "isMine": false,
-  "titleEn": "Arteriovenous fistula"
+  "titleEn": "Arteriovenous fistula",
+  "slotsEn": [
+   "No blood pressure, blood draws or injections in that arm. Check for thrill and bruit"
+  ]
  },
  {
   "id": "ad8",
@@ -2670,7 +2727,10 @@
    "면적으로 수액량을 정한다"
   ],
   "isMine": false,
-  "titleEn": "Rule of nines"
+  "titleEn": "Rule of nines",
+  "slotsEn": [
+   "Head 9, each arm 9, anterior trunk 18, posterior trunk 18, each leg 18, perineum 1"
+  ]
  },
  {
   "id": "ad9",
@@ -2684,7 +2744,10 @@
    "화상 직후 혈관 밖으로 물이 가장 많이 샌다. 최근 미국화상학회는 성인에게 2 mL로 시작하기를 권한다"
   ],
   "isMine": false,
-  "titleEn": "Parkland formula"
+  "titleEn": "Parkland formula",
+  "slotsEn": [
+   "4 mL × weight (kg) × %TBSA burned. Half in the first 8 hours"
+  ]
  },
  {
   "id": "ad10",
@@ -2698,7 +2761,10 @@
    "코르티솔은 혈당과 혈압을 올리는 호르몬이다"
   ],
   "isMine": false,
-  "titleEn": "Cushing syndrome vs Addison disease"
+  "titleEn": "Cushing syndrome vs Addison disease",
+  "slotsEn": [
+   "Cushing: excess cortisol, moon face, hyperglycemia, hypertension. Addison: deficiency, hypotension, hypoglycemia, hyperpigmentation"
+  ]
  },
  {
   "id": "ad11",
@@ -2712,7 +2778,10 @@
    "열이 유일한 감염 신호일 수 있다"
   ],
   "isMine": false,
-  "titleEn": "Neutropenia, absolute neutrophil count"
+  "titleEn": "Neutropenia, absolute neutrophil count",
+  "slotsEn": [
+   "ANC below 500/μL: protective isolation, no raw food or fresh flowers, report fever at once"
+  ]
  },
  {
   "id": "ad12",
@@ -2726,7 +2795,10 @@
    "수술 뒤 며칠째인지로 원인을 좁힌다"
   ],
   "isMine": false,
-  "titleEn": "Postoperative fever, 5 W's"
+  "titleEn": "Postoperative fever, 5 W's",
+  "slotsEn": [
+   "Wind (atelectasis/pneumonia, days 1–2), Water (UTI, days 3–5), Walking (DVT, days 4–6), Wound (infection, days 5–7), Wonder drugs"
+  ]
  },
  {
   "id": "mt1",
@@ -2740,7 +2812,10 @@
    "임신 기간을 280일(40주)로 본다"
   ],
   "isMine": false,
-  "titleEn": "Naegele's rule"
+  "titleEn": "Naegele's rule",
+  "slotsEn": [
+   "First day of the last menstrual period (LMP) + 7 days − 3 months"
+  ]
  },
  {
   "id": "mt2",
@@ -2754,7 +2829,10 @@
    "다섯 숫자로 산과력을 한 줄에 적는다"
   ],
   "isMine": false,
-  "titleEn": "GTPAL"
+  "titleEn": "GTPAL",
+  "slotsEn": [
+   "Gravida, Term births, Preterm births, Abortions, Living children"
+  ]
  },
  {
   "id": "mt3",
@@ -2768,7 +2846,10 @@
    "벗어나면 태아의 산소 상태를 의심한다"
   ],
   "isMine": false,
-  "titleEn": "Fetal heart rate"
+  "titleEn": "Fetal heart rate",
+  "slotsEn": [
+   "110–160 beats/min"
+  ]
  },
  {
   "id": "mt4",
@@ -2782,7 +2863,10 @@
    "VEAL CHOP: Variable-Cord, Early-Head, Acceleration-OK, Late-Placenta"
   ],
   "isMine": false,
-  "titleEn": "Early, late, variable decelerations"
+  "titleEn": "Early, late, variable decelerations",
+  "slotsEn": [
+   "Early: head compression. Late: uteroplacental insufficiency. Variable: cord compression"
+  ]
  },
  {
   "id": "mt5",
@@ -2796,7 +2880,10 @@
    "자궁과 태반으로 가는 피를 늘린다. 산소를 늘 주던 방식은 이제 권하지 않는다"
   ],
   "isMine": false,
-  "titleEn": "Intrauterine resuscitation"
+  "titleEn": "Intrauterine resuscitation",
+  "slotsEn": [
+   "Left lateral position, stop oxytocin, IV fluids, notify. Oxygen only for maternal hypoxia"
+  ]
  },
  {
   "id": "mt6",
@@ -2810,7 +2897,10 @@
    "황산마그네슘으로 경련을 예방한다"
   ],
   "isMine": false,
-  "titleEn": "Preeclampsia, eclampsia"
+  "titleEn": "Preeclampsia, eclampsia",
+  "slotsEn": [
+   "BP ≥ 140/90 mmHg after 20 weeks with proteinuria, or with severe features such as thrombocytopenia or pulmonary edema. With seizures: eclampsia"
+  ]
  },
  {
   "id": "mt7",
@@ -2824,7 +2914,10 @@
    "4기에 산후출혈이 가장 잘 생긴다"
   ],
   "isMine": false,
-  "titleEn": "Stages of labor"
+  "titleEn": "Stages of labor",
+  "slotsEn": [
+   "Stage 1: dilation to 10 cm. Stage 2: delivery of the baby. Stage 3: delivery of the placenta. Stage 4: recovery, 1–4 hours after birth"
+  ]
  },
  {
   "id": "mt8",
@@ -2838,7 +2931,10 @@
    "1분 점수는 출생 직후 상태, 5분 점수는 적응을 본다"
   ],
   "isMine": false,
-  "titleEn": "Apgar score"
+  "titleEn": "Apgar score",
+  "slotsEn": [
+   "Heart rate, respiration, muscle tone, reflex irritability, color; 0–2 each. At 1 and 5 minutes. 7–10 is normal"
+  ]
  },
  {
   "id": "mt9",
@@ -2852,7 +2948,10 @@
    "다시 붉어지거나 냄새가 나면 출혈·감염 의심"
   ],
   "isMine": false,
-  "titleEn": "Lochia rubra, serosa, alba"
+  "titleEn": "Lochia",
+  "slotsEn": [
+   "Rubra (days 1–3) → Serosa (days 4–10) → Alba (after day 10)"
+  ]
  },
  {
   "id": "mt10",
@@ -2866,7 +2965,10 @@
    "높거나 물렁하면 자궁이완이나 방광 팽만"
   ],
   "isMine": false,
-  "titleEn": "Uterine involution"
+  "titleEn": "Uterine involution",
+  "slotsEn": [
+   "Midway between umbilicus and symphysis pubis after birth, at the umbilicus by 12–24 hours, then down about 1 cm a day; not palpable by days 10–14"
+  ]
  },
  {
   "id": "mt11",
@@ -2880,7 +2982,10 @@
    "산모가 항체를 만들기 전에 막아 다음 임신을 지킨다"
   ],
   "isMine": false,
-  "titleEn": "Rh immune globulin"
+  "titleEn": "Rh immune globulin",
+  "slotsEn": [
+   "At 28 weeks, and within 72 hours after birth of an Rh-positive baby"
+  ]
  },
  {
   "id": "mt12",
@@ -2894,7 +2999,10 @@
    "자궁이 쉬지 못하면 태아로 가는 피가 끊긴다"
   ],
   "isMine": false,
-  "titleEn": "Oxytocin, uterine tachysystole"
+  "titleEn": "Oxytocin, uterine tachysystole",
+  "slotsEn": [
+   "Contractions less than 2 minutes apart, lasting over 90 seconds, or abnormal fetal heart rate"
+  ]
  },
  {
   "id": "pd1",
@@ -2908,7 +3016,10 @@
    "어릴수록 빠르다. 나이에 맞는 정상범위로 본다"
   ],
   "isMine": false,
-  "titleEn": "Newborn vital signs"
+  "titleEn": "Newborn vital signs",
+  "slotsEn": [
+   "Heart rate 110–160 beats/min, respirations 30–60 breaths/min"
+  ]
  },
  {
   "id": "pd2",
@@ -2922,7 +3033,10 @@
    "불룩하면 두개내압 상승, 꺼지면 탈수"
   ],
   "isMine": false,
-  "titleEn": "Anterior and posterior fontanelle"
+  "titleEn": "Anterior and posterior fontanelle",
+  "slotsEn": [
+   "Anterior: 12–18 months. Posterior: about 2 months"
+  ]
  },
  {
   "id": "pd3",
@@ -2936,7 +3050,10 @@
    "발달은 머리에서 발쪽으로 진행한다"
   ],
   "isMine": false,
-  "titleEn": "Gross motor milestones"
+  "titleEn": "Gross motor milestones",
+  "slotsEn": [
+   "Head control 3–4 months, rolling over 5–6 months, sitting alone 6–8 months, walking 12–15 months"
+  ]
  },
  {
   "id": "pd4",
@@ -2950,7 +3067,10 @@
    "영아, 유아, 학령전기, 학령기, 청소년기 순서"
   ],
   "isMine": false,
-  "titleEn": "Erikson's psychosocial stages"
+  "titleEn": "Erikson's psychosocial stages",
+  "slotsEn": [
+   "Trust vs mistrust, autonomy vs shame and doubt, initiative vs guilt, industry vs inferiority, identity vs role confusion"
+  ]
  },
  {
   "id": "pd5",
@@ -2964,7 +3084,10 @@
    "나이에 맞춰 설명 방법을 고른다"
   ],
   "isMine": false,
-  "titleEn": "Piaget's cognitive stages"
+  "titleEn": "Piaget's cognitive stages",
+  "slotsEn": [
+   "Sensorimotor (0–2 years), preoperational (2–7), concrete operational (7–11), formal operational (11+)"
+  ]
  },
  {
   "id": "pd6",
@@ -2978,7 +3101,10 @@
    "체중이 수분 손실을 가장 정확히 보여준다"
   ],
   "isMine": false,
-  "titleEn": "Dehydration"
+  "titleEn": "Dehydration",
+  "slotsEn": [
+   "Weight loss, sunken anterior fontanelle, fewer tears and less urine, poor skin turgor, delayed capillary refill"
+  ]
  },
  {
   "id": "pd7",
@@ -2992,7 +3118,10 @@
    "후두개염은 자극하면 기도가 완전히 막힐 수 있다"
   ],
   "isMine": false,
-  "titleEn": "Croup vs epiglottitis"
+  "titleEn": "Croup vs epiglottitis",
+  "slotsEn": [
+   "Croup: viral, barking cough. Epiglottitis: bacterial, high fever, drooling, tripod position; do not inspect the throat"
+  ]
  },
  {
   "id": "pd8",
@@ -3006,7 +3135,10 @@
    "온몸 혈관의 저항이 올라가, 산소 적은 피가 대동맥으로 덜 새고 폐로 더 간다"
   ],
   "isMine": false,
-  "titleEn": "Tetralogy of Fallot"
+  "titleEn": "Tetralogy of Fallot",
+  "slotsEn": [
+   "Ventricular septal defect (VSD), pulmonary stenosis, overriding aorta, right ventricular hypertrophy. Knee-chest position"
+  ]
  },
  {
   "id": "pd9",
@@ -3020,7 +3152,10 @@
    "억지로 잡거나 입에 넣으면 다친다"
   ],
   "isMine": false,
-  "titleEn": "Febrile seizure"
+  "titleEn": "Febrile seizure",
+  "slotsEn": [
+   "Side-lying position, clear the area, nothing in the mouth, time the seizure"
+  ]
  },
  {
   "id": "pd10",
@@ -3034,7 +3169,10 @@
    "심장동맥류가 가장 무서운 합병증이다"
   ],
   "isMine": false,
-  "titleEn": "Kawasaki disease"
+  "titleEn": "Kawasaki disease",
+  "slotsEn": [
+   "High fever for 5 days or more, conjunctivitis, strawberry tongue, edema of hands and feet, rash, cervical lymphadenopathy. IVIG and aspirin"
+  ]
  },
  {
   "id": "pd11",
@@ -3048,7 +3186,10 @@
    "장이 장 속으로 말려 들어가 막히고 피가 안 통한다"
   ],
   "isMine": false,
-  "titleEn": "Intussusception"
+  "titleEn": "Intussusception",
+  "slotsEn": [
+   "Intermittent severe abdominal pain, currant jelly stool, sausage-shaped mass"
+  ]
  },
  {
   "id": "pd12",
@@ -3062,7 +3203,10 @@
    "위의 출구 근육이 두꺼워져 막힌다"
   ],
   "isMine": false,
-  "titleEn": "Hypertrophic pyloric stenosis"
+  "titleEn": "Hypertrophic pyloric stenosis",
+  "slotsEn": [
+   "Nonbilious projectile vomiting at 2–8 weeks (often 3–6), olive-shaped mass, hungry after vomiting"
+  ]
  },
  {
   "id": "ps1",
@@ -3076,7 +3220,10 @@
    "대상자가 스스로 말하게 돕는다"
   ],
   "isMine": false,
-  "titleEn": "Therapeutic communication"
+  "titleEn": "Therapeutic communication",
+  "slotsEn": [
+   "Active listening, open-ended questions, reflection, clarification, silence"
+  ]
  },
  {
   "id": "ps2",
@@ -3090,7 +3237,10 @@
    "대상자의 말을 막거나 방어하게 만든다"
   ],
   "isMine": false,
-  "titleEn": "Nontherapeutic communication"
+  "titleEn": "Nontherapeutic communication",
+  "slotsEn": [
+   "False reassurance, giving advice, asking \"why\", changing the subject, judging"
+  ]
  },
  {
   "id": "ps3",
@@ -3104,7 +3254,10 @@
    "양성은 없던 것이 생기고 음성은 있던 것이 줄어든다"
   ],
   "isMine": false,
-  "titleEn": "Schizophrenia, positive and negative symptoms"
+  "titleEn": "Schizophrenia, positive and negative symptoms",
+  "slotsEn": [
+   "Positive: hallucinations, delusions, disorganized speech and behavior. Negative: flat affect, alogia, avolition, social withdrawal"
+  ]
  },
  {
   "id": "ps4",
@@ -3118,7 +3271,10 @@
    "맞장구도 반박도 환청을 굳힌다"
   ],
   "isMine": false,
-  "titleEn": "Auditory hallucination"
+  "titleEn": "Auditory hallucination",
+  "slotsEn": [
+   "Do not argue about the content; acknowledge feelings and present reality. \"I do not hear the voices\""
+  ]
  },
  {
   "id": "ps5",
@@ -3132,7 +3288,10 @@
    "나트륨이 줄면 리튬이 대신 몸에 남는다. 수분과 염분을 일정하게"
   ],
   "isMine": false,
-  "titleEn": "Lithium"
+  "titleEn": "Lithium",
+  "slotsEn": [
+   "0.6–1.2 mEq/L. At 1.5 or above: vomiting, diarrhea, tremor, ataxia"
+  ]
  },
  {
   "id": "ps6",
@@ -3146,7 +3305,10 @@
    "도파민을 막아 생긴다. 지연운동이상은 되돌리기 어렵다"
   ],
   "isMine": false,
-  "titleEn": "Extrapyramidal symptoms (EPS)"
+  "titleEn": "Extrapyramidal symptoms (EPS)",
+  "slotsEn": [
+   "Acute dystonia, akathisia, parkinsonism, tardive dyskinesia"
+  ]
  },
  {
   "id": "ps7",
@@ -3160,7 +3322,10 @@
    "드물지만 생명을 위협한다"
   ],
   "isMine": false,
-  "titleEn": "Neuroleptic malignant syndrome (NMS)"
+  "titleEn": "Neuroleptic malignant syndrome (NMS)",
+  "slotsEn": [
+   "High fever, severe muscle rigidity, altered mental status, unstable BP and pulse. Stop the drug, emergency care"
+  ]
  },
  {
   "id": "ps8",
@@ -3174,7 +3339,10 @@
    "직접 묻는다고 위험이 커지지 않는다"
   ],
   "isMine": false,
-  "titleEn": "Suicide risk assessment"
+  "titleEn": "Suicide risk assessment",
+  "slotsEn": [
+   "Ideation, plan, means, previous attempts"
+  ]
  },
  {
   "id": "ps9",
@@ -3188,7 +3356,10 @@
    "불안을 줄이려는 무의식적 방법이다"
   ],
   "isMine": false,
-  "titleEn": "Defense mechanisms"
+  "titleEn": "Defense mechanisms",
+  "slotsEn": [
+   "Projection: own feelings placed on others. Denial: refusing reality. Rationalization: plausible excuses. Displacement: shifted to a safer target"
+  ]
  },
  {
   "id": "ps10",
@@ -3202,7 +3373,10 @@
    "억제되던 신경이 한꺼번에 흥분한다"
   ],
   "isMine": false,
-  "titleEn": "Delirium tremens"
+  "titleEn": "Delirium tremens",
+  "slotsEn": [
+   "2–3 days after the last drink. Tremor, visual hallucinations, confusion, tachycardia, hypertension, seizures"
+  ]
  },
  {
   "id": "ps11",
@@ -3216,7 +3390,10 @@
    "기운이 먼저 돌아와 자살을 실행할 힘이 생길 수 있다"
   ],
   "isMine": false,
-  "titleEn": "Selective serotonin reuptake inhibitors"
+  "titleEn": "Selective serotonin reuptake inhibitors",
+  "slotsEn": [
+   "Works after 2–4 weeks. Watch for suicide risk early. Agitation, high fever, muscle twitching: serotonin syndrome"
+  ]
  },
  {
   "id": "ps12",
@@ -3230,7 +3407,10 @@
    "가만히 앉아 먹거나 오래 집중하지 못한다"
   ],
   "isMine": false,
-  "titleEn": "Mania"
+  "titleEn": "Mania",
+  "slotsEn": [
+   "Reduce stimuli, high-calorie finger foods, consistent limit setting, short simple activities"
+  ]
  },
  {
   "id": "cm1",
@@ -3244,7 +3424,10 @@
    "질병의 어느 시점에 개입하느냐로 나눈다"
   ],
   "isMine": false,
-  "titleEn": "Levels of prevention"
+  "titleEn": "Levels of prevention",
+  "slotsEn": [
+   "Primary: before disease (immunization, education). Secondary: early detection and treatment (screening). Tertiary: rehabilitation, preventing complications"
+  ]
  },
  {
   "id": "cm2",
@@ -3258,7 +3441,10 @@
    "고리 하나만 끊어도 전파가 멈춘다"
   ],
   "isMine": false,
-  "titleEn": "Chain of infection"
+  "titleEn": "Chain of infection",
+  "slotsEn": [
+   "Infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host"
+  ]
  },
  {
   "id": "cm3",
@@ -3272,7 +3458,10 @@
    "유병률은 대략 발생률 × 앓는 기간이다"
   ],
   "isMine": false,
-  "titleEn": "Incidence vs prevalence"
+  "titleEn": "Incidence vs prevalence",
+  "slotsEn": [
+   "Incidence: new cases over a period. Prevalence: all cases at one point in time"
+  ]
  },
  {
   "id": "cm4",
@@ -3286,7 +3475,10 @@
    "선별검사는 놓치지 않도록 민감도가 높아야 한다"
   ],
   "isMine": false,
-  "titleEn": "Sensitivity vs specificity"
+  "titleEn": "Sensitivity vs specificity",
+  "slotsEn": [
+   "Sensitivity: the sick correctly testing positive. Specificity: the healthy correctly testing negative"
+  ]
  },
  {
   "id": "cm5",
@@ -3300,7 +3492,10 @@
    "지역의 보건 수준을 보여주는 대표 지표다"
   ],
   "isMine": false,
-  "titleEn": "Infant mortality rate"
+  "titleEn": "Infant mortality rate",
+  "slotsEn": [
+   "Deaths under 1 year of age per 1,000 live births"
+  ]
  },
  {
   "id": "cm6",
@@ -3314,7 +3509,10 @@
    "능동은 느리지만 오래가고 수동은 빠르지만 짧다"
   ],
   "isMine": false,
-  "titleEn": "Active vs passive immunity"
+  "titleEn": "Active vs passive immunity",
+  "slotsEn": [
+   "Active: the body makes antibodies (infection, vaccine). Passive: antibodies are received (placenta, breast milk, immunoglobulin)"
+  ]
  },
  {
   "id": "cm7",
@@ -3328,7 +3526,10 @@
    "약해진 살아 있는 병원체라 병을 일으킬 수 있다"
   ],
   "isMine": false,
-  "titleEn": "Live attenuated vaccines"
+  "titleEn": "Live attenuated vaccines",
+  "slotsEn": [
+   "MMR, varicella, BCG, rotavirus. Contraindicated in pregnancy and immunosuppression"
+  ]
  },
  {
   "id": "cm8",
@@ -3342,7 +3543,10 @@
    "가족 안의 관계와 밖의 자원을 그림으로 본다"
   ],
   "isMine": false,
-  "titleEn": "Genogram, ecomap"
+  "titleEn": "Family assessment tools",
+  "slotsEn": [
+   "Genogram (three generations), family attachment map, ecomap, social support map"
+  ]
  },
  {
   "id": "cm9",
@@ -3356,7 +3560,10 @@
    "한정된 자원으로 가장 많은 사람을 살린다"
   ],
   "isMine": false,
-  "titleEn": "Disaster triage"
+  "titleEn": "Disaster triage",
+  "slotsEn": [
+   "Red: immediate. Yellow: delayed. Green: minor. Black: deceased"
+  ]
  },
  {
   "id": "cm10",
@@ -3370,7 +3577,10 @@
    "위험을 느끼고 이득이 장애보다 클 때 행동한다"
   ],
   "isMine": false,
-  "titleEn": "Health belief model"
+  "titleEn": "Health belief model",
+  "slotsEn": [
+   "Perceived susceptibility, severity, benefits, barriers, cues to action, self-efficacy"
+  ]
  },
  {
   "id": "cm11",
@@ -3384,7 +3594,10 @@
    "단계마다 맞는 중재가 다르다"
   ],
   "isMine": false,
-  "titleEn": "Transtheoretical model"
+  "titleEn": "Transtheoretical model",
+  "slotsEn": [
+   "Precontemplation, contemplation, preparation, action, maintenance"
+  ]
  },
  {
   "id": "cm12",
@@ -3398,7 +3611,10 @@
    "셋의 균형이 깨질 때 병이 생긴다"
   ],
   "isMine": false,
-  "titleEn": "Epidemiologic triangle"
+  "titleEn": "Epidemiologic triangle",
+  "slotsEn": [
+   "Agent, host, environment"
+  ]
  },
  {
   "id": "mg1",
@@ -3412,7 +3628,10 @@
    "목표를 세우고, 짜고, 채우고, 이끌고, 확인한다"
   ],
   "isMine": false,
-  "titleEn": "Management process"
+  "titleEn": "Management process",
+  "slotsEn": [
+   "Planning, organizing, staffing, directing, controlling"
+  ]
  },
  {
   "id": "mg2",
@@ -3426,7 +3645,10 @@
    "누가 환자를 책임지는지가 다르다"
   ],
   "isMine": false,
-  "titleEn": "Nursing care delivery models"
+  "titleEn": "Nursing care delivery models",
+  "slotsEn": [
+   "Case method: one nurse gives all care. Functional: divided by task. Team: led by a team leader. Primary: one nurse from admission to discharge"
+  ]
  },
  {
   "id": "mg3",
@@ -3440,7 +3662,10 @@
    "간호사의 판단이 필요한 일이다"
   ],
   "isMine": false,
-  "titleEn": "Delegation"
+  "titleEn": "Delegation",
+  "slotsEn": [
+   "Assessment, planning, evaluation, teaching"
+  ]
  },
  {
   "id": "mg4",
@@ -3454,7 +3679,10 @@
    "위임해도 책임은 간호사에게 남는다"
   ],
   "isMine": false,
-  "titleEn": "Five rights of delegation"
+  "titleEn": "Five rights of delegation",
+  "slotsEn": [
+   "Right task, circumstance, person, direction and communication, supervision and evaluation"
+  ]
  },
  {
   "id": "mg5",
@@ -3468,7 +3696,10 @@
    "근접오류를 보고해야 큰 사고를 막는다"
   ],
   "isMine": false,
-  "titleEn": "Near miss, adverse event, sentinel event"
+  "titleEn": "Near miss, adverse event, sentinel event",
+  "slotsEn": [
+   "Near miss: caught before reaching the patient. Adverse event: causes harm. Sentinel event: death or permanent harm"
+  ]
  },
  {
   "id": "mg6",
@@ -3482,7 +3713,10 @@
    "짧은 시간에 빠짐없이 전한다"
   ],
   "isMine": false,
-  "titleEn": "SBAR"
+  "titleEn": "SBAR",
+  "slotsEn": [
+   "Situation, Background, Assessment, Recommendation"
+  ]
  },
  {
   "id": "mg7",
@@ -3496,7 +3730,10 @@
    "하나는 뒤돌아보고 하나는 내다본다"
   ],
   "isMine": false,
-  "titleEn": "Root cause analysis (RCA), FMEA"
+  "titleEn": "Root cause analysis (RCA), FMEA",
+  "slotsEn": [
+   "RCA: finds causes after an event. FMEA: predicts failures beforehand"
+  ]
  },
  {
   "id": "mg8",
@@ -3510,7 +3747,10 @@
    "원칙끼리 부딪칠 때 윤리적 딜레마가 된다"
   ],
   "isMine": false,
-  "titleEn": "Autonomy, nonmaleficence, beneficence, justice"
+  "titleEn": "Four principles of bioethics",
+  "slotsEn": [
+   "Autonomy, nonmaleficence, beneficence, justice"
+  ]
  },
  {
   "id": "mg9",
@@ -3524,7 +3764,10 @@
    "넷이 모두 있어야 책임을 진다"
   ],
   "isMine": false,
-  "titleEn": "Negligence"
+  "titleEn": "Negligence",
+  "slotsEn": [
+   "Duty, breach of duty, damages, causation"
+  ]
  },
  {
   "id": "mg10",
@@ -3538,7 +3781,10 @@
    "생명을 위협하는 것부터 본다"
   ],
   "isMine": false,
-  "titleEn": "Prioritization, ABC"
+  "titleEn": "Prioritization, ABC",
+  "slotsEn": [
+   "Airway, breathing, circulation first; acute before chronic; unstable before stable"
+  ]
  },
  {
   "id": "mg11",
@@ -3552,7 +3798,10 @@
    "아래 단계가 채워져야 위로 간다"
   ],
   "isMine": false,
-  "titleEn": "Maslow's hierarchy of needs"
+  "titleEn": "Maslow's hierarchy of needs",
+  "slotsEn": [
+   "Physiological, safety, love and belonging, esteem, self-actualization"
+  ]
  },
  {
   "id": "mg12",
@@ -3566,7 +3815,10 @@
    "무엇으로 사람을 움직이느냐가 다르다"
   ],
   "isMine": false,
-  "titleEn": "Transformational vs transactional leadership"
+  "titleEn": "Transformational vs transactional leadership",
+  "slotsEn": [
+   "Transformational: change through vision and motivation. Transactional: performance through reward and exchange"
+  ]
  },
  {
   "id": "ph1",
@@ -3580,7 +3832,10 @@
    "aPTT가 길수록 피가 늦게 굳는다"
   ],
   "isMine": false,
-  "titleEn": "Heparin, protamine sulfate"
+  "titleEn": "Heparin: lab test and antidote",
+  "slotsEn": [
+   "aPTT, protamine sulfate"
+  ]
  },
  {
   "id": "ph2",
@@ -3594,7 +3849,10 @@
    "와파린은 비타민 K가 응고인자를 만드는 길을 막는다"
   ],
   "isMine": false,
-  "titleEn": "Warfarin, vitamin K"
+  "titleEn": "Warfarin: antidote and diet",
+  "slotsEn": [
+   "Vitamin K. Keep intake of green leafy vegetables consistent"
+  ]
  },
  {
   "id": "ph3",
@@ -3608,7 +3866,10 @@
    "칼륨이 낮으면 디곡신이 심장에 더 세게 붙는다"
   ],
   "isMine": false,
-  "titleEn": "Digoxin toxicity"
+  "titleEn": "Digoxin toxicity",
+  "slotsEn": [
+   "Nausea, vomiting, yellow vision (xanthopsia), bradycardia, arrhythmia. Greater risk with hypokalemia"
+  ]
  },
  {
   "id": "ph4",
@@ -3622,7 +3883,10 @@
    "마약성 진통제는 호흡을 먼저 억제한다"
   ],
   "isMine": false,
-  "titleEn": "Opioid, naloxone"
+  "titleEn": "Opioid overdose: antidote",
+  "slotsEn": [
+   "Naloxone. Respiratory rate"
+  ]
  },
  {
   "id": "ph5",
@@ -3636,7 +3900,10 @@
    "같은 수용체에서 자리를 빼앗는다"
   ],
   "isMine": false,
-  "titleEn": "Benzodiazepine, flumazenil"
+  "titleEn": "Benzodiazepine: antidote",
+  "slotsEn": [
+   "Flumazenil"
+  ]
  },
  {
   "id": "ph6",
@@ -3650,7 +3917,10 @@
    "독성 대사물을 없애는 글루타티온을 채워준다"
   ],
   "isMine": false,
-  "titleEn": "Acetaminophen, acetylcysteine"
+  "titleEn": "Acetaminophen overdose: antidote",
+  "slotsEn": [
+   "Acetylcysteine. Liver"
+  ]
  },
  {
   "id": "ph7",
@@ -3664,7 +3934,10 @@
    "소변과 함께 칼륨이 빠져나간다"
   ],
   "isMine": false,
-  "titleEn": "Furosemide"
+  "titleEn": "Furosemide",
+  "slotsEn": [
+   "Hypokalemia, dehydration, ototoxicity with rapid IV push. Check potassium"
+  ]
  },
  {
   "id": "ph8",
@@ -3678,7 +3951,10 @@
    "이름이 -pril로 끝난다"
   ],
   "isMine": false,
-  "titleEn": "ACE inhibitors"
+  "titleEn": "ACE inhibitors",
+  "slotsEn": [
+   "Dry cough, hyperkalemia, angioedema, first-dose hypotension"
+  ]
  },
  {
   "id": "ph9",
@@ -3692,7 +3968,10 @@
    "같은 계열은 이름 끝이 같다"
   ],
   "isMine": false,
-  "titleEn": "Drug name suffixes"
+  "titleEn": "Drug name suffixes",
+  "slotsEn": [
+   "Beta blockers, ACE inhibitors, angiotensin receptor blockers (ARBs), statins, proton pump inhibitors (PPIs)"
+  ]
  },
  {
   "id": "ph10",
@@ -3706,7 +3985,10 @@
    "저혈당은 작용이 가장 센 정점 시간에 온다"
   ],
   "isMine": false,
-  "titleEn": "Insulin types"
+  "titleEn": "Insulin types",
+  "slotsEn": [
+   "Rapid-acting: within 15 minutes. Short-acting: 30–60 minutes. Intermediate-acting: 1–2 hours. Long-acting: no peak, lasts all day"
+  ]
  },
  {
   "id": "ph11",
@@ -3720,7 +4002,10 @@
    "빠르게 들어가면 심장이 멎는다"
   ],
   "isMine": false,
-  "titleEn": "Potassium chloride"
+  "titleEn": "Potassium chloride",
+  "slotsEn": [
+   "Never IV push. Dilute, use an infusion pump, check urine output"
+  ]
  },
  {
   "id": "ph12",
@@ -3734,6 +4019,9 @@
    "빨리 넣으면 얼굴과 목이 붉어지는 반응이 온다"
   ],
   "isMine": false,
-  "titleEn": "Aminoglycosides, vancomycin"
+  "titleEn": "Aminoglycosides, vancomycin",
+  "slotsEn": [
+   "Nephrotoxicity, ototoxicity, serum levels. Infuse vancomycin slowly"
+  ]
  }
 ]

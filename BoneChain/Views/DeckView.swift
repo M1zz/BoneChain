@@ -4,7 +4,7 @@ import SwiftUI
 struct DeckView: View {
     @Environment(Store.self) private var store
     @Environment(Router.self) private var router
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let subject: Subject
     /// The part being shown, where a subject has several.
     @State private var deck: CardDeck?
@@ -57,6 +57,7 @@ struct DeckView: View {
 
     private func row(_ card: StudyItem) -> some View {
         let isOn = chosen.contains(card.id)
+        let term = order.pair(card.title, card.titleEn)
 
         return Button {
             if isOn { chosen.remove(card.id) } else { chosen.insert(card.id) }
@@ -66,17 +67,17 @@ struct DeckView: View {
                     .font(.title2)
                     .foregroundStyle(isOn ? Theme.action : Theme.dim)
                     .accessibilityHidden(true)
-                // The question in full: it is what the learner chooses by.
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(card.title)
+                    // The Korean is the question in full, which the learner chooses by, so it may take two lines.
+                    Text(term.first)
                         .font(.headline)
                         .foregroundStyle(Theme.ink)
                         .lineLimit(2)
-                    if showsOriginal, let original = card.titleEn {
-                        Text(original)
+                    if let second = term.second {
+                        Text(second)
                             .font(.body)
                             .foregroundStyle(Theme.dim)
-                            .lineLimit(1)
+                            .lineLimit(order == .original ? 2 : 1)
                     }
                 }
                 .multilineTextAlignment(.leading)

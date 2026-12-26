@@ -40,7 +40,7 @@ SPOTS={
 'sternum':(ribs(range(1,8)),sternum,[
  ('목아래패임','Jugular notch',(160,162.4),'빗장뼈 사이로 손끝에 만져지는 오목한 곳'),
  ('복장뼈자루','Manubrium',(160,173),'위쪽 넓은 부분. 빗장뼈와 만난다'),
- ('복장뼈각','Sternal angle (루이각, angle of Louis)',(160,187.4),'둘째 갈비뼈 높이. 갈비뼈를 셀 때 여기서 시작한다'),
+ ('복장뼈각','Sternal angle (angle of Louis)',(160,187.4),'둘째 갈비뼈 높이. 갈비뼈를 셀 때 여기서 시작한다'),
  ('복장뼈몸통','Body',(160,212),'가슴압박은 복장뼈의 아래쪽 절반을 누른다'),
  ('칼돌기','Xiphoid process',(160,239),'맨 아래 뾰족한 끝. 가슴압박 때 누르지 않는다')]),
 'clavicle':(side([acromion],R)+[manubrium]+ribs([1],R),side([clavicle],R),[

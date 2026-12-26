@@ -4,7 +4,7 @@ import SwiftUI
 /// and one thing that is not a move: a symptom, which bursts out of the place that causes it.
 struct RegionExplorer: View {
     @Environment(Store.self) private var store
-    @AppStorage(Preference.showsOriginal) private var showsOriginal = true
+    @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let map: RegionMap
     let isWide: Bool
     /// The chain whose symptoms are showing.
@@ -128,12 +128,14 @@ struct RegionExplorer: View {
 
     /// Why this place follows from the last one, then its name. A symptom shows its chain's name instead.
     private func name(of spot: RegionMap.Spot, item: StudyItem?, allowsOriginal: Bool) -> some View {
-        HStack(spacing: 10) {
+        let term = item.map { order.pair($0.title, $0.titleEn) } ?? order.pair(spot.name, spot.nameEn)
+
+        return HStack(spacing: 10) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(item?.title ?? spot.name)
+                Text(term.first)
                     .font(.title3.weight(.heavy))
-                if showsOriginal && allowsOriginal {
-                    Text(item.map { $0.titleEn ?? "" } ?? spot.nameEn)
+                if allowsOriginal, let second = term.second {
+                    Text(second)
                         .font(.body.weight(.medium))
                         .lineLimit(2)
                 }
@@ -175,7 +177,7 @@ struct RegionExplorer: View {
     }
 
     private func reason(for spot: RegionMap.Spot, item: StudyItem?) -> String? {
-        if item != nil { return spot.name }
+        if item != nil { return order.name(spot.name, spot.nameEn) }
         return previous.flatMap { map.why(from: $0, to: spot.id) }
     }
 
@@ -191,7 +193,7 @@ struct RegionExplorer: View {
                 if !spots.isEmpty {
                     HStack(spacing: 8) {
                         ForEach(spots) { next in
-                            chip(next.shortName, tone: next.layer, state: store.state(of: next, in: map)) { move(to: next) }
+                            chip(next.shortName(in: order), tone: next.layer, state: store.state(of: next, in: map)) { move(to: next) }
                         }
                     }
                 }
@@ -201,7 +203,7 @@ struct RegionExplorer: View {
             if !items.isEmpty {
                 HStack(spacing: 8) {
                     ForEach(items) { item in
-                        chip(item.title, tone: 3, state: .seen) {
+                        chip(order.name(item.title, item.titleEn), tone: 3, state: .seen) {
                             withAnimation(.smooth(duration: 0.7)) { selected = item.id }
                         }
                     }
