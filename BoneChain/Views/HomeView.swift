@@ -267,7 +267,7 @@ private struct RegionCard: View {
                 }
                 .buttonStyle(.plain)
                 if scene != nil {
-                    SlotRail(focus: $layer, count: 3, ring: .white)
+                    SlotRail(focus: $layer, count: 3, isOnStage: true)
                 } else {
                     Spacer()
                 }

@@ -189,12 +189,12 @@ struct StepMark: View {
     }
 }
 
-/// The steps on one cord. The part already travelled is in colour. Tapping a step goes there.
+/// The steps on one cord. Only the current step is in colour. Tapping a step goes there.
 struct SlotRail: View {
     @Binding var focus: Int
     var count = StudyItem.slotCount
-    /// Outlines the current step. White on a dark background.
-    var ring = Theme.ink
+    /// On the dark picture card rather than on the page.
+    var isOnStage = false
 
     var body: some View {
         let names = Array(StudyItem.slotNames.prefix(count))
@@ -202,25 +202,26 @@ struct SlotRail: View {
         // Each step is as wide as its word; the cord takes up what is left.
         HStack(spacing: 0) {
             ForEach(names.indices, id: \.self) { index in
-                let isReached = index <= focus
+                let isOn = index == focus
 
                 if index > 0 { Spacer(minLength: 3) }
                 Button {
                     withAnimation(.smooth(duration: 0.7)) { focus = index }
                 } label: {
                     Text(names[index])
-                        .font(.body.weight(index == focus ? .black : .semibold))
+                        .font(.body.weight(isOn ? .black : .semibold))
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
-                        .foregroundStyle(isReached ? Theme.slotForeground[index] : Theme.dim)
+                        .foregroundStyle(isOn ? Theme.slotForeground[index] : (isOnStage ? Theme.bone : Theme.dim))
                         .padding(.horizontal, 5)
                         .frame(minWidth: 44, minHeight: 36)
-                        .background(isReached ? Theme.slotBackground[index] : Theme.soft, in: Capsule())
-                        .overlay(Capsule().stroke(index == focus ? ring : .clear, lineWidth: 2))
+                        // The rest take the colour behind them, which only keeps the cord from crossing the word.
+                        .background(isOn ? Theme.slotBackground[index] : (isOnStage ? Theme.stage : Theme.background), in: Capsule())
+                        .overlay(Capsule().stroke(isOn ? (isOnStage ? .white : Theme.ink) : .clear, lineWidth: 2))
                         .contentShape(Capsule())
                 }
                 .buttonStyle(.plain)
-                .accessibilityAddTraits(index == focus ? [.isSelected] : [])
+                .accessibilityAddTraits(isOn ? [.isSelected] : [])
             }
         }
         .background(Theme.cord.frame(height: 4))

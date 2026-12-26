@@ -1,42 +1,40 @@
 {
-  "sourceLanguage": "ko",
-  "strings": {
-    "CFBundleDisplayName": {
-      "comment": "Bundle display name",
-      "extractionState": "extracted_with_value",
-      "localizations": {
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "간호 암기"
+  "sourceLanguage" : "ko",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nursing Recall"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nursing Recall"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "간호 암기"
           }
         }
       }
     },
-    "CFBundleName": {
-      "comment": "Bundle name",
-      "extractionState": "extracted_with_value",
-      "localizations": {
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "간호 암기"
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nursing Recall"
           }
         },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Nursing Recall"
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "간호 암기"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

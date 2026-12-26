@@ -104,7 +104,7 @@ struct RegionExplorer: View {
                 }
             }
             // How deep the learner is. It shows, it does not move: the ways are on the map.
-            SlotRail(focus: .constant(spot.layer), count: 3, ring: .white)
+            SlotRail(focus: .constant(spot.layer), count: 3, isOnStage: true)
                 .allowsHitTesting(false)
             if !store.chains(in: map.region).isEmpty {
                 round("목록으로 보기", symbol: "list.bullet", action: showList)
