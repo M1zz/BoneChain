@@ -26,13 +26,13 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 단어를 줄줄이 읽는 대신 몸의 지도를 돌아다닙니다.
 
 몸의 지도
-머리와 목, 흉부, 복부, 골반, 팔, 다리의 87곳을 하나씩 찾아갑니다. 돋보기를 누르면 그곳이 크게 보이고 부분마다 이름과 설명이 나옵니다. 외운 곳은 초록으로 남습니다.
+머리와 목, 흉부, 복부, 골반, 팔, 다리의 87곳을 하나씩 찾아갑니다. 돋보기를 누르면 그곳이 크게 보이고 부분마다 이름과 설명이 나옵니다. 흉부에서는 그곳이 하는 일과 생기는 병까지 이어서 봅니다. 외운 곳은 초록으로 남습니다.
 
 이유가 있는 암기
 어느 뼈 아래 어떤 근육과 장기가 있는지, 거기가 다치면 왜 그 증상이 나타나는지, 간호는 왜 그렇게 하는지 한 줄로 잇습니다. 심근경색, 긴장기흉, 급성 담낭염, 손목굴증후군 같은 33가지를 이렇게 외웁니다.
 
 과목별 카드
-기본간호, 성인간호, 모성간호, 아동간호, 정신간호, 지역사회, 간호관리와 약물, 정상 수치, 헷갈리는 짝, 간호 순서, 의학용어까지 176장입니다. 의학용어에는 해부학, 생리학, 병리학이 들어 있습니다. 공부할 과목만 켜 두거나 모두 켜고 쓸 수 있습니다.
+기본간호, 성인간호, 모성간호, 아동간호, 정신간호, 지역사회, 간호관리와 약물, 정상 수치, 헷갈리는 짝, 간호 순서, 의학용어까지 198장입니다. 의학용어에는 해부학, 생리학, 병리학이 들어 있습니다. 공부할 과목만 켜 두거나 모두 켜고 쓸 수 있습니다.
 
 관계로 묶기
 원인이 같은 것, 증상이 비슷한 것, 헷갈리는 것을 한 화면에 나란히 놓고 무엇이 다른지 봅니다. 같은 어원에서 나온 말도 함께 외웁니다.
@@ -93,7 +93,7 @@ REASONS, NOT LISTS
 Each chain links a landmark to the muscle and organ beneath it, the symptoms that follow when it is harmed, and the nursing care. There are 33, from myocardial infarction to carpal tunnel syndrome.
 
 CARDS BY SUBJECT
-176 cards cover fundamentals, adult, maternity, pediatric, psychiatric and community nursing, management, medications, normal values, look-alikes, sequences and medical terms, including anatomy, physiology and pathology. Keep every subject on, or only the ones you are studying.
+198 cards cover fundamentals, adult, maternity, pediatric, psychiatric and community nursing, management, medications, normal values, look-alikes, sequences and medical terms, including anatomy, physiology and pathology. Keep every subject on, or only the ones you are studying.
 
 COMPARE WHAT IS EASY TO MIX UP
 See conditions with the same cause or similar symptoms side by side, and learn words that share a root together.

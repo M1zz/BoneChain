@@ -30,6 +30,24 @@ final class MapTests: XCTestCase {
         }
     }
 
+    func testCardsAreTiedToKnownPlaces() {
+        let spots = Set(store.maps.flatMap(\.spots).map(\.id))
+        for item in store.base { XCTAssertTrue(spots.isSuperset(of: item.places ?? []), item.id) }
+    }
+
+    /// Every organ of the chest tells its structure, how it works and what goes wrong, as far as the subjects are on.
+    func testChestOrgansHaveAllThreeLayersAndFollowTheSwitches() throws {
+        let chest = try XCTUnwrap(store.maps.first { $0.region == .chest })
+        for spot in chest.spots where spot.layer == 2 {
+            XCTAssertEqual(store.layers(of: spot).map(\.deck), [.anatomy, .physiology, .pathology], spot.id)
+        }
+        let heart = try XCTUnwrap(chest.spot("heart"))
+        store.set([.pathology], isOn: false)
+        XCTAssertEqual(store.layers(of: heart).map(\.deck), [.anatomy, .physiology])
+        store.set([.anatomy], isOn: false)
+        XCTAssertEqual(store.layers(of: heart).map(\.deck), [.physiology])
+    }
+
     func testEveryChainHasARouteOfKnownPlaces() {
         for region in BodyRegion.allCases {
             let map = store.maps.first { $0.region == region }

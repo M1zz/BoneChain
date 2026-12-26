@@ -111,6 +111,8 @@ struct StudyItem: Identifiable, Hashable, Codable {
     var slotsEn: [String]?
     /// Where the chain's bone sits on the skeleton drawing, as [x, y] in the drawing's own coordinates.
     var pin: [Double]?
+    /// Places on the maps a card is about, by `RegionMap.Spot` ID.
+    var places: [String]?
 
     var region: BodyRegion? { kind == .chain ? BodyRegion(rawValue: group) : nil }
     var deck: CardDeck? { kind == .card ? CardDeck(rawValue: group) : nil }

@@ -91,6 +91,16 @@
         }
       }
     },
+    "%lld개 외우기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Study %lld"
+          }
+        }
+      }
+    },
     "%lld칸 중 %lld칸을 떠올렸어요": {
       "localizations": {
         "en": {

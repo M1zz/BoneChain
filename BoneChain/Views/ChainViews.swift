@@ -439,6 +439,8 @@ struct PagedRows<Item: Identifiable, Row: View>: View {
 struct Switcher<Value: Hashable>: View {
     let options: [(value: Value, title: String)]
     @Binding var selection: Value
+    /// On the dark picture card rather than on the page.
+    var isOnStage = false
 
     var body: some View {
         HStack(spacing: 4) {
@@ -452,7 +454,7 @@ struct Switcher<Value: Hashable>: View {
                         .font(.body.weight(.bold))
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
-                        .foregroundStyle(isOn ? Theme.onAction : Theme.ink)
+                        .foregroundStyle(isOn ? Theme.onAction : (isOnStage ? Theme.bone : Theme.ink))
                         .frame(maxWidth: .infinity, minHeight: 40)
                         .background(isOn ? Theme.action : Color.clear, in: RoundedRectangle(cornerRadius: 11))
                         .contentShape(RoundedRectangle(cornerRadius: 11))
@@ -462,6 +464,6 @@ struct Switcher<Value: Hashable>: View {
             }
         }
         .padding(4)
-        .background(Theme.soft, in: RoundedRectangle(cornerRadius: 14))
+        .background(isOnStage ? Color.white.opacity(0.1) : Theme.soft, in: RoundedRectangle(cornerRadius: 14))
     }
 }

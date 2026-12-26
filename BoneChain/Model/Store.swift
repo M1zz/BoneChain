@@ -286,6 +286,20 @@ final class Store {
         known.contains(spot.id) ? .known : (brightness(of: spot, in: map) > 0 ? .seen : .unseen)
     }
 
+    /// What a close-up of a place can show: its structure, how it works, and what goes wrong there.
+    /// Only places that have cards of their own are taken this far; the rest show their structure alone.
+    func layers(of spot: RegionMap.Spot) -> [PlaceLayer] {
+        let cards = base.filter { $0.places?.contains(spot.id) ?? false }
+        guard !cards.isEmpty else { return [PlaceLayer(deck: .anatomy, items: [])] }
+        let layers = [
+            PlaceLayer(deck: .anatomy, items: []),
+            PlaceLayer(deck: .physiology, items: cards.filter { $0.deck == .physiology }),
+            // The diseases that start here come before the general ones.
+            PlaceLayer(deck: .pathology, items: spot.items.compactMap { item(id: $0) } + cards.filter { $0.deck == .pathology }),
+        ].filter { isOn($0.deck) && ($0.deck == .anatomy || !$0.items.isEmpty) }
+        return layers.isEmpty ? [PlaceLayer(deck: .anatomy, items: [])] : layers
+    }
+
     /// The places a chain leads through.
     private func places(of itemID: String) -> [String] {
         maps.lazy.compactMap { $0.routes[itemID] }.first ?? []

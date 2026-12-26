@@ -1,19 +1,21 @@
 import SwiftUI
 
 /// One bone, muscle or organ on the whole screen. Choosing a part moves in on it and says what to remember.
+/// Where there is more to know than the structure, the same picture also tells how it works and what goes wrong.
 struct PlaceCloseUp: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(Store.self) private var store
     @AppStorage(TermOrder.key) private var order = TermOrder.initial
     let spot: RegionMap.Spot
     let detail: PlaceDetail
+    let layers: [PlaceLayer]
+    /// Called with the items to study just before the close-up closes.
+    let study: ([String]) -> Void
     @State private var chosen: Int?
+    @State private var deck: CardDeck?
+    @State private var page = 0
 
-    init(spot: RegionMap.Spot, detail: PlaceDetail, chosen: Int? = nil) {
-        self.spot = spot
-        self.detail = detail
-        _chosen = State(initialValue: chosen)
-    }
+    private var layer: PlaceLayer { layers.first { $0.deck == deck } ?? layers[0] }
 
     var body: some View {
         GeometryReader { geometry in
@@ -21,11 +23,21 @@ struct PlaceCloseUp: View {
             let layout = isWide ? AnyLayout(HStackLayout(spacing: 24)) : AnyLayout(VStackLayout(spacing: 12))
 
             layout {
-                if !isWide { header }
+                if !isWide {
+                    header
+                    switcher
+                }
                 picture
-                VStack(spacing: 24) {
-                    if isWide { header }
-                    parts(columns: isWide ? 1 : 2)
+                VStack(spacing: isWide ? 24 : 12) {
+                    if isWide {
+                        header
+                        switcher
+                    }
+                    if layer.deck == .anatomy {
+                        parts(columns: isWide ? 1 : 2)
+                    } else {
+                        facts(layer.items)
+                    }
                 }
                 .frame(maxWidth: isWide ? 360 : .infinity)
             }
@@ -35,6 +47,85 @@ struct PlaceCloseUp: View {
         .padding(16)
         .background(Theme.stage.ignoresSafeArea())
         .sensoryFeedback(.selection, trigger: chosen)
+        #if DEBUG
+        // `-demoLayer py` opens that layer, for screenshots.
+        .onAppear { deck = UserDefaults.standard.string(forKey: "demoLayer").flatMap(CardDeck.init) }
+        #endif
+    }
+
+    @ViewBuilder
+    private var switcher: some View {
+        if layers.count > 1 {
+            Switcher(options: layers.map { ($0.deck, $0.deck.title) }, selection: Binding(get: { layer.deck }, set: { new in
+                deck = new
+                chosen = nil
+                page = 0
+            }), isOnStage: true)
+        }
+    }
+
+    // MARK: - How it works, what goes wrong
+
+    /// One fact at a time. As tall as the longest, so the picture holds still while the pages turn.
+    private func facts(_ items: [StudyItem]) -> some View {
+        let shown = min(page, items.count - 1)
+
+        return VStack(spacing: 12) {
+            ZStack(alignment: .topLeading) {
+                ForEach(items.indices, id: \.self) { index in
+                    fact(items[index])
+                        .opacity(index == shown ? 1 : 0)
+                        .accessibilityHidden(index != shown)
+                }
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity, alignment: .topLeading)
+            .background(Color.white.opacity(0.1), in: RoundedRectangle(cornerRadius: 16))
+            HStack(spacing: 12) {
+                if items.count > 1 {
+                    PageBar(page: shown, count: items.count) { page = $0 }
+                        // The stage is dark whatever the setting.
+                        .environment(\.colorScheme, .dark)
+                }
+                Button {
+                    study(items.map(\.id))
+                    dismiss()
+                } label: {
+                    Text("\(items.count)개 외우기")
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(PrimaryButtonStyle())
+            }
+        }
+        .transaction { $0.animation = nil }
+    }
+
+    /// A card with its answer, or a disease with its symptoms.
+    private func fact(_ item: StudyItem) -> some View {
+        let slot = item.kind == .chain ? 3 : 0
+        let title = order.pair(item.title, item.titleEn)
+        let answer = order.pair(item.slots[slot], item.original(at: slot))
+
+        return Fitted {
+            VStack(alignment: .leading, spacing: 3) {
+                Text(title.first)
+                    .font(.title3.weight(.heavy))
+                if let second = title.second {
+                    Text(second)
+                        .opacity(0.8)
+                }
+                Text(answer.first)
+                    .fontWeight(.bold)
+                    .foregroundStyle(Theme.pin)
+                    .padding(.top, 5)
+                if let second = answer.second { Text(second) }
+                Text(item.why(at: slot))
+                    .opacity(0.8)
+                    .padding(.top, 5)
+            }
+            .font(.body)
+            .fixedSize(horizontal: false, vertical: true)
+        }
     }
 
     /// The name of the place, or of the chosen part with its note. As tall as the longest, so the picture holds still.
@@ -100,7 +191,8 @@ struct PlaceCloseUp: View {
                         .frame(width: frame.width * space.scale, height: frame.height * space.scale)
                         .offset(x: origin.x, y: origin.y)
                 }
-                ForEach(detail.parts.indices, id: \.self) { index in
+                // The numbers belong to the names below, which only anatomy has.
+                ForEach(layer.deck == .anatomy ? detail.parts.indices : 0..<0, id: \.self) { index in
                     Button { choose(index) } label: {
                         StepMark(number: index + 1)
                             .opacity(chosen == nil || chosen == index ? 1 : 0.5)

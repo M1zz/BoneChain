@@ -1817,6 +1817,9 @@
   "titleEn": "Cardiac output (CO)",
   "slotsEn": [
    "Heart rate × stroke volume, about 4 to 8 L/min at rest"
+  ],
+  "places": [
+   "heart"
   ]
  },
  {
@@ -1834,6 +1837,9 @@
   "titleEn": "Cardiac conduction system",
   "slotsEn": [
    "SA node, AV node, bundle of His, bundle branches, Purkinje fibers"
+  ],
+  "places": [
+   "heart"
   ]
  },
  {
@@ -1919,6 +1925,9 @@
   "titleEn": "Right shift of the oxygen dissociation curve",
   "slotsEn": [
    "Higher temperature, higher CO₂, acidosis"
+  ],
+  "places": [
+   "lungs"
   ]
  },
  {
@@ -1936,6 +1945,10 @@
   "titleEn": "Gas exchange in the alveoli",
   "slotsEn": [
    "Diffusion, from high to low partial pressure"
+  ],
+  "places": [
+   "lungs",
+   "bronchi"
   ]
  },
  {
@@ -2007,6 +2020,270 @@
   ]
  },
  {
+  "id": "py13",
+  "kind": "card",
+  "group": "py",
+  "title": "일회박출량을 정하는 세 가지",
+  "slots": [
+   "전부하, 수축력, 후부하"
+  ],
+  "whys": [
+   "차례로 심실에 찬 피의 양, 짜는 힘, 내보낼 때 이겨야 하는 압력이다. 이뇨제는 전부하를, 혈관확장제는 후부하를 줄인다"
+  ],
+  "isMine": false,
+  "titleEn": "Determinants of stroke volume",
+  "slotsEn": [
+   "Preload, contractility, afterload"
+  ],
+  "places": [
+   "heart"
+  ]
+ },
+ {
+  "id": "py14",
+  "kind": "card",
+  "group": "py",
+  "title": "제1심음과 제2심음은 무엇이 닫히는 소리인가",
+  "slots": [
+   "제1심음은 방실판막(승모판, 삼첨판), 제2심음은 반달판막(대동맥판, 폐동맥판)"
+  ],
+  "whys": [
+   "제1심음과 함께 심실이 수축하고, 제2심음과 함께 이완한다"
+  ],
+  "isMine": false,
+  "titleEn": "Heart sounds S1 and S2",
+  "slotsEn": [
+   "S1: closure of the AV valves (mitral, tricuspid). S2: closure of the semilunar valves (aortic, pulmonary)"
+  ],
+  "places": [
+   "heart"
+  ]
+ },
+ {
+  "id": "py15",
+  "kind": "card",
+  "group": "py",
+  "title": "왼심실의 심장근육이 피를 가장 많이 받는 때",
+  "slots": [
+   "이완기"
+  ],
+  "whys": [
+   "수축할 때는 근육이 혈관을 누른다. 맥박이 너무 빠르면 이완기가 짧아져 심장근육이 받는 피가 준다"
+  ],
+  "isMine": false,
+  "titleEn": "Coronary perfusion of the left ventricle",
+  "slotsEn": [
+   "During diastole"
+  ],
+  "places": [
+   "heart"
+  ]
+ },
+ {
+  "id": "py16",
+  "kind": "card",
+  "group": "py",
+  "title": "폐표면활성제가 하는 일",
+  "slots": [
+   "폐포의 표면장력을 낮춰 쪼그라들지 않게 한다"
+  ],
+  "whys": [
+   "임신 후반에야 충분해져서, 일찍 태어난 아기는 폐포가 접혀 숨쉬기 어렵다"
+  ],
+  "isMine": false,
+  "titleEn": "Surfactant",
+  "slotsEn": [
+   "Lowers surface tension and keeps the alveoli open"
+  ],
+  "places": [
+   "lungs"
+  ]
+ },
+ {
+  "id": "py17",
+  "kind": "card",
+  "group": "py",
+  "title": "평소 숨을 쉬게 만드는 가장 큰 자극",
+  "slots": [
+   "혈액의 이산화탄소 증가"
+  ],
+  "whys": [
+   "숨뇌(연수)가 알아채고 호흡을 늘린다. 그래서 과다호흡으로 이산화탄소가 줄면 숨 쉬고 싶은 느낌도 준다"
+  ],
+  "isMine": false,
+  "titleEn": "Main drive to breathe",
+  "slotsEn": [
+   "A rise in blood CO₂ (PaCO₂), sensed by the medulla"
+  ],
+  "places": [
+   "lungs"
+  ]
+ },
+ {
+  "id": "py18",
+  "kind": "card",
+  "group": "py",
+  "title": "기도가 먼지와 세균을 내보내는 방법",
+  "slots": [
+   "점액이 붙잡고, 섬모가 목 쪽으로 쓸어 올린다"
+  ],
+  "whys": [
+   "담배 연기는 섬모를 멈추게 해 가래가 고이고 감염이 잦아진다"
+  ],
+  "isMine": false,
+  "titleEn": "Mucociliary clearance",
+  "slotsEn": [
+   "Mucus traps particles, cilia sweep them up toward the throat"
+  ],
+  "places": [
+   "bronchi"
+  ]
+ },
+ {
+  "id": "py19",
+  "kind": "card",
+  "group": "py",
+  "title": "기관지를 넓히는 신경과 좁히는 신경",
+  "slots": [
+   "교감신경은 넓히고, 부교감신경은 좁힌다"
+  ],
+  "whys": [
+   "살부타몰은 교감신경의 베타2 수용체를 자극해 기관지를 넓힌다"
+  ],
+  "isMine": false,
+  "titleEn": "Control of bronchial diameter",
+  "slotsEn": [
+   "Sympathetic (beta-2): bronchodilation. Parasympathetic: bronchoconstriction"
+  ],
+  "places": [
+   "bronchi"
+  ]
+ },
+ {
+  "id": "py20",
+  "kind": "card",
+  "group": "py",
+  "title": "숨을 쉴 때 폐가 가슴벽에서 떨어지지 않는 이유",
+  "slots": [
+   "가슴막안의 압력이 대기압보다 낮다(음압)"
+  ],
+  "whys": [
+   "공기가 들어가 음압이 사라지면 폐가 쪼그라든다. 그것이 기흉이다"
+  ],
+  "isMine": false,
+  "titleEn": "Intrapleural pressure",
+  "slotsEn": [
+   "It stays below atmospheric pressure (negative)"
+  ],
+  "places": [
+   "pleura"
+  ]
+ },
+ {
+  "id": "py21",
+  "kind": "card",
+  "group": "py",
+  "title": "들숨과 날숨 때 횡격막의 움직임",
+  "slots": [
+   "들숨에는 수축해 내려가고, 날숨에는 이완해 올라간다"
+  ],
+  "whys": [
+   "가슴안이 넓어지면 압력이 떨어져 공기가 들어온다. 조용한 날숨에는 힘이 들지 않는다"
+  ],
+  "isMine": false,
+  "titleEn": "Diaphragm in breathing",
+  "slotsEn": [
+   "Inspiration: contracts and moves down. Expiration: relaxes and moves up"
+  ],
+  "places": [
+   "diaphragm",
+   "ribs_lower"
+  ]
+ },
+ {
+  "id": "py22",
+  "kind": "card",
+  "group": "py",
+  "title": "바깥갈비사이근이 수축하면 갈비뼈는",
+  "slots": [
+   "위로, 바깥으로 들려 가슴이 넓어진다"
+  ],
+  "whys": [
+   "횡격막은 가슴을 아래로 넓히고, 이 근육은 앞과 옆으로 넓힌다"
+  ],
+  "isMine": false,
+  "titleEn": "External intercostal muscles",
+  "slotsEn": [
+   "They lift the ribs up and out, widening the chest"
+  ],
+  "places": [
+   "intercostal",
+   "ribs_left",
+   "ribs_right"
+  ]
+ },
+ {
+  "id": "py23",
+  "kind": "card",
+  "group": "py",
+  "title": "목빗근, 목갈비근, 큰가슴근이 숨쉬기를 돕는 때",
+  "slots": [
+   "운동하거나 숨이 찰 때의 깊은 들숨"
+  ],
+  "whys": [
+   "쉬고 있는데도 목 근육을 써서 숨을 쉬면 호흡곤란의 징후다"
+  ],
+  "isMine": false,
+  "titleEn": "Accessory muscles of inspiration",
+  "slotsEn": [
+   "Forced inspiration, as in exercise or respiratory distress"
+  ],
+  "places": [
+   "neck",
+   "pectoralis"
+  ]
+ },
+ {
+  "id": "py24",
+  "kind": "card",
+  "group": "py",
+  "title": "어른의 복장뼈 속 적색골수가 하는 일",
+  "slots": [
+   "적혈구, 백혈구, 혈소판을 만든다"
+  ],
+  "whys": [
+   "어른은 복장뼈, 척추뼈, 골반뼈 같은 몸통뼈에서 주로 만든다"
+  ],
+  "isMine": false,
+  "titleEn": "Red bone marrow",
+  "slotsEn": [
+   "Produces red cells, white cells and platelets (hematopoiesis)"
+  ],
+  "places": [
+   "sternum"
+  ]
+ },
+ {
+  "id": "py25",
+  "kind": "card",
+  "group": "py",
+  "title": "정맥피를 심장으로 돌려보내는 세 가지 힘",
+  "slots": [
+   "다리 근육의 수축, 들숨 때 가슴안의 낮은 압력, 거꾸로 흐르지 않게 막는 판막"
+  ],
+  "whys": [
+   "들숨 때 큰 정맥의 압력도 낮아진다. 중심정맥관이 열려 있으면 이때 공기가 빨려 든다"
+  ],
+  "isMine": false,
+  "titleEn": "Venous return",
+  "slotsEn": [
+   "Skeletal muscle pump, respiratory pump, venous valves"
+  ],
+  "places": [
+   "vein"
+  ]
+ },
+ {
   "id": "pt1",
   "kind": "card",
   "group": "pt",
@@ -2038,6 +2315,9 @@
   "titleEn": "Ischemia and infarction",
   "slotsEn": [
    "Ischemia: reduced blood supply. Infarction: tissue death from ischemia"
+  ],
+  "places": [
+   "heart"
   ]
  },
  {
@@ -2123,6 +2403,9 @@
   "titleEn": "Virchow triad",
   "slotsEn": [
    "Venous stasis, endothelial injury, hypercoagulability"
+  ],
+  "places": [
+   "vein"
   ]
  },
  {
@@ -2140,6 +2423,10 @@
   "titleEn": "Thrombus and embolus",
   "slotsEn": [
    "Thrombus: a clot where it formed. Embolus: material carried to block another vessel"
+  ],
+  "places": [
+   "lungs",
+   "vein"
   ]
  },
  {
@@ -2191,6 +2478,9 @@
   "titleEn": "Atherosclerosis",
   "slotsEn": [
    "Endothelial injury, lipid accumulation, atherosclerotic plaque, plaque rupture and thrombosis"
+  ],
+  "places": [
+   "heart"
   ]
  },
  {
@@ -2208,6 +2498,189 @@
   "titleEn": "Phases of wound healing",
   "slotsEn": [
    "Hemostasis, inflammation, proliferation, maturation (remodeling)"
+  ]
+ },
+ {
+  "id": "pt13",
+  "kind": "card",
+  "group": "pt",
+  "title": "판막 협착과 판막 역류",
+  "slots": [
+   "협착은 덜 열려 앞으로 나가기 어렵고, 역류는 덜 닫혀 피가 거꾸로 샌다"
+  ],
+  "whys": [
+   "둘 다 심장이 더 일하게 만들어 결국 심부전으로 갈 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Valve stenosis and regurgitation",
+  "slotsEn": [
+   "Stenosis: the valve does not open fully. Regurgitation: it does not close fully and blood leaks back"
+  ],
+  "places": [
+   "heart"
+  ]
+ },
+ {
+  "id": "pt14",
+  "kind": "card",
+  "group": "pt",
+  "title": "심장눌림증의 세 징후(벡 삼징)",
+  "slots": [
+   "저혈압, 목정맥 팽대, 작게 들리는 심음"
+  ],
+  "whys": [
+   "심장막안에 고인 피나 물이 심장을 눌러 심실이 채워지지 못한다"
+  ],
+  "isMine": false,
+  "titleEn": "Cardiac tamponade, Beck triad",
+  "slotsEn": [
+   "Hypotension, jugular venous distension (JVD), muffled heart sounds"
+  ],
+  "places": [
+   "heart"
+  ]
+ },
+ {
+  "id": "pt15",
+  "kind": "card",
+  "group": "pt",
+  "title": "폐렴에서 산소가 떨어지는 이유",
+  "slots": [
+   "폐포에 염증 삼출물이 차서 가스교환을 막는다"
+  ],
+  "whys": [
+   "물이 찬 곳은 두드리면 둔탁하고 수포음이 들린다"
+  ],
+  "isMine": false,
+  "titleEn": "Pneumonia",
+  "slotsEn": [
+   "Inflammatory exudate fills the alveoli and blocks gas exchange (consolidation)"
+  ],
+  "places": [
+   "lungs"
+  ]
+ },
+ {
+  "id": "pt16",
+  "kind": "card",
+  "group": "pt",
+  "title": "급성호흡곤란증후군(ARDS)에서 폐에 물이 차는 이유",
+  "slots": [
+   "폐포와 모세혈관 사이의 벽이 손상되어 샌다"
+  ],
+  "whys": [
+   "심장 문제로 생기는 폐부종과 다르다. 산소를 많이 줘도 산소포화도가 잘 오르지 않는다"
+  ],
+  "isMine": false,
+  "titleEn": "Acute respiratory distress syndrome (ARDS)",
+  "slotsEn": [
+   "Damage to the alveolar-capillary membrane makes it leak"
+  ],
+  "places": [
+   "lungs"
+  ]
+ },
+ {
+  "id": "pt17",
+  "kind": "card",
+  "group": "pt",
+  "title": "폐쇄성 폐질환과 제한성 폐질환",
+  "slots": [
+   "폐쇄성은 내쉬기 어렵고, 제한성은 폐가 펴지지 않아 들이쉬기 어렵다"
+  ],
+  "whys": [
+   "폐쇄성은 천식과 만성폐쇄폐질환, 제한성은 폐섬유증이 대표다"
+  ],
+  "isMine": false,
+  "titleEn": "Obstructive and restrictive lung disease",
+  "slotsEn": [
+   "Obstructive: hard to exhale. Restrictive: hard to expand the lungs"
+  ],
+  "places": [
+   "lungs",
+   "bronchi"
+  ]
+ },
+ {
+  "id": "pt18",
+  "kind": "card",
+  "group": "pt",
+  "title": "천식 발작 때 기도가 좁아지는 세 가지 이유",
+  "slots": [
+   "기관지 근육 수축, 점막 부종, 끈끈한 점액"
+  ],
+  "whys": [
+   "기관지확장제는 근육을 풀고, 스테로이드는 부종과 염증을 가라앉힌다"
+  ],
+  "isMine": false,
+  "titleEn": "Airway narrowing in asthma",
+  "slotsEn": [
+   "Bronchospasm, mucosal edema, thick mucus"
+  ],
+  "places": [
+   "bronchi"
+  ]
+ },
+ {
+  "id": "pt19",
+  "kind": "card",
+  "group": "pt",
+  "title": "가슴막삼출의 두 가지: 누출액과 삼출액",
+  "slots": [
+   "누출액은 압력 문제로 새어 나온 맑은 물, 삼출액은 염증이나 암으로 나온 단백질 많은 물"
+  ],
+  "whys": [
+   "누출액은 심부전, 삼출액은 폐렴과 암이 대표 원인이다"
+  ],
+  "isMine": false,
+  "titleEn": "Pleural effusion: transudate and exudate",
+  "slotsEn": [
+   "Transudate: pressure imbalance, low protein. Exudate: inflammation or cancer, high protein"
+  ],
+  "places": [
+   "pleura"
+  ]
+ },
+ {
+  "id": "pt20",
+  "kind": "card",
+  "group": "pt",
+  "title": "가로막신경(C3~C5)이 다치면",
+  "slots": [
+   "그쪽 횡격막이 마비되어 숨이 얕아진다"
+  ],
+  "whys": [
+   "이 신경은 목에서 목갈비근 앞을 지나 내려온다. 그래서 높은 목 척수 손상은 숨을 멎게 할 수 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Phrenic nerve injury (C3–C5)",
+  "slotsEn": [
+   "Paralysis of the diaphragm on that side, shallow breathing"
+  ],
+  "places": [
+   "diaphragm",
+   "neck"
+  ]
+ },
+ {
+  "id": "pt21",
+  "kind": "card",
+  "group": "pt",
+  "title": "동요가슴에서 다친 가슴벽의 움직임",
+  "slots": [
+   "들숨에 꺼지고 날숨에 나온다(역설적 움직임)"
+  ],
+  "whys": [
+   "이웃한 갈비뼈가 여럿, 각각 두 군데 이상 부러져 그 조각이 따로 논다"
+  ],
+  "isMine": false,
+  "titleEn": "Flail chest",
+  "slotsEn": [
+   "Paradoxical movement: in on inspiration, out on expiration"
+  ],
+  "places": [
+   "ribs_right",
+   "intercostal"
   ]
  },
  {

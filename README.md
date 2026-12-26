@@ -43,3 +43,8 @@ The medical content, including the English terms, is an unreviewed draft. Have i
 복습은 퀴즈부터 하고, 틀린 것만 뜻·그림·관계를 다시 본 뒤 한 번 더 묻는다.
 
 관계 지도의 원본은 `Resources/relations.json` 이다. 묶음마다 공통 이유(`why`)와 항목별 차이(`note`)를 적고, 항목은 2~4개로 한다.
+
+## 크게 보기의 세 층
+
+카드의 `places`(지도의 장소 id)가 그 카드를 장소에 잇는다. 카드가 이어진 장소는 크게 보기에 해부학 · 생리학 · 병리학 탭이 나온다(`Store.layers(of:)`).
+병리학에는 그 장소의 사슬이 먼저, 카드가 다음에 나온다. 지금은 흉부만 이어 두었다. 다른 부위는 카드를 쓰고 `places` 만 적으면 된다.

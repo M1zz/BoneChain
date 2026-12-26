@@ -19,3 +19,10 @@ struct PlaceDetail: Decodable {
 
     var frame: CGRect { CGRect(x: rect[0], y: rect[1], width: rect[2], height: rect[3]) }
 }
+
+/// One way of looking at a place. Anatomy has the named parts of the drawing instead of items.
+struct PlaceLayer: Identifiable {
+    let deck: CardDeck
+    let items: [StudyItem]
+    var id: CardDeck { deck }
+}

@@ -14,6 +14,9 @@ struct RegionExplorer: View {
     @State private var here: String
     @State private var previous: String?
     @State private var showsDetail = false
+    /// Chosen in the close-up; the session opens once that has closed.
+    @State private var toStudy: [String] = []
+    @Environment(Router.self) private var router
 
     init(map: RegionMap, isWide: Bool, selected: Binding<String?>, showList: @escaping () -> Void, close: @escaping () -> Void) {
         self.map = map
@@ -67,7 +70,10 @@ struct RegionExplorer: View {
                 #endif
             }
             .fullScreenCover(isPresented: $showsDetail) {
-                if let detail = store.details.first(where: { $0.id == spot.id }) { PlaceCloseUp(spot: spot, detail: detail) }
+                if !toStudy.isEmpty { router.study(toStudy) }
+                toStudy = []
+            } content: {
+                if let detail = store.details.first(where: { $0.id == spot.id }) { PlaceCloseUp(spot: spot, detail: detail, layers: store.layers(of: spot)) { toStudy = $0 } }
             }
             .sensoryFeedback(.selection, trigger: here)
             .sensoryFeedback(.impact(weight: .heavy), trigger: selected) { _, new in new != nil }
