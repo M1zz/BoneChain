@@ -1,8 +1,9 @@
 # 심사 답변 (2026.52.1, Guideline 2.1 정보 요청)
 
-앱 심사 회신과 App Review 메모 칸에 같은 글을 넣는다. 영상은 실기기에서 찍은 것만 붙인다.
+앱 심사 회신과 App Review 메모 칸에 같은 글을 넣는다. 영상은 시뮬레이터에서 찍었고(사용자 결정 2026-12-26), 답변에도 그렇게 밝힌다.
+Apple 은 실기기 영상을 요청했으므로 다시 요청이 오면 실기기에서 찍는다.
 
-## 영상 순서 (1~2분, 최신 iOS 실기기, TestFlight 빌드 2)
+## 영상 순서 (1~2분)
 
 1. 홈 화면에서 앱 아이콘을 눌러 연다
 2. 몸에서 흉부를 열고 이웃한 곳으로 두세 번 옮긴다
@@ -19,7 +20,7 @@ Hello,
 Thank you for reviewing our app. Here is the information you asked for.
 
 1. Screen recording
-A recording made on a physical device is attached to our reply in App Store Connect. It starts with launching the app and shows the typical user flow. The app has no account registration, login or account deletion, and no paid content. Learners can write their own study items and attach their own photos, but these stay on the device and are never shared with other users, so there is no reporting or blocking feature.
+A screen recording is attached to our reply in App Store Connect. Please note that it was captured in the iOS Simulator (iPhone 18 Pro, iOS 27.0), not on a physical device, from the same source code as the submitted build. If you need a recording from a physical device, please let us know and we will provide one. The recording starts with launching the app and shows the typical user flow. The app has no account registration, login or account deletion, and no paid content. Learners can write their own study items and attach their own photos, but these stay on the device and are never shared with other users, so there is no reporting or blocking feature.
 
 2. Purpose and audience
 The app is a study aid for nursing students in Korea. Anatomy, symptoms and nursing care are often memorized as separate word lists. The app links them on a map of the body, from bone to muscle, organ, symptom and nursing care, and brings items back for review before they are forgotten. It is for education only. It does not diagnose, calculate doses, take measurements or give advice about a patient.
