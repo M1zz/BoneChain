@@ -120,3 +120,7 @@ https://m1zz.github.io/BoneChain/en/privacy.html
 ### 마케팅 URL
 
 https://m1zz.github.io/BoneChain/en/
+
+## 카테고리
+
+교육
