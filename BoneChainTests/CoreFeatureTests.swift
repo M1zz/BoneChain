@@ -113,3 +113,59 @@ final class ContentTests: XCTestCase {
         }
     }
 }
+
+/// Turning subjects on and off.
+final class SubjectTests: XCTestCase {
+    private let store = Store(fileURL: nil)
+
+    func testEverythingStartsOnAndEveryDeckIsInASubject() {
+        XCTAssertEqual(store.activeItems.count, store.allItems.count)
+        XCTAssertEqual(Subject.all.flatMap(\.decks).count, CardDeck.allCases.count)
+        XCTAssertEqual(Set(Subject.all.flatMap(\.decks)), Set(CardDeck.allCases))
+    }
+
+    func testAnatomyAloneShowsOnlyAnatomy() {
+        store.set(CardDeck.allCases.filter { $0 != .anatomy }, isOn: false)
+        XCTAssertFalse(store.activeItems.isEmpty)
+        XCTAssertTrue(store.activeItems.allSatisfy { $0.deck == .anatomy })
+        XCTAssertTrue(store.showsBody)
+        for region in BodyRegion.allCases { XCTAssertTrue(store.chains(in: region).isEmpty) }
+    }
+
+    func testReviewsLeaveWithTheirDeckAndComeBack() throws {
+        let file = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".json")
+        defer { try? FileManager.default.removeItem(at: file) }
+        // One card and one chain, both long due.
+        let saved = #"{"reviews":{"pt1":{"box":2,"due":"2020-01-01","missed":[]},"c1":{"box":2,"due":"2020-01-01","missed":[]}},"mine":[]}"#
+        try Data(saved.utf8).write(to: file)
+        let store = Store(fileURL: file)
+        XCTAssertEqual(store.dueCount, 2)
+
+        store.set([.pathology], isOn: false)
+        XCTAssertEqual(store.dueCount, 0)
+        XCTAssertTrue(store.dueSession().isEmpty)
+
+        let reopened = Store(fileURL: file)
+        XCTAssertFalse(reopened.isOn(.pathology))
+        reopened.set([.pathology], isOn: true)
+        XCTAssertEqual(Set(reopened.dueSession()), ["pt1", "c1"])
+    }
+
+    func testRelationsNeedAllTheirItems() {
+        store.set([.pathology], isOn: false)
+        let ids = Set(store.activeItems.map(\.id))
+        XCTAssertLessThan(store.activeRelations.count, store.relations.count)
+        for relation in store.activeRelations { XCTAssertTrue(relation.members.allSatisfy { ids.contains($0.id) }) }
+    }
+
+    func testOwnChainsStayAndTheLastDeckCannotBeTurnedOff() {
+        var own = store.base[0]
+        own.id = "mine-1"
+        own.isMine = true
+        store.saveMine(own)
+        store.set(CardDeck.allCases.filter { $0 != .physiology }, isOn: false)
+        XCTAssertTrue(store.activeItems.contains { $0.id == "mine-1" })
+        store.set([.physiology], isOn: false)
+        XCTAssertTrue(store.isOn(.physiology))
+    }
+}

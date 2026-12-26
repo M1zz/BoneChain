@@ -106,7 +106,9 @@ struct RegionExplorer: View {
             // How deep the learner is. It shows, it does not move: the ways are on the map.
             SlotRail(focus: .constant(spot.layer), count: 3, ring: .white)
                 .allowsHitTesting(false)
-            round("목록으로 보기", symbol: "list.bullet", action: showList)
+            if !store.chains(in: map.region).isEmpty {
+                round("목록으로 보기", symbol: "list.bullet", action: showList)
+            }
         }
     }
 
@@ -194,9 +196,11 @@ struct RegionExplorer: View {
                     }
                 }
             }
-            if !spot.items.isEmpty {
+            let items = spot.items.compactMap { store.item(id: $0) }.filter { store.isOn($0) }
+
+            if !items.isEmpty {
                 HStack(spacing: 8) {
-                    ForEach(spot.items.compactMap { store.item(id: $0) }) { item in
+                    ForEach(items) { item in
                         chip(item.title, tone: 3, state: .seen) {
                             withAnimation(.smooth(duration: 0.7)) { selected = item.id }
                         }

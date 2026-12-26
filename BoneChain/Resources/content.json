@@ -1599,6 +1599,618 @@
   ]
  },
  {
+  "id": "an1",
+  "kind": "card",
+  "group": "an",
+  "title": "해부학적 자세",
+  "slots": [
+   "똑바로 서서 앞을 보고, 팔은 몸 옆에 내리고 손바닥은 앞으로"
+  ],
+  "whys": [
+   "누워 있는 환자도 이 자세를 기준으로 위아래와 안팎을 말한다"
+  ],
+  "isMine": false,
+  "titleEn": "Anatomical position",
+  "slotsEn": [
+   "Standing upright, facing forward, arms at the sides, palms forward"
+  ]
+ },
+ {
+  "id": "an2",
+  "kind": "card",
+  "group": "an",
+  "title": "시상면, 관상면, 횡단면",
+  "slots": [
+   "시상면은 좌우로, 관상면은 앞뒤로, 횡단면은 위아래로 나눈다"
+  ],
+  "whys": [
+   "CT와 MRI 영상을 말할 때 그대로 쓴다"
+  ],
+  "isMine": false,
+  "titleEn": "Sagittal, coronal (frontal) and transverse planes",
+  "slotsEn": [
+   "Sagittal: left and right. Coronal: front and back. Transverse: upper and lower"
+  ]
+ },
+ {
+  "id": "an3",
+  "kind": "card",
+  "group": "an",
+  "title": "몸쪽과 먼쪽(근위와 원위)",
+  "slots": [
+   "몸통에 가까운 쪽이 몸쪽, 먼 쪽이 먼쪽"
+  ],
+  "whys": [
+   "팔다리에서 쓰는 말이다. 팔꿈치는 손목보다 몸쪽에 있다"
+  ],
+  "isMine": false,
+  "titleEn": "Proximal and distal",
+  "slotsEn": [
+   "Proximal: nearer the trunk. Distal: farther from the trunk"
+  ]
+ },
+ {
+  "id": "an4",
+  "kind": "card",
+  "group": "an",
+  "title": "피가 심장의 방과 판막을 지나는 순서",
+  "slots": [
+   "오른심방 → 삼첨판 → 오른심실 → 폐동맥판 → 폐 → 왼심방 → 승모판 → 왼심실 → 대동맥판"
+  ],
+  "whys": [
+   "오른쪽은 폐로, 왼쪽은 온몸으로 보낸다"
+  ],
+  "isMine": false,
+  "titleEn": "Blood flow through the heart",
+  "slotsEn": [
+   "Right atrium, tricuspid valve, right ventricle, pulmonary valve, lungs, left atrium, mitral valve, left ventricle, aortic valve"
+  ]
+ },
+ {
+  "id": "an5",
+  "kind": "card",
+  "group": "an",
+  "title": "왼관상동맥이 갈라지는 두 가지",
+  "slots": [
+   "앞심실사이가지(좌전하행지)와 휘돌이가지(회선지)"
+  ],
+  "whys": [
+   "앞심실사이가지는 왼심실 앞벽을 먹여 살려, 막히면 앞벽 심근경색이 온다"
+  ],
+  "isMine": false,
+  "titleEn": "Branches of the left coronary artery",
+  "slotsEn": [
+   "Left anterior descending (LAD) and circumflex arteries"
+  ]
+ },
+ {
+  "id": "an6",
+  "kind": "card",
+  "group": "an",
+  "title": "오른주기관지가 왼쪽과 다른 점",
+  "slots": [
+   "더 굵고 짧고 곧게 내려간다"
+  ],
+  "whys": [
+   "그래서 잘못 삼킨 것이 오른쪽 폐로 들어가기 쉽다"
+  ],
+  "isMine": false,
+  "titleEn": "Right main bronchus",
+  "slotsEn": [
+   "Wider, shorter and more vertical than the left"
+  ]
+ },
+ {
+  "id": "an7",
+  "kind": "card",
+  "group": "an",
+  "title": "작은창자의 세 부분, 위에서부터",
+  "slots": [
+   "샘창자(십이지장) → 빈창자(공장) → 돌창자(회장)"
+  ],
+  "whys": [
+   "쓸개즙과 이자액은 샘창자로 들어온다"
+  ],
+  "isMine": false,
+  "titleEn": "Parts of the small intestine",
+  "slotsEn": [
+   "Duodenum, jejunum, ileum"
+  ]
+ },
+ {
+  "id": "an8",
+  "kind": "card",
+  "group": "an",
+  "title": "척추뼈의 수: 목, 등, 허리",
+  "slots": [
+   "목뼈 7개, 등뼈 12개, 허리뼈 5개"
+  ],
+  "whys": [
+   "등뼈 12개에는 갈비뼈 12쌍이 하나씩 붙는다"
+  ],
+  "isMine": false,
+  "titleEn": "Number of vertebrae",
+  "slotsEn": [
+   "7 cervical, 12 thoracic, 5 lumbar"
+  ]
+ },
+ {
+  "id": "an9",
+  "kind": "card",
+  "group": "an",
+  "title": "얼굴의 감각과 표정을 맡는 뇌신경",
+  "slots": [
+   "감각은 5번 삼차신경, 표정은 7번 얼굴신경"
+  ],
+  "whys": [
+   "얼굴신경이 마비되면 감각은 남고 표정이 처진다"
+  ],
+  "isMine": false,
+  "titleEn": "Cranial nerves of the face",
+  "slotsEn": [
+   "Sensation: trigeminal nerve (CN V). Expression: facial nerve (CN VII)"
+  ]
+ },
+ {
+  "id": "an10",
+  "kind": "card",
+  "group": "an",
+  "title": "소변이 지나가는 길",
+  "slots": [
+   "콩팥 → 요관 → 방광 → 요도"
+  ],
+  "whys": [
+   "여성은 요도가 짧아 세균이 방광까지 올라가기 쉽다"
+  ],
+  "isMine": false,
+  "titleEn": "Urinary tract",
+  "slotsEn": [
+   "Kidney, ureter, bladder, urethra"
+  ]
+ },
+ {
+  "id": "an11",
+  "kind": "card",
+  "group": "an",
+  "title": "뇌와 척수를 싸는 세 막, 바깥부터",
+  "slots": [
+   "경질막(경막) → 거미막(지주막) → 연질막(연막)"
+  ],
+  "whys": [
+   "뇌척수액은 거미막과 연질막 사이를 흐른다"
+  ],
+  "isMine": false,
+  "titleEn": "Meninges, from the outside in",
+  "slotsEn": [
+   "Dura mater, arachnoid mater, pia mater"
+  ]
+ },
+ {
+  "id": "an12",
+  "kind": "card",
+  "group": "an",
+  "title": "힘줄과 인대",
+  "slots": [
+   "힘줄은 근육을 뼈에, 인대는 뼈를 뼈에 잇는다"
+  ],
+  "whys": [
+   "아킬레스힘줄은 종아리근육을 발꿈치뼈에 잇는다"
+  ],
+  "isMine": false,
+  "titleEn": "Tendon and ligament",
+  "slotsEn": [
+   "Tendon: muscle to bone. Ligament: bone to bone"
+  ]
+ },
+ {
+  "id": "py1",
+  "kind": "card",
+  "group": "py",
+  "title": "심박출량을 정하는 두 가지",
+  "slots": [
+   "심박수 × 일회박출량. 성인이 쉴 때 약 4~8 L/분"
+  ],
+  "whys": [
+   "피를 잃어 일회박출량이 줄면 심박수가 올라 메운다. 출혈 초기에 빈맥이 오는 이유다"
+  ],
+  "isMine": false,
+  "titleEn": "Cardiac output (CO)",
+  "slotsEn": [
+   "Heart rate × stroke volume, about 4 to 8 L/min at rest"
+  ]
+ },
+ {
+  "id": "py2",
+  "kind": "card",
+  "group": "py",
+  "title": "심장의 전기 자극이 지나는 순서",
+  "slots": [
+   "굴심방결절(동방결절) → 방실결절 → 히스다발 → 다발갈래 → 푸르킨예섬유"
+  ],
+  "whys": [
+   "방실결절에서 잠깐 늦어져 심방이 먼저 짜고 심실이 채워진다"
+  ],
+  "isMine": false,
+  "titleEn": "Cardiac conduction system",
+  "slotsEn": [
+   "SA node, AV node, bundle of His, bundle branches, Purkinje fibers"
+  ]
+ },
+ {
+  "id": "py3",
+  "kind": "card",
+  "group": "py",
+  "title": "혈압이 떨어지면 콩팥이 내보내는 것과 그 결과",
+  "slots": [
+   "레닌 → 안지오텐신 II → 혈관 수축과 알도스테론 분비 → 나트륨과 물을 붙잡아 혈압이 오른다"
+  ],
+  "whys": [
+   "ACE 억제제는 이 길의 가운데를 막아 혈압을 낮춘다"
+  ],
+  "isMine": false,
+  "titleEn": "Renin-angiotensin-aldosterone system (RAAS)",
+  "slotsEn": [
+   "Renin, angiotensin II, vasoconstriction and aldosterone, sodium and water retention"
+  ]
+ },
+ {
+  "id": "py4",
+  "kind": "card",
+  "group": "py",
+  "title": "항이뇨호르몬(ADH)이 하는 일",
+  "slots": [
+   "콩팥에서 물을 다시 흡수하게 한다. 소변이 줄고 진해진다"
+  ],
+  "whys": [
+   "모자라면 묽은 소변이 쏟아지는 요붕증이 된다"
+  ],
+  "isMine": false,
+  "titleEn": "Antidiuretic hormone (ADH)",
+  "slotsEn": [
+   "Water reabsorption in the kidney, less and more concentrated urine"
+  ]
+ },
+ {
+  "id": "py5",
+  "kind": "card",
+  "group": "py",
+  "title": "인슐린과 글루카곤",
+  "slots": [
+   "인슐린은 혈당을 낮추고, 글루카곤은 혈당을 올린다"
+  ],
+  "whys": [
+   "인슐린은 당을 세포 안으로 넣고, 글루카곤은 간에 저장한 당을 풀어낸다"
+  ],
+  "isMine": false,
+  "titleEn": "Insulin and glucagon",
+  "slotsEn": [
+   "Insulin lowers blood glucose, glucagon raises it"
+  ]
+ },
+ {
+  "id": "py6",
+  "kind": "card",
+  "group": "py",
+  "title": "교감신경이 켜지면: 심박수, 기관지, 동공, 장운동",
+  "slots": [
+   "심박수 증가, 기관지 확장, 동공 커짐, 장운동 감소"
+  ],
+  "whys": [
+   "싸우거나 달아날 준비다. 부교감신경은 반대로 쉬고 소화하게 한다"
+  ],
+  "isMine": false,
+  "titleEn": "Sympathetic nervous system",
+  "slotsEn": [
+   "Faster heart rate, bronchodilation, pupil dilation (mydriasis), slower peristalsis"
+  ]
+ },
+ {
+  "id": "py7",
+  "kind": "card",
+  "group": "py",
+  "title": "적혈구가 조직에 산소를 더 잘 내놓게 하는 것",
+  "slots": [
+   "체온 상승, 이산화탄소 증가, 산증"
+  ],
+  "whys": [
+   "일을 많이 하는 조직일수록 이렇게 된다. 산소해리곡선이 오른쪽으로 움직인다고 말한다"
+  ],
+  "isMine": false,
+  "titleEn": "Right shift of the oxygen dissociation curve",
+  "slotsEn": [
+   "Higher temperature, higher CO₂, acidosis"
+  ]
+ },
+ {
+  "id": "py8",
+  "kind": "card",
+  "group": "py",
+  "title": "폐포에서 산소와 이산화탄소가 자리를 바꾸는 원리",
+  "slots": [
+   "확산. 농도(분압)가 높은 쪽에서 낮은 쪽으로 간다"
+  ],
+  "whys": [
+   "폐포벽이 두꺼워지거나 물이 차면 확산이 느려져 저산소증이 온다"
+  ],
+  "isMine": false,
+  "titleEn": "Gas exchange in the alveoli",
+  "slotsEn": [
+   "Diffusion, from high to low partial pressure"
+  ]
+ },
+ {
+  "id": "py9",
+  "kind": "card",
+  "group": "py",
+  "title": "콩팥이 소변을 만드는 세 단계",
+  "slots": [
+   "여과 → 재흡수 → 분비"
+  ],
+  "whys": [
+   "토리(사구체)에서 거르고, 세관에서 필요한 것을 되찾고 버릴 것을 더 내보낸다"
+  ],
+  "isMine": false,
+  "titleEn": "Urine formation",
+  "slotsEn": [
+   "Glomerular filtration, tubular reabsorption, tubular secretion"
+  ]
+ },
+ {
+  "id": "py10",
+  "kind": "card",
+  "group": "py",
+  "title": "음성 되먹임",
+  "slots": [
+   "변화가 생기면 반대로 움직여 처음으로 되돌리는 조절"
+  ],
+  "whys": [
+   "갑상샘호르몬이 늘면 갑상샘자극호르몬이 줄어드는 것이 예다"
+  ],
+  "isMine": false,
+  "titleEn": "Negative feedback",
+  "slotsEn": [
+   "A response that reverses the change and restores balance"
+  ]
+ },
+ {
+  "id": "py11",
+  "kind": "card",
+  "group": "py",
+  "title": "부갑상샘호르몬(PTH)과 혈액 칼슘",
+  "slots": [
+   "혈액 칼슘을 올린다. 뼈에서 꺼내고 콩팥에서 되찾는다"
+  ],
+  "whys": [
+   "갑상샘 수술 때 부갑상샘이 다치면 칼슘이 떨어져 테타니가 온다"
+  ],
+  "isMine": false,
+  "titleEn": "Parathyroid hormone (PTH)",
+  "slotsEn": [
+   "Raises blood calcium by bone resorption and renal reabsorption"
+  ]
+ },
+ {
+  "id": "py12",
+  "kind": "card",
+  "group": "py",
+  "title": "피가 멎는 순서",
+  "slots": [
+   "혈관 수축 → 혈소판 마개 → 응고(섬유소 그물)"
+  ],
+  "whys": [
+   "아스피린은 혈소판 마개를, 와파린은 응고를 방해한다"
+  ],
+  "isMine": false,
+  "titleEn": "Hemostasis",
+  "slotsEn": [
+   "Vasoconstriction, platelet plug, coagulation (fibrin mesh)"
+  ]
+ },
+ {
+  "id": "pt1",
+  "kind": "card",
+  "group": "pt",
+  "title": "급성 염증의 다섯 징후",
+  "slots": [
+   "발적, 열감, 부종, 통증, 기능 상실"
+  ],
+  "whys": [
+   "혈관이 넓어져 붉고 뜨거워지고, 혈관벽이 새서 붓고 아프다"
+  ],
+  "isMine": false,
+  "titleEn": "Cardinal signs of inflammation",
+  "slotsEn": [
+   "Redness, heat, swelling, pain, loss of function"
+  ]
+ },
+ {
+  "id": "pt2",
+  "kind": "card",
+  "group": "pt",
+  "title": "허혈과 경색",
+  "slots": [
+   "허혈은 피가 모자란 상태, 경색은 그래서 조직이 죽은 것"
+  ],
+  "whys": [
+   "허혈일 때 피를 다시 통하게 하면 살릴 수 있어 시간을 다툰다"
+  ],
+  "isMine": false,
+  "titleEn": "Ischemia and infarction",
+  "slotsEn": [
+   "Ischemia: reduced blood supply. Infarction: tissue death from ischemia"
+  ]
+ },
+ {
+  "id": "pt3",
+  "kind": "card",
+  "group": "pt",
+  "title": "괴사와 세포자멸사",
+  "slots": [
+   "괴사는 다쳐서 터져 죽고 염증을 일으킨다. 세포자멸사는 정해진 대로 조용히 사라진다"
+  ],
+  "whys": [
+   "세포자멸사는 정상에서도 늘 일어난다"
+  ],
+  "isMine": false,
+  "titleEn": "Necrosis and apoptosis",
+  "slotsEn": [
+   "Necrosis: injury, with inflammation. Apoptosis: programmed cell death, without inflammation"
+  ]
+ },
+ {
+  "id": "pt4",
+  "kind": "card",
+  "group": "pt",
+  "title": "위축, 비대, 증식, 화생",
+  "slots": [
+   "위축은 작아짐, 비대는 세포가 커짐, 증식은 세포 수가 늘어남, 화생은 다른 종류의 세포로 바뀜"
+  ],
+  "whys": [
+   "세포가 바뀐 환경에 적응하는 방법이다. 고혈압이 오래되면 심장근육이 비대해진다"
+  ],
+  "isMine": false,
+  "titleEn": "Atrophy, hypertrophy, hyperplasia, metaplasia",
+  "slotsEn": [
+   "Smaller, larger cells, more cells, a different cell type"
+  ]
+ },
+ {
+  "id": "pt5",
+  "kind": "card",
+  "group": "pt",
+  "title": "양성 종양과 악성 종양",
+  "slots": [
+   "양성은 천천히 자라고 경계가 뚜렷하며 퍼지지 않는다. 악성은 주변을 파고들고 전이한다"
+  ],
+  "whys": [
+   "전이는 악성을 가르는 가장 확실한 특징이다"
+  ],
+  "isMine": false,
+  "titleEn": "Benign and malignant tumors",
+  "slotsEn": [
+   "Benign: slow, well defined, no metastasis. Malignant: invasive, metastasizes"
+  ]
+ },
+ {
+  "id": "pt6",
+  "kind": "card",
+  "group": "pt",
+  "title": "부종이 생기는 네 가지 이유",
+  "slots": [
+   "모세혈관 압력 상승, 혈장 알부민 감소, 혈관 투과성 증가, 림프 막힘"
+  ],
+  "whys": [
+   "차례로 심부전, 간경화, 염증, 림프절 절제 뒤가 대표다"
+  ],
+  "isMine": false,
+  "titleEn": "Causes of edema",
+  "slotsEn": [
+   "Raised hydrostatic pressure, low oncotic pressure, increased permeability, lymphatic obstruction"
+  ]
+ },
+ {
+  "id": "pt7",
+  "kind": "card",
+  "group": "pt",
+  "title": "혈전이 생기는 세 조건(피르호 삼징)",
+  "slots": [
+   "혈류 정체, 혈관 안쪽 벽 손상, 과응고"
+  ],
+  "whys": [
+   "수술 뒤 일찍 걷게 하는 것은 혈류 정체를 막으려는 것이다"
+  ],
+  "isMine": false,
+  "titleEn": "Virchow triad",
+  "slotsEn": [
+   "Venous stasis, endothelial injury, hypercoagulability"
+  ]
+ },
+ {
+  "id": "pt8",
+  "kind": "card",
+  "group": "pt",
+  "title": "혈전과 색전",
+  "slots": [
+   "혈전은 그 자리에서 굳은 핏덩이, 색전은 떠다니다 다른 혈관을 막은 것"
+  ],
+  "whys": [
+   "다리의 혈전이 떨어져 나가 폐동맥을 막으면 폐색전증이다"
+  ],
+  "isMine": false,
+  "titleEn": "Thrombus and embolus",
+  "slotsEn": [
+   "Thrombus: a clot where it formed. Embolus: material carried to block another vessel"
+  ]
+ },
+ {
+  "id": "pt9",
+  "kind": "card",
+  "group": "pt",
+  "title": "쇼크의 네 종류",
+  "slots": [
+   "저혈량, 심장성, 분포성, 폐쇄성"
+  ],
+  "whys": [
+   "차례로 피가 모자람, 펌프 고장, 혈관이 넓어짐(패혈증, 아나필락시스), 길이 막힘(긴장기흉, 심장눌림증)"
+  ],
+  "isMine": false,
+  "titleEn": "Types of shock",
+  "slotsEn": [
+   "Hypovolemic, cardiogenic, distributive, obstructive"
+  ]
+ },
+ {
+  "id": "pt10",
+  "kind": "card",
+  "group": "pt",
+  "title": "과민반응 1형부터 4형까지의 예",
+  "slots": [
+   "1형 아나필락시스, 2형 혈액형이 안 맞는 수혈, 3형 혈청병, 4형 접촉피부염"
+  ],
+  "whys": [
+   "1~3형은 항체가, 4형은 T세포가 일으킨다. 4형은 이틀쯤 늦게 나타나 결핵 피부반응을 48~72시간 뒤에 읽는다"
+  ],
+  "isMine": false,
+  "titleEn": "Hypersensitivity types I to IV",
+  "slotsEn": [
+   "I anaphylaxis, II ABO-incompatible transfusion, III serum sickness, IV contact dermatitis"
+  ]
+ },
+ {
+  "id": "pt11",
+  "kind": "card",
+  "group": "pt",
+  "title": "죽상경화가 진행하는 순서",
+  "slots": [
+   "혈관 안쪽 벽 손상 → 지질이 쌓임 → 죽상판 → 판이 터지고 혈전이 막음"
+  ],
+  "whys": [
+   "판이 터지는 순간이 심근경색과 뇌경색의 시작이다"
+  ],
+  "isMine": false,
+  "titleEn": "Atherosclerosis",
+  "slotsEn": [
+   "Endothelial injury, lipid accumulation, atherosclerotic plaque, plaque rupture and thrombosis"
+  ]
+ },
+ {
+  "id": "pt12",
+  "kind": "card",
+  "group": "pt",
+  "title": "상처가 낫는 네 단계",
+  "slots": [
+   "지혈 → 염증 → 증식 → 성숙"
+  ],
+  "whys": [
+   "처음 며칠의 붉고 부은 염증기는 낫는 과정의 일부다"
+  ],
+  "isMine": false,
+  "titleEn": "Phases of wound healing",
+  "slotsEn": [
+   "Hemostasis, inflammation, proliferation, maturation (remodeling)"
+  ]
+ },
+ {
   "id": "t1",
   "kind": "card",
   "group": "t",

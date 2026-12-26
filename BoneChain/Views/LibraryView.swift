@@ -24,7 +24,7 @@ struct LibraryView: View {
 
     private var results: [StudyItem] {
         let needle = query.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        return store.allItems.filter { item in
+        return store.activeItems.filter { item in
             guard needle.isEmpty || item.searchText.contains(needle) else { return false }
             switch filter {
             case .all: return true

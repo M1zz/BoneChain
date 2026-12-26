@@ -5,18 +5,29 @@ struct DeckView: View {
     @Environment(Store.self) private var store
     @Environment(Router.self) private var router
     @AppStorage(Preference.showsOriginal) private var showsOriginal = true
-    let deck: CardDeck
+    let subject: Subject
+    /// The part being shown, where a subject has several.
+    @State private var deck: CardDeck?
     @State private var chosen: Set<String> = []
 
     var body: some View {
-        let cards = store.cards(in: deck)
+        let decks = subject.decks.filter { store.isOn($0) }
+        let shown = deck ?? decks.first ?? subject.decks[0]
+        let cards = store.cards(in: shown)
+        let isAllChosen = cards.allSatisfy { chosen.contains($0.id) }
 
         VStack(spacing: 10) {
+            if decks.count > 1 {
+                Switcher(options: decks.map { ($0, $0.title) }, selection: Binding(get: { shown }, set: { deck = $0 }))
+            }
             PagedRows(items: cards, rowHeight: 92) { card in
                 row(card)
             }
+            // Each part starts from its first page.
+            .id(shown)
             Button {
-                router.study(cards.map(\.id).filter { chosen.contains($0) })
+                // Cards may be chosen from several parts at once.
+                router.study(decks.flatMap { store.cards(in: $0) }.map(\.id).filter { chosen.contains($0) })
             } label: {
                 Text(chosen.isEmpty ? String(localized: "외울 카드를 고르세요") : String(localized: "고른 \(chosen.count)개 외우기"))
                     .frame(maxWidth: .infinity)
@@ -27,12 +38,13 @@ struct DeckView: View {
         .padding(.horizontal, 16)
         .padding(.bottom, 8)
         .background(Theme.background)
-        .navigationTitle(deck.title)
+        .navigationTitle(subject.title)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                Button(chosen.count == cards.count ? "모두 빼기" : "모두 고르기") {
-                    chosen = chosen.count == cards.count ? [] : Set(cards.map(\.id))
+                Button(isAllChosen ? "모두 빼기" : "모두 고르기") {
+                    let ids = cards.map(\.id)
+                    if isAllChosen { chosen.subtract(ids) } else { chosen.formUnion(ids) }
                 }
             }
         }

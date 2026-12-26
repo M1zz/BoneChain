@@ -28,7 +28,8 @@ The medical content, including the English terms, is an unreviewed draft. Have i
 ## 화면 구성 (스크롤 없음)
 
 - 스크롤 뷰를 쓰지 않는다. 긴 목록은 `PagedRows` · `PageBar` 로 쪽을 넘기고, 사슬은 `ChainRows` 가 한 칸만 펼친다.
-- 홈은 `몸으로 외우기`(뼈대 → 부위 확대 → 사슬을 고르면 그 뼈에 핀과 이름) 와 `과목으로 외우기`(카드 묶음 12개) 둘이다.
+- 홈은 `몸으로 외우기`(뼈대 → 부위 확대 → 사슬을 고르면 그 뼈에 핀과 이름) 와 `과목으로 외우기`(과목 12칸) 둘이다. 의학용어 칸은 해부학 · 생리학 · 병리학 · 어근·약어 네 묶음이다.
+- `공부할 과목`(`SubjectPicker`)에서 끈 묶음은 목록 · 관계 · 찾아보기 · 복습에서 빠지고 기록은 남는다. 사슬은 질환이라 병리학을 따르고, 몸 지도는 해부학이나 병리학이 켜져 있으면 보인다(`Store.activeItems`, `showsBody`).
 - 핀 위치는 `content.json` 의 `pin`(뼈대 그림 좌표)이고, 그리는 것은 `SkeletonView` 하나다.
 
 ## 내장 그림

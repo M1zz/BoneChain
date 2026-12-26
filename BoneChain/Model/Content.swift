@@ -25,7 +25,8 @@ enum BodyRegion: String, CaseIterable, Identifiable, Codable {
 enum CardDeck: String, CaseIterable, Identifiable, Codable {
     case fundamentals = "fn", adult = "ad", maternity = "mt", pediatric = "pd"
     case psychiatric = "ps", community = "cm", management = "mg", pharmacology = "ph"
-    case numbers = "n", pairs = "d", order = "s", terms = "t"
+    case numbers = "n", pairs = "d", order = "s"
+    case anatomy = "an", physiology = "py", pathology = "pt", terms = "t"
 
     var id: String { rawValue }
 
@@ -42,7 +43,10 @@ enum CardDeck: String, CaseIterable, Identifiable, Codable {
         case .numbers: return String(localized: "숫자")
         case .pairs: return String(localized: "구분")
         case .order: return String(localized: "순서")
-        case .terms: return String(localized: "용어")
+        case .anatomy: return String(localized: "해부학")
+        case .physiology: return String(localized: "생리학")
+        case .pathology: return String(localized: "병리학")
+        case .terms: return String(localized: "어근·약어")
         }
     }
 
@@ -59,9 +63,25 @@ enum CardDeck: String, CaseIterable, Identifiable, Codable {
         case .numbers: return String(localized: "정상범위와 이상 증상")
         case .pairs: return String(localized: "헷갈리는 짝을 나란히")
         case .order: return String(localized: "먼저 할 일과 나중 할 일")
+        case .anatomy: return String(localized: "몸의 구조와 이름")
+        case .physiology: return String(localized: "몸이 일하는 방식")
+        case .pathology: return String(localized: "병이 생기는 과정")
         case .terms: return String(localized: "어근과 약어")
         }
     }
+}
+
+/// A tile on the subjects page: one deck, or the decks that are taught together under one name.
+struct Subject: Identifiable, Hashable {
+    let decks: [CardDeck]
+
+    var id: CardDeck { decks[0] }
+    var title: String { self == .medicalTerms ? String(localized: "의학용어") : decks[0].title }
+
+    /// In the order they are taught.
+    static let medicalTerms = Subject(decks: [.anatomy, .physiology, .pathology, .terms])
+    /// Medical terms come first, because everything else is built on them.
+    static let all = [medicalTerms] + CardDeck.allCases.filter { !medicalTerms.decks.contains($0) }.map { Subject(decks: [$0]) }
 }
 
 /// A chain (bone → muscle → organ → symptom → care) or a single flashcard.

@@ -61,6 +61,16 @@
         }
       }
     },
+    "%@, %lld곳 중 %lld곳 외움": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %3$lld of %2$lld places memorized"
+          }
+        }
+      }
+    },
     "%@, 사슬 %lld개 중 %lld개 시작": {
       "localizations": {
         "en": {
@@ -151,6 +161,16 @@
         }
       }
     },
+    "간호 교재 보기(OpenStax)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open nursing textbooks (OpenStax)"
+          }
+        }
+      }
+    },
     "간호관리": {
       "localizations": {
         "en": {
@@ -197,6 +217,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pelvis"
+          }
+        }
+      }
+    },
+    "공부할 과목": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subjects to study"
+          }
+        }
+      }
+    },
+    "공부할 과목 고르기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose subjects"
+          }
+        }
+      }
+    },
+    "공부할 과목 고르기 · %lld개 꺼짐": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose subjects · %lld off"
           }
         }
       }
@@ -347,6 +397,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fundamentals"
+          }
+        }
+      }
+    },
+    "끈 과목은 목록과 복습에서 빠지고, 기록은 남아 다시 켜면 이어집니다. 병리학을 끄면 몸 지도에서 질환과 증상이 빠집니다.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subjects you turn off leave the lists and reviews. Your progress is kept for when you turn them back on. Turning off Pathology removes diseases and symptoms from the body map."
           }
         }
       }
@@ -631,6 +691,36 @@
         }
       }
     },
+    "모두 빼기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deselect All"
+          }
+        }
+      }
+    },
+    "모두 켜기": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn all on"
+          }
+        }
+      }
+    },
+    "모성간호": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maternity"
+          }
+        }
+      }
+    },
     "목록으로 보기": {
       "localizations": {
         "en": {
@@ -651,32 +741,32 @@
         }
       }
     },
-    "모두 빼기": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deselect All"
-          }
-        }
-      }
-    },
-    "모성간호": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Maternity"
-          }
-        }
-      }
-    },
     "몸 어디에서, 왜 생기고, 무엇부터 할까요? 먼저 짐작해 보세요.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Where in the body, why does it happen, and what comes first? Take a guess."
+          }
+        }
+      }
+    },
+    "몸의 구조와 이름": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Structures and their names"
+          }
+        }
+      }
+    },
+    "몸이 일하는 방식": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How the body works"
           }
         }
       }
@@ -697,6 +787,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Development and childhood illness"
+          }
+        }
+      }
+    },
+    "병리학": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pathology"
+          }
+        }
+      }
+    },
+    "병이 생기는 과정": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How disease develops"
           }
         }
       }
@@ -821,6 +931,16 @@
         }
       }
     },
+    "생리학": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Physiology"
+          }
+        }
+      }
+    },
     "설정": {
       "localizations": {
         "en": {
@@ -907,6 +1027,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pharmacology"
+          }
+        }
+      }
+    },
+    "어근·약어": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Word roots"
           }
         }
       }
@@ -1001,6 +1131,16 @@
         }
       }
     },
+    "완료": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
     "왜 %@에서 이어지나요? (선택)": {
       "localizations": {
         "en": {
@@ -1041,12 +1181,12 @@
         }
       }
     },
-    "용어": {
+    "외웠음": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Terms"
+            "value": "Memorized"
           }
         }
       }
@@ -1097,6 +1237,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Communication and psychotropics"
+          }
+        }
+      }
+    },
+    "의학용어": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medical terms"
           }
         }
       }
@@ -1441,6 +1591,16 @@
         }
       }
     },
+    "해부학": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anatomy"
+          }
+        }
+      }
+    },
     "헷갈리는 짝을 나란히": {
       "localizations": {
         "en": {
@@ -1477,26 +1637,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chest"
-          }
-        }
-      }
-    },
-    "외웠음": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Memorized"
-          }
-        }
-      }
-    },
-    "간호 교재 보기(OpenStax)": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Open nursing textbooks (OpenStax)"
           }
         }
       }

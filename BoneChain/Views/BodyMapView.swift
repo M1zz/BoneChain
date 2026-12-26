@@ -276,6 +276,10 @@ struct BodyMapView: View {
     private func label(for region: BodyRegion) -> some View {
         let chains = store.chains(in: region)
         let started = chains.filter { store.isStarted($0) }.count
+        // Without the diseases, what there is to learn is the places themselves.
+        let spots = store.maps.first { $0.region == region }?.spots ?? []
+        let done = chains.isEmpty ? spots.filter { store.known.contains($0.id) }.count : started
+        let total = chains.isEmpty ? spots.count : chains.count
 
         return Button {
             open(region)
@@ -283,7 +287,7 @@ struct BodyMapView: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text(region.title)
                     .font(.body.weight(.heavy))
-                Text(verbatim: "\(started) / \(chains.count)")
+                Text(verbatim: "\(done) / \(total)")
                     .font(.body.weight(.semibold).monospacedDigit())
             }
             .lineLimit(1)
@@ -296,7 +300,8 @@ struct BodyMapView: View {
         }
         .buttonStyle(.plain)
         .hoverEffect(.highlight)
-        .accessibilityLabel("\(region.title), 사슬 \(chains.count)개 중 \(started)개 시작")
+        .accessibilityLabel(chains.isEmpty ? String(localized: "\(region.title), \(total)곳 중 \(done)곳 외움")
+                            : String(localized: "\(region.title), 사슬 \(total)개 중 \(done)개 시작"))
         .accessibilityHint("크게 보기")
     }
 }

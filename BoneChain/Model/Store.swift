@@ -37,6 +37,8 @@ final class Store {
     private(set) var visited: Set<String> = []
     /// Places the learner knows: marked by hand, or on the way of a chain recalled without a mistake.
     private(set) var known: Set<String> = []
+    /// Decks the learner turned off, by raw value. Kept as what is off, so a deck added later starts on.
+    private(set) var hiddenDecks: Set<String> = []
     private(set) var today = Day.string()
 
     @ObservationIgnored private let fileURL: URL?
@@ -51,6 +53,8 @@ final class Store {
         var visited: Set<String>?
         /// Absent in files saved before places could be marked.
         var known: Set<String>?
+        /// Absent in files saved before decks could be turned off.
+        var hiddenDecks: Set<String>?
     }
 
     /// - Parameters:
@@ -65,6 +69,7 @@ final class Store {
             reviews = saved.reviews
             mine = saved.mine
             visited = saved.visited ?? []
+            hiddenDecks = saved.hiddenDecks ?? []
             known = saved.known ?? Set(saved.reviews.filter { $0.value.missed.isEmpty }.keys.flatMap { places(of: $0) })
         }
         if let folder = pictureFolder,
@@ -94,7 +99,7 @@ final class Store {
 
     private func save() {
         guard let fileURL else { return }
-        if let data = try? JSONEncoder().encode(Saved(reviews: reviews, mine: mine, visited: visited, known: known)) {
+        if let data = try? JSONEncoder().encode(Saved(reviews: reviews, mine: mine, visited: visited, known: known, hiddenDecks: hiddenDecks)) {
             try? data.write(to: fileURL, options: .atomic)
         }
     }
@@ -108,11 +113,41 @@ final class Store {
     }
 
     func chains(in region: BodyRegion) -> [StudyItem] {
-        allItems.filter { $0.region == region }
+        activeItems.filter { $0.region == region }
     }
 
     func cards(in deck: CardDeck) -> [StudyItem] {
         allItems.filter { $0.deck == deck }
+    }
+
+    // MARK: - Decks in use
+
+    func isOn(_ deck: CardDeck) -> Bool { !hiddenDecks.contains(deck.rawValue) }
+
+    /// A built-in chain is about a disease, so it goes with pathology. The learner's own chains always stay.
+    func isOn(_ item: StudyItem) -> Bool {
+        item.isMine || isOn(item.deck ?? .pathology)
+    }
+
+    /// The body is anatomy with the diseases on it, so it stays while either is on.
+    var showsBody: Bool { isOn(.anatomy) || isOn(.pathology) }
+
+    /// What the learner chose to study. Reviews of the rest are kept and come back with the deck.
+    var activeItems: [StudyItem] { allItems.filter { isOn($0) } }
+
+    /// A relation compares its items, so it shows only when all of them do.
+    var activeRelations: [Relation] {
+        let ids = Set(activeItems.map(\.id))
+        return relations.filter { $0.members.allSatisfy { ids.contains($0.id) } }
+    }
+
+    /// Turns decks on or off. The last one stays on, so there is always something to study.
+    func set(_ decks: [CardDeck], isOn: Bool) {
+        let names = Set(decks.map(\.rawValue))
+        let hidden = isOn ? hiddenDecks.subtracting(names) : hiddenDecks.union(names)
+        guard CardDeck.allCases.contains(where: { !hidden.contains($0.rawValue) }) else { return }
+        hiddenDecks = hidden
+        save()
     }
 
     func review(for item: StudyItem) -> ReviewState? { reviews[item.id] }
@@ -128,7 +163,7 @@ final class Store {
         !(reviews[item.id]?.missed.isEmpty ?? true)
     }
 
-    var dueCount: Int { allItems.filter { isDue($0) }.count }
+    var dueCount: Int { activeItems.filter { isDue($0) }.count }
 
     func refreshDay() {
         let now = Day.string()
@@ -299,7 +334,7 @@ final class Store {
 
     func rootLinks(for item: StudyItem) -> [RootLink] {
         let own = item.originalWords
-        let others = allItems.filter { $0.id != item.id }.map { ($0, $0.originalWords) }
+        let others = activeItems.filter { $0.id != item.id }.map { ($0, $0.originalWords) }
         return roots.compactMap { root in
             let words = root.words(in: own)
             guard !words.isEmpty else { return nil }
@@ -309,7 +344,7 @@ final class Store {
     }
 
     func relations(for item: StudyItem) -> [Relation] {
-        relations.filter { $0.members.contains { $0.id == item.id } }
+        activeRelations.filter { $0.members.contains { $0.id == item.id } }
     }
 
     // MARK: - Sessions
@@ -324,7 +359,7 @@ final class Store {
 
     /// The reviews that are due, oldest first, up to what one sitting can take.
     func dueSession() -> [String] {
-        allItems.filter { isDue($0) }
+        activeItems.filter { isDue($0) }
             .sorted { (reviews[$0.id]?.due ?? "") < (reviews[$1.id]?.due ?? "") }
             .prefix(20)
             .shuffled()
@@ -373,7 +408,7 @@ final class Store {
 
     func reviewCount(onDayOffset offset: Int) -> Int {
         let day = Day.string(offset: offset)
-        return reviews.values.filter { $0.due == day }.count
+        return activeItems.filter { reviews[$0.id]?.due == day }.count
     }
 
     // MARK: - Own chains

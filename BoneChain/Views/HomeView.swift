@@ -8,7 +8,7 @@ struct HomeView: View {
 
     private enum Route: Hashable {
         case library
-        case deck(CardDeck)
+        case subject(Subject)
     }
 
     @Environment(Store.self) private var store
@@ -26,6 +26,7 @@ struct HomeView: View {
     @State private var showsList = false
     @State private var confirmReset = false
     @State private var showsNotice = false
+    @State private var choosesSubjects = false
     @State private var path = NavigationPath()
 
     var body: some View {
@@ -35,8 +36,7 @@ struct HomeView: View {
 
                 VStack(spacing: 12) {
                     HStack(spacing: 4) {
-                        Switcher(options: [(Mode.body, String(localized: "몸")), (Mode.relations, String(localized: "관계")), (Mode.subjects, String(localized: "과목"))],
-                                 selection: $mode)
+                        Switcher(options: modes, selection: Binding(get: { shownMode }, set: { mode = $0 }))
                         NavigationLink(value: Route.library) {
                             corner("찾아보기", symbol: "magnifyingglass")
                         }
@@ -44,6 +44,7 @@ struct HomeView: View {
                             Button("내 사슬 만들기", systemImage: "plus") {
                                 router.editor = EditorRequest(item: nil, region: zoomed ?? .chest)
                             }
+                            Button("공부할 과목 고르기", systemImage: "switch.2") { choosesSubjects = true }
                             Toggle("원어 함께 보기", systemImage: "character.bubble", isOn: $showsOriginal)
                             Button("내용 안내", systemImage: "info.circle") { showsNotice = true }
                             Button("학습 기록 지우기", systemImage: "trash", role: .destructive) {
@@ -54,10 +55,10 @@ struct HomeView: View {
                         }
                     }
                     Group {
-                        switch mode {
+                        switch shownMode {
                         case .body: bodyPage(isWide: isWide)
                         case .relations: RelationAtlas { path.append($0) }
-                        case .subjects: SubjectGrid(columns: isWide ? 4 : 2) { path.append(Route.deck($0)) }
+                        case .subjects: SubjectGrid(columns: isWide ? 4 : 2) { path.append(Route.subject($0)) } choose: { choosesSubjects = true }
                         }
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -76,8 +77,14 @@ struct HomeView: View {
             .navigationDestination(for: Route.self) { route in
                 switch route {
                 case .library: LibraryView()
-                case .deck(let deck): DeckView(deck: deck)
+                case .subject(let subject): DeckView(subject: subject)
                 }
+            }
+            .sheet(isPresented: $choosesSubjects) { SubjectPicker() }
+            // What was open may be among what was just turned off.
+            .onChange(of: store.hiddenDecks) {
+                selected = nil
+                showsList = false
             }
             .alert("내용 안내", isPresented: $showsNotice) {
                 Button("간호 교재 보기(OpenStax)") { openURL(URL(string: "https://openstax.org/subjects/nursing")!) }
@@ -98,6 +105,9 @@ struct HomeView: View {
                 // `-demoItem c1` opens that item, `-demoRegion c` enlarges that region, for screenshots.
                 let defaults = UserDefaults.standard
                 if let id = defaults.string(forKey: "demoItem") { path.append(id) }
+                // `-demoSubjects YES` opens the switches, `-demoSubject YES` the medical terms.
+                choosesSubjects = defaults.bool(forKey: "demoSubjects")
+                if defaults.bool(forKey: "demoSubject") { path.append(Route.subject(.medicalTerms)) }
                 if let raw = defaults.string(forKey: "demoRegion"), let region = BodyRegion(rawValue: raw) { open(region) }
                 // `-demoSymptom c2` shows the symptoms of that chain on the map.
                 if let id = defaults.string(forKey: "demoSymptom") { selected = id }
@@ -114,6 +124,16 @@ struct HomeView: View {
             .frame(width: 44, height: 44)
             .contentShape(Rectangle())
     }
+
+    /// A page with nothing left to show gives up its tab.
+    private var modes: [(value: Mode, title: String)] {
+        var modes: [(value: Mode, title: String)] = []
+        if store.showsBody { modes.append((.body, String(localized: "몸"))) }
+        if !store.activeRelations.isEmpty { modes.append((.relations, String(localized: "관계"))) }
+        return modes + [(.subjects, String(localized: "과목"))]
+    }
+
+    private var shownMode: Mode { modes.contains { $0.value == mode } ? mode : .subjects }
 
     // MARK: - Body
 
@@ -179,7 +199,7 @@ struct HomeView: View {
     private var startBar: some View {
         let due = store.dueCount
 
-        if mode == .body, let zoomed, let item = store.chains(in: zoomed).first(where: { $0.id == selected }) {
+        if shownMode == .body, let zoomed, let item = store.chains(in: zoomed).first(where: { $0.id == selected }) {
             let unseen = store.chains(in: zoomed).filter { !store.isStarted($0) }
 
             HStack(spacing: 10) {
@@ -208,7 +228,7 @@ struct HomeView: View {
             }
             // Swapped at once, so two bars never show on top of each other.
             .transition(.identity)
-        } else if due > 0, zoomed == nil || mode != .body {
+        } else if due > 0, zoomed == nil || shownMode != .body {
             Button {
                 router.study(store.dueSession())
             } label: {
@@ -366,37 +386,51 @@ private struct ChainPicker: View {
     }
 }
 
-/// Every card deck as a tile. Tapping one shows its cards to choose from.
+/// Every subject in use as a tile. Tapping one shows its cards to choose from.
 private struct SubjectGrid: View {
     @Environment(Store.self) private var store
     let columns: Int
-    let open: (CardDeck) -> Void
+    let open: (Subject) -> Void
+    let choose: () -> Void
 
     var body: some View {
-        let decks = CardDeck.allCases
+        let subjects = Subject.all.filter { $0.decks.contains { store.isOn($0) } }
+        let hidden = store.hiddenDecks.count
 
-        Grid(horizontalSpacing: 8, verticalSpacing: 8) {
-            ForEach(Array(stride(from: 0, to: decks.count, by: columns)), id: \.self) { start in
-                GridRow {
-                    ForEach(decks[start..<min(start + columns, decks.count)]) { deck in
-                        tile(deck)
+        VStack(spacing: 8) {
+            Grid(horizontalSpacing: 8, verticalSpacing: 8) {
+                ForEach(Array(stride(from: 0, to: subjects.count, by: columns)), id: \.self) { start in
+                    GridRow {
+                        ForEach(subjects[start..<min(start + columns, subjects.count)]) { subject in
+                            tile(subject)
+                        }
+                        // Keeps a lone tile at the width of the others.
+                        ForEach(0..<max(0, start + columns - subjects.count), id: \.self) { _ in Color.clear }
                     }
+                    .frame(maxHeight: 160)
                 }
             }
+            .frame(maxHeight: .infinity, alignment: .top)
+            Button(action: choose) {
+                Label(hidden == 0 ? String(localized: "공부할 과목 고르기") : String(localized: "공부할 과목 고르기 · \(hidden)개 꺼짐"), systemImage: "switch.2")
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(OutlineButtonStyle())
         }
     }
 
-    private func tile(_ deck: CardDeck) -> some View {
-        let cards = store.cards(in: deck)
+    private func tile(_ subject: Subject) -> some View {
+        let decks = subject.decks.filter { store.isOn($0) }
+        let cards = decks.flatMap { store.cards(in: $0) }
         let started = cards.filter { store.isStarted($0) }.count
         let due = cards.filter { store.isDue($0) }.count
 
         return Button {
-            open(deck)
+            open(subject)
         } label: {
             VStack(alignment: .leading, spacing: 2) {
                 HStack(spacing: 6) {
-                    Text(deck.title)
+                    Text(subject.title)
                         .font(.headline)
                         .foregroundStyle(Theme.ink)
                     Spacer(minLength: 0)
@@ -409,7 +443,7 @@ private struct SubjectGrid: View {
                             .accessibilityLabel("복습 \(due)개")
                     }
                 }
-                Text(deck.subtitle)
+                Text(subject.decks.count > 1 ? decks.map(\.title).joined(separator: ", ") : subject.decks[0].subtitle)
                     .font(.body)
                     .multilineTextAlignment(.leading)
                     .lineLimit(2)
@@ -427,6 +461,6 @@ private struct SubjectGrid: View {
             .hoverEffect(.lift)
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("\(deck.title) 카드, \(cards.count)개 중 \(started)개 시작")
+        .accessibilityLabel("\(subject.title) 카드, \(cards.count)개 중 \(started)개 시작")
     }
 }

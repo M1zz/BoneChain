@@ -261,10 +261,14 @@ struct RelationAtlas: View {
     let open: (String) -> Void
 
     var body: some View {
+        let relations = store.activeRelations
+        let kinds = Relation.Kind.allCases.filter { kind in relations.contains { $0.kind == kind } }
+        let shown = kinds.contains(kind) ? kind : kinds.first ?? kind
+
         VStack(spacing: 10) {
-            Switcher(options: Relation.Kind.allCases.map { ($0, $0.title) }, selection: $kind)
-            RelationPager(relations: store.relations.filter { $0.kind == kind }, open: open) { router.study($0) }
-                .id(kind)
+            Switcher(options: kinds.map { ($0, $0.title) }, selection: Binding(get: { shown }, set: { kind = $0 }))
+            RelationPager(relations: relations.filter { $0.kind == shown }, open: open) { router.study($0) }
+                .id(shown)
         }
     }
 }
