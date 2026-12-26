@@ -124,3 +124,8 @@ https://m1zz.github.io/BoneChain/en/
 ## 카테고리
 
 교육
+
+## 콘텐츠 권한
+
+<!-- 사용자 신고 (2026-12-26): 위키미디어 공개 그림 38장, 사용 권리 있음. 출처는 docs/PICTURE_CREDITS.md -->
+있음
