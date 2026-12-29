@@ -138,7 +138,7 @@
 				};
 			};
 			buildConfigurationList = B0C0000000000000000000AA /* Build configuration list for PBXProject "BoneChain" */;
-			developmentRegion = ko;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				ko,
