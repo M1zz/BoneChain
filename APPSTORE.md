@@ -43,7 +43,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 내 것으로 만들기
 직접 만든 내용을 더하고, 내 사진을 붙일 수 있습니다. 영어 원어를 크게 앞세우고 한국어 뜻을 아래에 둡니다. 순서를 바꾸거나 한국어만 볼 수도 있습니다.
 
-계정과 광고가 없고, 기록은 기기에만 저장됩니다. 아이폰과 아이패드에서 됩니다.
+계정과 광고가 없고, 학습 기록은 개발자에게 보내지 않습니다. 아이폰과 아이패드에서 됩니다.
 
 알아 두세요
 기본 내용은 전공자 감수를 받지 않은 초안입니다. 시험과 실습 전에 교재와 기관 지침으로 확인하세요. 학습용 앱이며 진단이나 환자 처치의 근거로 쓸 수 없습니다.
@@ -104,7 +104,7 @@ Go through the situation, meaning, picture and relations, then recall it in a qu
 MAKE IT YOURS
 Write your own chains and add your own pictures.
 
-No account and no ads. Your progress stays on your device. Works on iPhone and iPad.
+No account and no ads. Your progress is never sent to the developer. Works on iPhone and iPad.
 
 PLEASE NOTE
 The built-in content is a draft that has not been reviewed by a nursing professional. Check it against your textbook and local guidelines. This app is for study only and must not be used for diagnosis or patient care.

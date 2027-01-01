@@ -26,6 +26,7 @@ struct HomeView: View {
     @State private var showsList = false
     @State private var confirmReset = false
     @State private var showsNotice = false
+    @State private var showsSupport = false
     @State private var choosesSubjects = false
     @State private var path = NavigationPath()
 
@@ -50,6 +51,7 @@ struct HomeView: View {
                             }
                             .pickerStyle(.menu)
                             Button("내용 안내", systemImage: "info.circle") { showsNotice = true }
+                            Button("의견과 지원", systemImage: "envelope") { showsSupport = true }
                             Button("학습 기록 지우기", systemImage: "trash", role: .destructive) {
                                 confirmReset = true
                             }
@@ -84,6 +86,7 @@ struct HomeView: View {
                 }
             }
             .sheet(isPresented: $choosesSubjects) { SubjectPicker() }
+            .sheet(isPresented: $showsSupport) { SupportView() }
             // What was open may be among what was just turned off.
             .onChange(of: store.hiddenDecks) {
                 selected = nil
@@ -93,7 +96,7 @@ struct HomeView: View {
                 Button("간호 교재 보기(OpenStax)") { openURL(URL(string: "https://openstax.org/subjects/nursing")!) }
                 Button("닫기", role: .cancel) {}
             } message: {
-                Text("기본 내용은 전공자 감수를 받지 않은 초안입니다. 시험과 실습 전에 교재와 기관 지침으로 확인하세요. 환자 처치의 근거로 쓰지 마세요. 기록은 이 기기에만 저장됩니다.")
+                Text("기본 내용은 전공자 감수를 받지 않은 초안입니다. 시험과 실습 전에 교재와 기관 지침으로 확인하세요. 환자 처치의 근거로 쓰지 마세요. 학습 기록은 개발자에게 보내지 않습니다.")
             }
             .confirmationDialog("학습 기록을 모두 지울까요?", isPresented: $confirmReset, titleVisibility: .visible) {
                 Button("지우기", role: .destructive) { store.resetReviews() }

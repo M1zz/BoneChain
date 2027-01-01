@@ -1,10 +1,17 @@
+import LeeoKit
 import SwiftUI
 
 @main
 struct BoneChainApp: App {
-    @State private var store = Store()
+    @State private var store: Store
     @State private var router = Router()
     @Environment(\.scenePhase) private var scenePhase
+
+    init() {
+        // First, so a scheduled restore finishes before the progress is read.
+        LeeoKit.bootstrap(BoneChainSpec.self)
+        _store = State(initialValue: Store())
+    }
 
     var body: some Scene {
         WindowGroup {
@@ -12,6 +19,9 @@ struct BoneChainApp: App {
                 .environment(store)
                 .environment(router)
                 .tint(Theme.action)
+                .leeoCelebrations(appName: BoneChainSpec.displayName)
+                .leeoSatisfactionCheck(BoneChainSpec.self)
+                .leeoFeedbackReplyNotice(BoneChainSpec.self)
         }
         .onChange(of: scenePhase) { _, phase in
             // Due counts depend on the calendar day, so refresh it when the app comes back.

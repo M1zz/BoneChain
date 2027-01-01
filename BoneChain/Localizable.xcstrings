@@ -391,16 +391,6 @@
         }
       }
     },
-    "기본 내용은 전공자 감수를 받지 않은 초안입니다. 시험과 실습 전에 교재와 기관 지침으로 확인하세요. 환자 처치의 근거로 쓰지 마세요. 기록은 이 기기에만 저장됩니다.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The built-in content is a draft that has not been reviewed by a clinician. Check it against your textbook and institutional guidelines before exams and clinical practice. Do not use it as a basis for patient care. Your progress is stored only on this device."
-          }
-        }
-      }
-    },
     "기본간호": {
       "localizations": {
         "en": {
@@ -1677,6 +1667,142 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chest"
+          }
+        }
+      }
+    },
+    "기본 내용은 전공자 감수를 받지 않은 초안입니다. 시험과 실습 전에 교재와 기관 지침으로 확인하세요. 환자 처치의 근거로 쓰지 마세요. 학습 기록은 개발자에게 보내지 않습니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The built-in content is a draft that has not been reviewed by a clinician. Check it against your textbook and institutional guidelines before exams and clinical practice. Do not use it as a basis for patient care. Your progress is not sent to the developer."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 내용은 전공자 감수를 받지 않은 초안입니다. 시험과 실습 전에 교재와 기관 지침으로 확인하세요. 환자 처치의 근거로 쓰지 마세요. 학습 기록은 개발자에게 보내지 않습니다."
+          }
+        }
+      }
+    },
+    "의견과 지원": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feedback & Support"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "의견과 지원"
+          }
+        }
+      }
+    },
+    "과목 카드 더 채우기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More subject cards"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "과목 카드 더 채우기"
+          }
+        }
+      }
+    },
+    "과목마다 카드를 늘리고, 약어와 진료과 용어를 더합니다.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More cards for every subject, plus abbreviations and specialty terms."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "과목마다 카드를 늘리고, 약어와 진료과 용어를 더합니다."
+          }
+        }
+      }
+    },
+    "Reviews Due Today": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reviews Due Today"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오늘 복습할 것"
+          }
+        }
+      }
+    },
+    "Tells how many items are due for review today.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tells how many items are due for review today."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오늘 복습할 것이 몇 개인지 알려 줍니다."
+          }
+        }
+      }
+    },
+    "Nothing to review today.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to review today."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오늘은 복습할 것이 없어요."
+          }
+        }
+      }
+    },
+    "Items to review today: %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Items to review today: %lld"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "오늘 복습할 것은 %lld개예요."
           }
         }
       }

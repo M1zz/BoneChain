@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftUI
 
 /// Full-screen study session.
@@ -71,6 +72,11 @@ private struct SessionContent: View {
             }
         }
         .sensoryFeedback(.success, trigger: session.isFinished) { _, finished in finished }
+        .onChange(of: session.isFinished) { _, finished in
+            guard finished else { return }
+            LeeoAnalyticsCenter.track(.coreAction("session"))
+            LeeoEngagement.shared.registerSignificantEvent()
+        }
     }
 
     // MARK: - Bottom bar
